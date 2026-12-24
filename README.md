@@ -1,7 +1,10 @@
-# SnapFetch
+# SnapConvert
 
-Paste a public YouTube, TikTok, Facebook, Instagram, X, Threads, Pinterest, Snapchat, Reddit, LinkedIn, Vimeo, Twitch or Dailymotion link and save the video, photo or MP3.
-In 12 languages. Next.js frontend, FastAPI + yt-dlp backend, Redis cache. No media is stored on the server.
+Convert images, video, audio, PDF, Office and data files. In 12 languages. Next.js frontend, FastAPI + LibreOffice
+backend, Redis for limits and usage totals.
+
+**Where files go:** images, video, audio, PDF tools and data are converted in the visitor's own browser and never
+uploaded. Only Office conversions (including PDF to Word and CSV to Excel, ODS or PDF) go to the backend, which deletes them right after.
 
 ## Structure
 
@@ -11,28 +14,28 @@ In 12 languages. Next.js frontend, FastAPI + yt-dlp backend, Redis cache. No med
 ├── Caddyfile
 ├── .env.example              every setting, copy to .env
 ├── scripts/                  server-setup, deploy, check, update (VPS)
-├── secrets/                  optional cookies.txt (git-ignored)
 ├── backend/
 │   ├── src/
 │   │   ├── main.py               app wiring
-│   │   ├── core/                 config, store (Redis), notifier (Telegram), limits, exceptions
-│   │   └── domains/downloads/    router, service, extractor (yt-dlp), media (proxy, ffmpeg), schemas
-│   ├── requirements.txt
+│   │   ├── core/                 config, formats, limits, spam guard, notifier (Telegram), usage
+│   │   └── domains/              conversions/ (router, LibreOffice engine), feedback/
+│   ├── sandbox/nonet.c           keeps LibreOffice off the network
+│   ├── fonts/                    adds Khmer letters to the document fonts
 │   └── tests/
 └── frontend/
-    ├── scripts/check-locales.mjs
+    ├── engines/                  our video worker
+    ├── scripts/                  copy-engines (fills public/engines), check-locales
     └── src/
         ├── app/                  routes, sitemap, robots, manifest, icons, share images
-        │   └── [lang]/           homepage, [platform] pages, (legal) pages
-        ├── features/             downloader/ (form, result), landing/ (page, structured data)
-        ├── components/           Header, Footer, LanguageMenu, ThemeToggle, AdBanner, LogoMark, …
-        ├── config/               site, platforms, ads, fonts, metadata, logo
-        ├── i18n/                 list of languages, URL helpers
-        ├── locales/              en.json, km.json, … all page text
+        │   └── [lang]/           homepage, [tool] pages, (legal) pages
+        ├── converters/           image, media (FFmpeg), pdf, data, document (calls the backend)
+        ├── features/             converter/ (queue, options, 3D scene), landing/ (page text, structured data)
+        ├── components/           Header, Footer, KindNav, LanguageMenu, ThemeToggle, …
+        ├── config/               formats (every conversion and page), site, ads, logo, fonts
+        ├── fonts/                page fonts, so a build never waits for Google
+        ├── i18n/, locales/       languages and all page text
         └── services/api.ts       calls to the backend
 ```
-
-A new feature gets its own folder in `backend/src/domains/` and `frontend/src/features/`.
 
 ## Run locally
 
@@ -48,23 +51,17 @@ Open the `SITE_URL` from `.env` (http://localhost:3000 by default). API docs: ht
 If a port is taken, change `FRONTEND_PORT` **and** `SITE_URL` together: the API only accepts browser
 calls from `SITE_URL`.
 
-Without Docker (Python 3.11+, Node 20.9+ and ffmpeg):
-
-```bash
-cd backend && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/uvicorn src.main:app --reload
-cd frontend && npm install && npm run dev
-```
+For work on the pages alone, `cd frontend && npm install && npm run dev` is enough; only Office conversions need the backend.
 
 Tests:
 
 ```bash
-docker build --target test -t snapfetch-test backend && docker run --rm snapfetch-test
+docker build --target test -t snapconvert-test backend && docker run --rm --init snapconvert-test
 ```
 
 ## Deploy to a Linux VPS
 
-You need an Ubuntu or Debian VPS with 2 GB of RAM or more and plenty of monthly traffic (every download passes
-through it), and a domain whose **A record** points at the server's IP address. Set the record up first: the
+You need an Ubuntu or Debian VPS with 2 GB of RAM or more and a normal amount of traffic (most files never reach it), and a domain whose **A record** points at the server's IP address. Set the record up first: the
 HTTPS certificate can't be issued without it.
 
 **1. Copy the project to the server.** The repository is private, so give the server its own read-only key. As
@@ -79,12 +76,12 @@ cat ~/.ssh/id_ed25519.pub
 Add the printed line on GitHub under the repository's **Settings → Deploy keys** (leave write access off), then:
 
 ```bash
-git clone git@github.com:VCSophea/PR_SnapFetch_WebsitePF.git /opt/snapfetch
-cd /opt/snapfetch
+git clone git@github.com:YOUR-NAME/YOUR-REPO.git /opt/snapconvert
+cd /opt/snapconvert
 ```
 
 **2. Prepare the server** (once). Installs Docker, opens the firewall for SSH and web only, adds swap on small
-servers, turns on security updates and schedules the weekly yt-dlp update:
+servers, turns on security updates and schedules the weekly API update:
 
 ```bash
 ./scripts/server-setup.sh
@@ -113,8 +110,7 @@ cp .env.example .env && nano .env
 ./scripts/check.sh
 ```
 
-`check.sh` tests HTTPS, what Google sees, the API, and one real lookup per platform. If only the lookups fail,
-the platform is probably blocking the server's IP (see Known limits).
+`check.sh` tests HTTPS, what Google sees, the API, the video converter file and one real document conversion.
 
 ### After launch
 
@@ -127,135 +123,93 @@ the platform is probably blocking the server's IP (see Known limits).
 
 ### Everyday commands
 
-| To | Run in `/opt/snapfetch`, as root |
+| To | Run in `/opt/snapconvert`, as root |
 |---|---|
 | Publish new code or settings | `git pull && ./scripts/deploy.sh` |
-| Update yt-dlp now | `./scripts/update.sh` |
-| See API logs | `docker logs --tail 100 snapfetch-backend` |
-| See the last weekly update | `journalctl -u snapfetch-update` |
+| Update LibreOffice now | `./scripts/update.sh` |
+| See API logs | `docker logs --tail 100 snapconvert-backend` |
+| See the last weekly update | `journalctl -u snapconvert-update` |
 
-Platforms change often and old yt-dlp versions stop working, so `update.sh` runs every Monday. It only goes live
+LibreOffice opens files from strangers, so it must stay up to date: `update.sh` runs every Monday. It only goes live
 if the tests pass, goes back if the new version doesn't start, and tells you on Telegram when either happens.
 
 If you put Cloudflare or another proxy in front of Caddy, set `trusted_proxies` in the Caddyfile and raise
 `TRUSTED_PROXY_HOPS` to 2. Otherwise all visitors share one rate limit.
 
-## Frontend on Netlify, API on Render
+## Frontend and API on separate hosts
 
-An alternative to the VPS, for testing. `netlify.toml` holds the Netlify settings; Netlify reads them from GitHub.
-
-- On Render, set `FRONTEND_ORIGINS` to the Netlify address, e.g. `https://snapfetchhr.netlify.app`, with no slash at
-  the end. Without it browsers block every lookup.
-- If either address changes, update `netlify.toml` and `FRONTEND_ORIGINS` together, then publish again.
-
-Free plans have low limits: Render sleeps after 15 idle minutes and includes 5 GB of traffic a month.
+- Set `FRONTEND_ORIGINS` on the API to the website's address, with no slash at the end. Without it browsers block
+  Office conversions.
+- Set `NEXT_PUBLIC_API_URL` and `NEXT_PUBLIC_SITE_URL` when building the website (`netlify.toml` for Netlify, the
+  environment page on Render). They are compiled into the pages, so build again after changing them.
+- LibreOffice needs memory: give the API 1 GB. With 512 MB, large documents can fail.
 
 ## API
 
-`POST /api/extract` with `{"url": "…"}` returns:
+`POST /api/convert?source=docx&target=pdf` with the file as the request body returns the converted file.
+`POST /api/events` counts conversions done in the browser: formats, number and size, never a file name.
+`POST /api/feedback` forwards the feedback form to Telegram. `GET /api/health` reports `redis` or `memory`.
 
-```json
-{
-  "title": "…", "author": "…", "platform": "tiktok", "duration": 24,
-  "thumbnail": "https://…", "thumbnail_proxy": "/api/proxy-download?id=…&inline=1",
-  "formats": [{
-    "kind": "video", "label": "HD 1080p", "note": "No watermark", "resolution": "1080×1920",
-    "ext": "mp4", "filesize": 3360445, "url": "https://…", "download_url": "/api/proxy-download?id=…"
-  }]
-}
-```
+Errors always look like `{"error": {"code": "protected", "message": "…"}}`.
 
-Use `download_url`. The direct `url` is `null` for files built on the fly (merged HD, MP3), and TikTok
-rejects direct links that don't come with its session cookies.
+The same list of server conversions is in `backend/src/core/formats.py` and `frontend/src/config/formats.ts`; change both.
+The same goes for the 25 MB limit: `MAX_UPLOAD_MB`, `documentLimitMb`, and `max_size` in the Caddyfile.
 
-`GET /api/proxy-download?id=…` streams the file with `Content-Disposition: attachment`. It takes an ID from a
-recent lookup, never a URL, so it can't be abused as an open proxy. IDs last an hour.
+## Safety
 
-`GET /api/health` reports `redis` or `memory`.
+- Each document is converted by its own LibreOffice process with a fresh profile, no network, macros off, and a time
+  limit, then deleted.
+- **Limits:** 20 documents per visitor and minute, 3 at the same time. One document per worker is converted at a time,
+  others wait their turn. More workers (`WEB_CONCURRENCY`) need more memory (`BACKEND_MEMORY`).
+- **Blocking:** 20 bad requests within 10 minutes block a visitor for 10 minutes, then 1 hour, then 24 hours. Looking
+  for security holes (`/.env`, `/wp-login.php`) counts as 10. Change the number with `SPAM_STRIKES`; 0 turns it off.
+- **Who is who:** on Render the address comes from Cloudflare, on a VPS from Caddy (`TRUSTED_PROXY_HOPS`). When the
+  real address is unknown nobody is blocked.
 
-Errors always look like `{"error": {"code": "private", "message": "…"}}`.
+## Telegram
 
-## Spam protection
-
-- **Limits per visitor and minute:** 15 lookups and 90 files, plus 3 conversions and 25 files at the same time.
-- **Blocking:** 20 bad requests within 10 minutes (junk instead of links, going over the limits, guessing download
-  links) block a visitor for 10 minutes, then 1 hour, then 24 hours if they come back within a week. Looking for
-  security holes (`/.env`, `/wp-login.php`) counts as 10. You get a Telegram message. Change the number with `SPAM_STRIKES`; 0 turns it off.
-- **Who is who:** on Render the address comes from Cloudflare, on a VPS from Caddy (`TRUSTED_PROXY_HOPS`). When the real address is
-  unknown nobody is blocked, because everybody would look like the same visitor.
-
-This stops spam and simple attacks. Large network attacks have to be stopped before they reach the server; Render
-does that itself, on a VPS put Cloudflare in front.
-
-## Telegram alerts
-
-Set `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` and optionally `TELEGRAM_THREAD_ID` (a forum topic). The bot must be
-in the group and allowed to post. Send a test message:
+Set `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` and optionally `TELEGRAM_THREAD_ID` (a forum topic). Send a test message:
 
 ```bash
 docker compose exec backend python -m src.core.notifier
 ```
 
-You are alerted when a platform fails 5 times in a row within 10 minutes, Redis goes down or recovers, Instagram cookies
-expire, or the API crashes on a request. Each alert repeats at most every 30 minutes and never contains visitor
-IPs or links. It can't report the whole server being down; use an external uptime monitor on `/api/health` for that.
-
-### Downloads and usage
-
-- **Each download** sends the platform, type, quality, size and today's total. Downloads less than 20 seconds apart
-  share one message. Turn it off with `NOTIFY_DOWNLOADS=false`.
-- **Every Monday at 1:00 AM Cambodia time** you get last week's (Monday to Sunday) downloads, searched links, failures
-  and traffic. A week without visitors sends nothing. Change the hour with `USAGE_REPORT_HOUR`. Only a server whose
-  `FRONTEND_ORIGINS` has a real address sends it, so a copy on your computer doesn't send a second one.
-
-- **Each visitor error** sends the platform and the problem, never the link. Errors less than a minute apart share one
-  message, and the same visitor repeating the same error counts once. Turn it off with `NOTIFY_ERRORS=false`.
-
-- **Feedback** from the button on every page arrives at once: type, message, optional contact, and the page. One visitor
-  can send 5 in 10 minutes, everybody together 10 a minute. Nothing is stored on the server; if Telegram doesn't
-  accept it, the visitor is told to try again.
-
-Only totals are stored, for 10 days. A file counts once it was sent completely, and once per visitor in 10 minutes.
-Get today's numbers now:
-
-```bash
-docker compose exec backend python -m src.core.usage
-```
+- **Conversions:** formats, size and today's total. Those less than 20 seconds apart share one message.
+  `NOTIFY_CONVERSIONS=false` turns it off.
+- **Errors:** the formats and the problem, never the file name. `NOTIFY_ERRORS=false` turns it off.
+- **Feedback** arrives at once and isn't stored on the server.
+- **Every Monday at 1:00 AM Cambodia time:** last week's totals. A week without visitors sends nothing, and neither does a
+  copy running on localhost. Change the hour with `USAGE_REPORT_HOUR`.
 
 Without Redis (`REDIS_URL` empty) the totals are lost whenever the API restarts.
 
 ## Ads
 
-Paste ad code and page-wide script addresses in `frontend/src/config/ads.ts`. Real ads never load on localhost.
-Rebuild the frontend afterwards. Slots have fixed sizes, so ads don't shift the page. AdSense often rejects
-downloader sites; Adsterra and Monetag are more likely to accept one.
-
-## Instagram Stories and cookies
-
-Instagram only serves Stories to signed-in sessions. Export a Netscape-format `cookies.txt` to `secrets/`, run
-`chmod 644 secrets/cookies.txt`, and set `COOKIES_FILE=/secrets/cookies.txt`.
-
-**Use a throwaway account that follows no one.** Visitors can fetch anything that account can see, and Instagram
-may suspend it.
+Ad units belong to one website, so `frontend/src/config/ads.ts` starts empty. Create units for this domain, paste
+their codes there and rebuild. Real ads never load on localhost.
 
 ## Languages
 
 English, Khmer, Chinese, Thai, Vietnamese, Indonesian, Hindi, Japanese, Spanish, Portuguese, French and Arabic
-(right to left). English is at `/tiktok-downloader`, the others at `/km/tiktok-downloader` and so on. Visitors
-whose browser uses another language are offered it, never redirected, so search engines can reach every version.
-
-To change text, edit `frontend/src/locales/<code>.json`. To add a language, add it to
+(right to left). To change text, edit `frontend/src/locales/<code>.json`. To add a language, add it to
 `frontend/src/i18n/config.ts` and `index.ts` and create its JSON file. The build stops if a file has missing keys.
 Legal pages are in English only, so that there is one binding version.
 
 ## Logo
 
-The mark is defined in `frontend/src/config/logo.ts`; the header, phone icons and share images are drawn from it.
-`frontend/src/app/icon.svg` (browser tab) is a separate copy, so change both.
+The mark is defined in `frontend/src/config/logo.ts`. `frontend/src/app/icon.svg` and `favicon.ico` are separate copies.
+
+## Licences of the converters
+
+- **FFmpeg** (`@ffmpeg/core`) is GPL-2.0-or-later. It runs as its own program in the visitor's browser. The website serves
+  it, so keep the link to its source on the Terms page.
+- **heic-to** is LGPL-3.0, **pdf.js** Apache-2.0; pdf-lib, fflate and gifenc are MIT.
+- **Fonts:** Inter and Noto Sans (pages) are under the SIL Open Font License. The document fonts are changed copies made
+  while the image builds. They stay on your server, apart from the letters embedded in converted PDFs.
+- H.264, AAC and HEVC are patented formats. Small free sites are rarely affected, but ask a lawyer before growing big.
 
 ## Known limits
 
-- Facebook posts with both photos and videos only offer the photos. LinkedIn photos come in the size shown to visitors who aren't signed in.
-- Platforms block some data-centre IPs. If lookups fail on the VPS but work locally, the VPS needs another IP or
-  an outbound proxy.
-- Downloads use your server's bandwidth. Check the VPS traffic allowance.
+- Long or large videos are slow, because one processor core in the browser does the work, and very large ones can run out of memory.
+- PDF to Word keeps the look, not the structure: text lands in frames, and scanned pages stay pictures.
+- Animated WebP and AVIF pictures keep only their first frame.

@@ -218,12 +218,43 @@ export async function encode(canvas: HTMLCanvasElement, target: Format, quality:
   }
 }
 
+/** The best quality that fits. When even the lowest is too large, the picture gets smaller in steps. */
+async function encodeWithin(canvas: HTMLCanvasElement, target: Format, quality: number, limit: number, signal: AbortSignal) {
+  for (;;) {
+    let best = await encode(canvas, target, quality, signal);
+    if (best.size <= limit) return best;
+    let [low, high] = [10, quality];
+    const lowest = await encode(canvas, target, low, signal);
+    signal.throwIfAborted();
+    if (lowest.size <= limit) {
+      best = lowest;
+      while (high - low > 4) {
+        const middle = Math.round((low + high) / 2);
+        const blob = await encode(canvas, target, middle, signal);
+        signal.throwIfAborted();
+        if (blob.size <= limit) [best, low] = [blob, middle];
+        else high = middle;
+      }
+      return best;
+    }
+    const scale = Math.min(0.9, Math.max(0.4, Math.sqrt(limit / lowest.size)));
+    if (canvas.width * scale < 16 || canvas.height * scale < 16) return lowest;
+    const smaller = makeCanvas(canvas.width * scale, canvas.height * scale);
+    const ctx = context(smaller);
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(canvas, 0, 0, smaller.width, smaller.height);
+    canvas = smaller;
+  }
+}
+
 export async function convertImage(file: File, source: Format, target: Format, options: Options, signal: AbortSignal) {
   const canvas = await draw(file, source, target, options);
   signal.throwIfAborted();
   // A PNG stays exact unless the visitor asked for a smaller one of the same format.
   const quality = target === "png" && source !== "png" ? 100 : options.quality;
   try {
+    // Forms count 1 KB as 1000 or 1024 bytes. 1000 fits both.
+    if (options.maxKb && source === target) return await encodeWithin(canvas, target, quality, options.maxKb * 1000, signal);
     return await encode(canvas, target, quality, signal);
   } finally {
     canvas.width = canvas.height = 0; // Safari keeps the memory otherwise

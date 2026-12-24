@@ -12,7 +12,7 @@ export function NativeAd({ src, containerId, label, className = "" }: Props) {
   useEffect(() => {
     const el = box.current;
     if (!el) return;
-    // Added by hand so it runs again after a language or platform switch, which doesn't reload the page.
+    // Added by hand so it runs again after a language or page switch, which doesn't reload the page.
     const container = document.createElement("div");
     container.id = containerId;
     const script = document.createElement("script");

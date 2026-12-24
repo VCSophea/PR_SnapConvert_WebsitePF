@@ -1,45 +1,343 @@
 {
   "meta": {
-    "title": "Télécharger des vidéos YouTube, TikTok, Facebook et Instagram",
-    "description": "Téléchargez gratuitement des vidéos TikTok sans filigrane, Facebook, Instagram et YouTube. Collez un lien, enregistrez en MP4, MP3 ou photo. Sans inscription."
+    "title": "Convertisseur de fichiers gratuit : image, vidéo, PDF",
+    "description": "Convertissez images, vidéos, musique, PDF et fichiers Office en ligne, gratuitement. La plupart ne quittent jamais votre appareil. Sans inscription ni filigrane."
+  },
+  "kinds": {
+    "image": "Images",
+    "video": "Vidéo",
+    "audio": "Audio",
+    "pdf": "PDF",
+    "document": "Documents",
+    "data": "Données"
+  },
+  "hero": {
+    "badge": "Convertisseur de fichiers gratuit et privé",
+    "title": "Convertissez tout fichier.",
+    "accent": "En toute simplicité.",
+    "intro": "Images, vidéo, musique, PDF et fichiers Office. Déposez-les, choisissez un format, c'est fait."
+  },
+  "trust": [
+    "Privé par conception",
+    "Gratuit, sans inscription",
+    "Sans filigrane"
+  ],
+  "drop": {
+    "title": "Déposez vos fichiers ici",
+    "release": "Relâchez pour les ajouter",
+    "text": "ou choisissez-les sur votre appareil. Vous pouvez aussi les coller.",
+    "choose": "Choisir des fichiers",
+    "add": "Ajouter des fichiers",
+    "local": "Les fichiers restent sur votre appareil. Rien n'est envoyé.",
+    "server": "Les fichiers Office sont convertis sur notre serveur et supprimés juste après.",
+    "limit": "Jusqu'à {size} par fichier"
+  },
+  "queue": {
+    "title": "Vos fichiers",
+    "to": "Convertir en",
+    "allTo": "Tout convertir en",
+    "convert": "Convertir",
+    "convertAll": "Convertir {count} fichiers",
+    "converting": "Conversion",
+    "cancel": "Annuler",
+    "download": "Télécharger",
+    "downloadAll": "Tout télécharger (ZIP)",
+    "clear": "Tout effacer",
+    "remove": "Retirer",
+    "options": "Options",
+    "applyAll": "Appliquer à tous les fichiers",
+    "up": "Monter",
+    "down": "Descendre",
+    "waiting": "En attente",
+    "done": "Terminé",
+    "engine": "Chargement du convertisseur, la première fois seulement",
+    "smaller": "{percent} % plus petit",
+    "same": "Déjà au plus petit",
+    "combined": "Tout dans un seul fichier",
+    "files": "{count} fichiers",
+    "retry": "Réessayer",
+    "skipped": "Ces fichiers ne peuvent pas être utilisés ici : {names}",
+    "ready": "Vos fichiers sont prêts"
+  },
+  "targets": {
+    "compress": "Réduire la taille",
+    "merge": "Fusionner en un PDF",
+    "split": "Extraire des pages",
+    "rotate": "Faire pivoter"
+  },
+  "options": {
+    "quality": "Qualité",
+    "size": "Taille maximale",
+    "width": "Largeur",
+    "height": "Hauteur",
+    "keep": "Garder l'original",
+    "rotate": "Pivoter",
+    "none": "Non",
+    "grayscale": "Noir et blanc",
+    "background": "Arrière-plan",
+    "combine": "Mettre toutes les images dans un PDF",
+    "page": "Format de page",
+    "fit": "Comme l'image",
+    "resolution": "Résolution",
+    "level": "Qualité",
+    "high": "Meilleure qualité",
+    "medium": "Équilibré",
+    "small": "Fichier le plus petit",
+    "mute": "Supprimer le son",
+    "fps": "Images par seconde",
+    "bitrate": "Qualité du son",
+    "start": "Début (secondes)",
+    "end": "Fin (secondes)",
+    "pages": "Pages",
+    "pagesHint": "Toutes, ou par ex. 1-3, 5",
+    "separate": "Un fichier par page",
+    "dpi": "Netteté"
+  },
+  "errors": {
+    "damaged": "Ce fichier est endommagé ou n'est pas du type indiqué par son nom.",
+    "noAudio": "Cette vidéo n'a pas de son.",
+    "memory": "Ce fichier est trop gros pour votre navigateur. Essayez une taille plus petite ou un ordinateur.",
+    "protected": "Ce fichier a un mot de passe. Retirez-le d'abord.",
+    "timeout": "C'était trop long. Essayez un fichier plus petit.",
+    "network": "Connexion impossible. Vérifiez votre internet et réessayez.",
+    "tooLarge": "Ce fichier est trop gros.",
+    "busy": "Le serveur est occupé. Réessayez dans un instant.",
+    "limited": "Trop de demandes. Attendez une minute, puis réessayez.",
+    "pages": "Vérifiez les numéros de page, par ex. 1-3, 5.",
+    "needTwo": "Ajoutez au moins deux PDF à fusionner.",
+    "failed": "Ce fichier n'a pas pu être converti. Vérifiez les options et réessayez."
+  },
+  "tools": {
+    "kicker": "Tous les outils",
+    "title": "Que voulez-vous convertir ?",
+    "text": "Choisissez un outil ou déposez un fichier plus haut.",
+    "popular": "Populaires",
+    "more": "Autres convertisseurs",
+    "name": "{from} en {to}"
+  },
+  "how": {
+    "kicker": "Trois étapes",
+    "title": "Comment ça marche",
+    "pair": "Comment convertir {from} en {to}",
+    "steps": [
+      {
+        "title": "Ajoutez vos fichiers",
+        "text": "Déposez-les, collez-les ou choisissez-les sur votre téléphone ou ordinateur. Plusieurs à la fois, c'est possible."
+      },
+      {
+        "title": "Choisissez le résultat",
+        "text": "Choisissez le format. Ouvrez Options pour régler la qualité, la taille ou les pages."
+      },
+      {
+        "title": "Téléchargez",
+        "text": "Appuyez sur Convertir et enregistrez le fichier, ou prenez tout dans un ZIP."
+      }
+    ]
+  },
+  "features": {
+    "kicker": "Pourquoi SnapConvert",
+    "title": "Rapide et privé",
+    "items": [
+      {
+        "title": "Vos fichiers restent à vous",
+        "text": "Images, vidéo, son, PDF et données sont convertis par votre propre navigateur. Ils ne nous sont jamais envoyés."
+      },
+      {
+        "title": "Plusieurs fichiers à la fois",
+        "text": "Ajoutez tout un dossier de photos, convertissez-les ensemble et recevez un ZIP."
+      },
+      {
+        "title": "De vrais réglages",
+        "text": "Réglez la qualité, la taille, la résolution, le son, le début et la fin, ou les numéros de page."
+      },
+      {
+        "title": "Fonctionne partout",
+        "text": "Tout navigateur récent sur iPhone, Android, Mac, Windows ou Linux. Rien à installer."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Bon à savoir",
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "q": "SnapConvert est-il gratuit ?",
+        "a": "Oui. Sans compte, sans filigrane et sans limite par jour. La publicité finance le site."
+      },
+      {
+        "q": "Mes fichiers sont-ils envoyés ?",
+        "a": "Images, vidéo, audio, outils PDF et données sont convertis dans votre navigateur et ne quittent pas votre appareil. Seules les conversions Office, comme Word en PDF ou PDF en Word, utilisent notre serveur. Ces fichiers sont supprimés juste après la conversion."
+      },
+      {
+        "q": "Quelle taille maximale ?",
+        "a": "Jusqu'à 1 Go pour la vidéo, 500 Mo pour l'audio, 200 Mo pour les PDF, 100 Mo pour les images et 25 Mo pour les fichiers Office. Les très grosses vidéos demandent aussi un appareil avec assez de mémoire."
+      },
+      {
+        "q": "Pourquoi la première vidéo est-elle plus lente ?",
+        "a": "Votre navigateur charge d'abord le convertisseur vidéo, environ 10 Mo. Ensuite, il est prêt. Les longues vidéos prennent du temps, car c'est votre appareil qui travaille."
+      },
+      {
+        "q": "Est-ce que ça marche sur téléphone ?",
+        "a": "Oui. Choisissez vos fichiers dans vos photos ou documents et enregistrez le résultat de la même façon. Un ordinateur est plus rapide pour les longues vidéos."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "Convertir {from} en {to} gratuitement en ligne",
+    "description": "Convertissez {from} en {to} en ligne, gratuitement. Plusieurs fichiers à la fois, sans inscription ni filigrane. {about}",
+    "accent": "Convertisseur en ligne gratuit",
+    "intro": "Transformez {from} en {to} en quelques secondes. Plusieurs fichiers à la fois, sans inscription.",
+    "about": "{from} et {to} en bref",
+    "howQ": "Comment convertir {from} en {to} ?",
+    "howA": "Ajoutez votre fichier {from} plus haut, vérifiez que {to} est sélectionné et appuyez sur Convertir. Téléchargez ensuite le résultat.",
+    "whereQ": "Mon fichier {from} est-il envoyé ?",
+    "whereLocal": "Non. C'est votre navigateur qui le convertit : le fichier ne quitte pas votre appareil.",
+    "whereServer": "Oui. Cette conversion demande un logiciel de bureau complet, elle se fait donc sur notre serveur. Votre fichier est supprimé juste après et personne ne le consulte.",
+    "manyQ": "Puis-je convertir plusieurs fichiers {from} à la fois ?",
+    "manyA": "Oui. Ajoutez-en autant que vous voulez, convertissez-les ensemble et téléchargez-les un par un ou dans un ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Convertisseur d'images",
+      "metaTitle": "Convertisseur d'images : JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Convertissez des images entre JPG, PNG, WebP, AVIF, HEIC, GIF, SVG, TIFF, BMP et ICO. Gratuit, privé et dans votre navigateur.",
+      "title": "Convertisseur d'images",
+      "intro": "Changez vos photos et images de format, ou réduisez-les. Tout se passe sur votre appareil."
+    },
+    "video": {
+      "name": "Convertisseur vidéo",
+      "metaTitle": "Convertisseur vidéo : MP4, MOV, WebM, MKV, GIF",
+      "description": "Convertissez des vidéos en MP4, MOV, WebM, MKV, AVI ou GIF. Coupez, redimensionnez ou retirez le son. Gratuit et privé.",
+      "title": "Convertisseur vidéo",
+      "intro": "Faites des vidéos lisibles partout. Coupez-les, changez la résolution ou faites-en un GIF."
+    },
+    "audio": {
+      "name": "Convertisseur audio",
+      "metaTitle": "Convertisseur audio : MP3, WAV, M4A, FLAC, OGG",
+      "description": "Convertissez musique et enregistrements en MP3, WAV, M4A, OGG, FLAC et plus, ou extrayez le son d'une vidéo. Gratuit et privé.",
+      "title": "Convertisseur audio",
+      "intro": "Convertissez chansons, messages vocaux et enregistrements, ou gardez le son d'une vidéo."
+    },
+    "pdf": {
+      "name": "Outils PDF",
+      "metaTitle": "Outils PDF gratuits : fusionner, diviser, compresser",
+      "description": "Fusionnez, divisez, compressez, pivotez et convertissez des PDF en ligne, gratuitement. Sans inscription ni filigrane.",
+      "title": "Outils PDF",
+      "intro": "Fusionnez, divisez, réduisez, pivotez ou convertissez des PDF. Aucun filigrane n'est ajouté."
+    },
+    "document": {
+      "name": "Convertisseur de documents",
+      "metaTitle": "Convertisseur de documents : Word, Excel, PowerPoint en PDF",
+      "description": "Convertissez Word, Excel, PowerPoint, OpenDocument et texte en PDF et inversement. Gratuit, vos fichiers sont supprimés aussitôt.",
+      "title": "Convertisseur de documents",
+      "intro": "Transformez vos fichiers Word, Excel et PowerPoint en PDF ou en un autre format de bureau."
+    },
+    "data": {
+      "name": "Convertisseur de données",
+      "metaTitle": "Convertisseur de données : CSV, JSON, XML, YAML",
+      "description": "Convertissez entre CSV, JSON, XML, YAML et TSV dans votre navigateur. Gratuit et privé, vos données ne sont pas envoyées.",
+      "title": "Convertisseur de données",
+      "intro": "Passez tableaux et réglages entre CSV, JSON, XML et YAML. Vos données restent sur votre appareil."
+    },
+    "compress-image": {
+      "name": "Compresser une image",
+      "metaTitle": "Compresser une image : réduire JPG et PNG",
+      "description": "Réduisez des images JPG, PNG, WebP et AVIF en ligne. Choisissez la qualité et voyez le gain. Gratuit et privé.",
+      "title": "Compresser une image",
+      "intro": "Allégez vos photos pour e-mails, formulaires et sites web. Vous décidez de combien."
+    },
+    "resize-image": {
+      "name": "Redimensionner une image",
+      "metaTitle": "Redimensionner une image en ligne, gratuit",
+      "description": "Changez la largeur et la hauteur d'images JPG, PNG, WebP et AVIF. Plusieurs photos à la fois, gratuit et privé.",
+      "title": "Redimensionner une image",
+      "intro": "Indiquez la largeur ou la hauteur maximale en pixels. Les proportions restent les mêmes."
+    },
+    "compress-video": {
+      "name": "Compresser une vidéo",
+      "metaTitle": "Compresser une vidéo : réduire un MP4 en ligne",
+      "description": "Réduisez des vidéos MP4, MOV, WebM, MKV et AVI pour les messages et e-mails. Gratuit, privé et sans filigrane.",
+      "title": "Compresser une vidéo",
+      "intro": "Rendez une vidéo assez petite pour l'envoyer. Une résolution plus basse réduit encore plus."
+    },
+    "merge-pdf": {
+      "name": "Fusionner des PDF",
+      "metaTitle": "Fusionner des PDF gratuitement",
+      "description": "Réunissez plusieurs PDF en un seul, dans l'ordre voulu. Gratuit, sans inscription, et vos fichiers restent sur votre appareil.",
+      "title": "Fusionner des PDF",
+      "intro": "Ajoutez vos PDF, mettez-les dans l'ordre et enregistrez un seul fichier."
+    },
+    "split-pdf": {
+      "name": "Diviser un PDF",
+      "metaTitle": "Diviser un PDF : extraire des pages gratuitement",
+      "description": "Extrayez des pages d'un PDF ou enregistrez chaque page à part. Gratuit, sans inscription, et vos fichiers restent sur votre appareil.",
+      "title": "Diviser un PDF",
+      "intro": "Gardez seulement les pages utiles ou enregistrez chaque page à part."
+    },
+    "compress-pdf": {
+      "name": "Compresser un PDF",
+      "metaTitle": "Compresser un PDF : réduire sa taille gratuitement",
+      "description": "Réduisez un PDF pour e-mails et formulaires. Le texte reste net et consultable. Gratuit et privé.",
+      "title": "Compresser un PDF",
+      "intro": "Réduit les images du PDF. Le texte reste net."
+    },
+    "rotate-pdf": {
+      "name": "Pivoter un PDF",
+      "metaTitle": "Pivoter les pages d'un PDF gratuitement",
+      "description": "Faites pivoter toutes les pages d'un PDF, ou certaines, puis enregistrez. Gratuit, sans inscription, et vos fichiers restent sur votre appareil.",
+      "title": "Pivoter un PDF",
+      "intro": "Remettez les pages à l'endroit, toutes ou seulement certaines."
+    }
+  },
+  "facts": {
+    "jpg": "Le JPG est le format photo qui s'ouvre sur tous les téléphones, ordinateurs et sites.",
+    "png": "Le PNG garde tous les détails et les zones transparentes, idéal pour logos et captures d'écran.",
+    "webp": "Le WebP allège les images du web, mais certaines vieilles applis ne l'ouvrent pas.",
+    "avif": "L'AVIF est un format récent aux fichiers très petits que beaucoup d'applis n'ouvrent pas encore.",
+    "heic": "Le HEIC est le format photo des iPhone. Beaucoup d'applis Windows et Android ne l'ouvrent pas.",
+    "gif": "Le GIF affiche de courtes animations sans son presque partout.",
+    "svg": "Le SVG est un dessin fait de formes, net à toute taille, que beaucoup d'applis n'ouvrent pas.",
+    "tiff": "Le TIFF sert aux numérisations et à l'impression, avec des fichiers très lourds.",
+    "ico": "L'ICO est le format des icônes de sites web et de Windows.",
+    "mp4": "Le MP4 se lit sur presque tous les téléphones, télés, ordinateurs et réseaux sociaux.",
+    "mov": "Le MOV est ce qu'enregistrent iPhone et Mac, et certains appareils ne le lisent pas.",
+    "mkv": "Le MKV est courant pour les films, mais beaucoup de télés, téléphones et logiciels ne l'ouvrent pas.",
+    "webm": "Le WebM est un format vidéo léger fait pour les sites web.",
+    "avi": "L'AVI est un ancien format vidéo de Windows aux fichiers lourds.",
+    "mp3": "Le MP3 se lit sur tous les appareils et reste léger.",
+    "wav": "Le WAV est un son non compressé pour le montage, donc lourd.",
+    "m4a": "Le M4A est le format audio des iPhone et d'Apple Music.",
+    "ogg": "L'OGG est un format audio ouvert utilisé par les jeux et les messageries.",
+    "flac": "Le FLAC garde toute la qualité du son dans un fichier lourd.",
+    "m4r": "Le M4R est le format des sonneries d'iPhone, de 30 secondes au plus.",
+    "pdf": "Le PDF a le même aspect sur tous les appareils et se partage facilement.",
+    "docx": "Les fichiers Word se modifient facilement, mais leur aspect peut changer d'un appareil à l'autre.",
+    "xlsx": "Les fichiers Excel contiennent tableaux, formules et graphiques.",
+    "pptx": "Les fichiers PowerPoint contiennent des diapositives.",
+    "txt": "Le TXT est du texte brut sans mise en forme.",
+    "odt": "L'ODT est le format de document de LibreOffice et OpenOffice.",
+    "csv": "Le CSV est un tableau simple que lisent Excel, Google Sheets et les bases de données.",
+    "json": "Le JSON est le format de données qu'échangent applis et sites web.",
+    "xml": "Le XML est un format de données structurées utilisé par beaucoup d'anciens systèmes.",
+    "yaml": "Le YAML est un format facile à lire pour les réglages.",
+    "md": "Le Markdown est du texte brut avec des signes simples pour titres et listes.",
+    "html": "Le HTML est le langage des pages web."
+  },
+  "footer": {
+    "about": "Convertissez images, vidéo, audio, PDF et fichiers Office, en privé et gratuitement.",
+    "notice": "Ne convertissez que des fichiers à vous ou que vous avez le droit d'utiliser.",
+    "legal": "Mentions légales et aide",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Confidentialité",
+    "dmca": "DMCA",
+    "contact": "Contact"
   },
   "nav": {
     "home": "Accueil",
-    "platforms": "Plateformes",
     "language": "Langue",
     "theme": "Passer du mode clair au mode sombre",
     "skip": "Aller au contenu",
     "close": "Fermer"
-  },
-  "hero": {
-    "badge": "Un seul outil pour tout télécharger",
-    "title": "Téléchargez depuis les réseaux",
-    "accent": "Vidéos et photos en un instant",
-    "intro": "Gratuit, rapide, sans filigrane. Compatible avec {platforms}."
-  },
-  "form": {
-    "label": "Lien de la publication",
-    "placeholder": "Collez un lien ici…",
-    "placeholderFor": "Collez votre lien {name} ici…",
-    "paste": "Coller",
-    "clear": "Effacer",
-    "download": "Télécharger",
-    "loading": "Recherche",
-    "supports": "Compatible avec",
-    "note": "Gratuit · Sans inscription · Aucun fichier n'est conservé ici"
-  },
-  "errors": {
-    "empty": "Collez d'abord le lien d'une publication.",
-    "clipboardEmpty": "Le presse-papiers est vide. Copiez d'abord le lien de la publication.",
-    "clipboardBlocked": "Votre navigateur a bloqué le presse-papiers. Appuyez longuement sur le champ pour coller.",
-    "unsupported": "Collez le lien d'une publication {anyPlatform}.",
-    "private": "Cette publication est privée ou demande une connexion. Elle ne peut pas être téléchargée.",
-    "notFound": "Cette publication a été supprimée, n'est pas disponible dans notre région, ou le lien est incorrect.",
-    "noMedia": "Il n'y a ni vidéo ni photo à télécharger dans cette publication.",
-    "limited": "Trop de demandes. Attendez une minute, puis réessayez.",
-    "retry": "Impossible de lire cette publication pour l'instant. Réessayez dans un moment.",
-    "blocked": "Ce site bloque notre serveur en ce moment. Les autres fonctionnent toujours.",
-    "network": "Impossible de joindre le serveur. Vérifiez votre connexion et réessayez."
   },
   "feedback": {
     "button": "Votre avis",
@@ -59,406 +357,5 @@
     "empty": "Écrivez d'abord un message.",
     "failed": "Votre message n'a pas pu être envoyé. Réessayez dans un instant."
   },
-  "result": {
-    "title": "Votre fichier est prêt",
-    "another": "Télécharger un autre lien",
-    "starting": "Démarrage",
-    "video": "Vidéo",
-    "photo": "Photo",
-    "audio": "Audio",
-    "noWatermark": "Sans filigrane",
-    "withWatermark": "Avec filigrane",
-    "noSound": "Pas de son dans l'original",
-    "best": "Recommandé",
-    "more": "Plus d'options",
-    "cover": "Image de couverture",
-    "allFiles": "Tous les fichiers",
-    "original": "Qualité d'origine",
-    "withoutSound": "Sans le son",
-    "copyCaption": "Copier la légende",
-    "copied": "Copié"
-  },
-  "how": {
-    "kicker": "Simple à utiliser",
-    "title": "Comment ça marche",
-    "titleFor": "Comment télécharger depuis {name}",
-    "text": "Du lien au fichier en trois étapes.",
-    "copy": {
-      "title": "Copiez le lien",
-      "text": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien."
-    },
-    "paste": {
-      "title": "Collez-le ici",
-      "text": "Touchez Coller et la recherche démarre toute seule. Les liens courts comme youtu.be, fb.watch et pin.it fonctionnent aussi."
-    },
-    "save": {
-      "title": "Enregistrez le fichier",
-      "text": "Choisissez une qualité vidéo, une photo ou le MP3. Le fichier va dans votre dossier Téléchargements."
-    }
-  },
-  "features": {
-    "kicker": "Conçu pour tous les jours",
-    "title": "Pourquoi SnapFetch ?",
-    "text": "Ce qu'il faut pour enregistrer une publication, sans encombrement.",
-    "items": [
-      {
-        "title": "Sans filigrane",
-        "text": "Les vidéos TikTok viennent du fichier d'origine, sans logo par-dessus."
-      },
-      {
-        "title": "Gratuit et sans compte",
-        "text": "Rien à installer, pas d'inscription et aucun quota journalier."
-      },
-      {
-        "title": "HD quand elle existe",
-        "text": "Jusqu'à 4K pour plus de détails, ou un fichier plus léger pour économiser vos données."
-      },
-      {
-        "title": "Sur tous vos appareils",
-        "text": "N'importe quel navigateur récent sur iPhone, Android, Mac ou PC."
-      }
-    ]
-  },
-  "faq": {
-    "kicker": "Bon à savoir",
-    "title": "Questions fréquentes",
-    "items": [
-      {
-        "q": "SnapFetch est-il gratuit ?",
-        "a": "Oui. Pas de compte, pas d'application à installer et aucun quota journalier. La publicité paie les serveurs. Le nombre de demandes par minute est limité pour que les robots ne ralentissent pas le site."
-      },
-      {
-        "q": "Quels liens et formats sont acceptés ?",
-        "a": "Les publications publiques de {platforms}. Les vidéos sont enregistrées en MP4, le son en MP3 et les photos en fichiers image."
-      },
-      {
-        "q": "Gardez-vous une copie des vidéos ?",
-        "a": "Non. Pendant le téléchargement, les fichiers passent de la plateforme à votre appareil par notre serveur et ne sont pas conservés ici."
-      },
-      {
-        "q": "Est-ce que ça marche sur mon téléphone ?",
-        "a": "Oui, dans tout navigateur récent. Sur iPhone, Safari place le fichier dans l'app Fichiers, sous Téléchargements. Sur Android, il va dans le dossier Téléchargements."
-      },
-      {
-        "q": "Est-il légal de télécharger ces vidéos ?",
-        "a": "Télécharger vos propres publications, ou celles que vous avez le droit d'utiliser, ne pose pas de problème. La plupart des autres sont protégées par le droit d'auteur et les conditions de chaque plateforme : demandez au créateur avant toute réutilisation."
-      }
-    ]
-  },
-  "more": {
-    "title": "Autres téléchargeurs",
-    "link": "Téléchargeur {name}"
-  },
-  "footer": {
-    "about": "Enregistrez les vidéos, photos et sons publics des réseaux sociaux que vous utilisez.",
-    "legal": "Mentions légales et aide",
-    "terms": "Conditions d'utilisation",
-    "privacy": "Confidentialité",
-    "dmca": "DMCA",
-    "contact": "Contact",
-    "notice": "Nous n'hébergeons aucun média. Ne téléchargez que des publications qui vous appartiennent ou que vous avez le droit d'utiliser. Sans lien avec {anyPlatform}."
-  },
-  "ad": "Publicité",
-  "platforms": {
-    "tiktok": {
-      "metaTitle": "Télécharger une vidéo TikTok sans filigrane",
-      "description": "Téléchargez des vidéos TikTok sans filigrane en HD, les photos d'un diaporama ou seulement le son en MP3. Gratuit, sans application ni inscription.",
-      "title": "Télécharger une vidéo TikTok",
-      "accent": "Sans filigrane",
-      "intro": "Collez un lien TikTok pour enregistrer la vidéo sans logo, les photos d'un diaporama ou le son en MP3.",
-      "copy": "Dans TikTok, touchez Partager sur la vidéo, puis Copier le lien. Sur ordinateur, copiez la barre d'adresse.",
-      "faqs": [
-        {
-          "q": "Le filigrane a-t-il vraiment disparu ?",
-          "a": "Oui. Nous utilisons le fichier d'origine lu par TikTok, qui ne porte pas de logo. S'il n'existe qu'une copie avec filigrane, le bouton l'indique avant le téléchargement."
-        },
-        {
-          "q": "Pourquoi la meilleure qualité ne se lit-elle pas sur mon ordinateur ?",
-          "a": "TikTok stocke souvent les plus grandes tailles en H.265, que certains anciens lecteurs n'ouvrent pas. Les fichiers marqués H.265 se lisent dans VLC, ou choisissez la version sans cette mention."
-        },
-        {
-          "q": "Puis-je télécharger les diaporamas photo TikTok ?",
-          "a": "Oui. Collez le lien du diaporama et chaque photo aura son propre bouton."
-        },
-        {
-          "q": "Puis-je enregistrer les vidéos d'un compte privé ?",
-          "a": "Non. Seules les publications visibles par tous sans connexion peuvent être téléchargées."
-        }
-      ]
-    },
-    "facebook": {
-      "metaTitle": "Télécharger une vidéo Facebook ou un Reel en HD",
-      "description": "Téléchargez des vidéos et Reels publics de Facebook en HD ou SD, ou le son en MP3. Compatible avec les liens fb.watch. Gratuit et sans inscription.",
-      "title": "Télécharger une vidéo Facebook",
-      "accent": "Reels, vidéos et photos",
-      "intro": "Collez le lien d'une vidéo, d'un Reel ou d'une publication photo publique de Facebook et choisissez quoi enregistrer.",
-      "copy": "Touchez Partager sous la vidéo ou le Reel, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Pourquoi une connexion est-elle demandée ?",
-          "a": "La vidéo a été partagée avec des amis ou un groupe, pas avec tout le monde. Seules les vidéos réglées sur Public peuvent être téléchargées."
-        },
-        {
-          "q": "Pourquoi le téléchargement HD démarre-t-il lentement ?",
-          "a": "Facebook stocke souvent l'image HD et le son dans deux fichiers. Nous les assemblons pendant le téléchargement, votre navigateur ne peut donc pas afficher la taille totale."
-        },
-        {
-          "q": "Puis-je télécharger des photos Facebook ?",
-          "a": "Oui. Collez le lien d'une photo ou d'une publication publique. S'il y a plusieurs photos, vous pouvez toutes les enregistrer dans un fichier ZIP."
-        }
-      ]
-    },
-    "instagram": {
-      "metaTitle": "Télécharger depuis Instagram : Reels, vidéos, photos",
-      "description": "Téléchargez Reels, vidéos, photos et carrousels Instagram en haute qualité. Gratuit, dans votre navigateur et sans connexion à Instagram.",
-      "title": "Téléchargeur Instagram",
-      "accent": "Reels, vidéos et photos",
-      "intro": "Collez le lien d'un Reel, d'une publication ou d'un carrousel public et enregistrez toutes ses photos et vidéos.",
-      "copy": "Touchez l'icône de partage sur la publication ou le Reel, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Dois-je me connecter à Instagram ?",
-          "a": "Non, et nous ne demandons jamais votre mot de passe. Si un site de ce type réclame vos identifiants Instagram, fermez-le."
-        },
-        {
-          "q": "Puis-je télécharger des Stories ?",
-          "a": "Parfois. Instagram limite qui peut voir les Stories : même publiques, elles ne nous sont pas toujours accessibles."
-        },
-        {
-          "q": "Puis-je télécharger depuis un compte privé ?",
-          "a": "Non, même si vous suivez ce compte. Nous ne voyons que ce qui est public."
-        },
-        {
-          "q": "Le propriétaire du compte est-il prévenu ?",
-          "a": "Instagram n'envoie pas de notification quand une publication publique est téléchargée ainsi. Si vous comptez réutiliser son travail, demandez-lui d'abord."
-        }
-      ]
-    },
-    "pinterest": {
-      "metaTitle": "Télécharger des vidéos et images Pinterest",
-      "description": "Téléchargez les vidéos Pinterest en MP4 et les épingles en taille réelle. Compatible avec les liens courts pin.it. Gratuit et sans inscription.",
-      "title": "Téléchargeur Pinterest",
-      "accent": "Vidéos et images",
-      "intro": "Collez une épingle pour enregistrer sa vidéo en MP4 ou son image dans la plus grande taille disponible sur Pinterest.",
-      "copy": "Ouvrez l'épingle, touchez l'icône de partage, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Quelle est la taille des images ?",
-          "a": "Nous proposons l'image d'origine tant que Pinterest la conserve, pas le petit aperçu du fil."
-        },
-        {
-          "q": "Puis-je télécharger un tableau entier ?",
-          "a": "Non. Collez une épingle à la fois."
-        },
-        {
-          "q": "Puis-je utiliser ces images dans mon travail ?",
-          "a": "Pas sans autorisation. Les épingles appartiennent en général au photographe ou au graphiste qui les a créées : vérifiez le lien source."
-        }
-      ]
-    },
-    "youtube": {
-      "metaTitle": "Télécharger une vidéo YouTube : MP4, Shorts, MP3",
-      "description": "Collez une vidéo ou un Short YouTube, choisissez la qualité de 144p à 4K, ou gardez seulement le son en MP3. Gratuit et sans inscription.",
-      "title": "Télécharger une vidéo YouTube",
-      "accent": "Vidéos, Shorts et MP3",
-      "intro": "Collez une vidéo ou un Short YouTube, choisissez la qualité de 144p à 4K, ou gardez seulement le son en MP3.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Quelle qualité choisir ?",
-          "a": "1080p ou moins se lit sur presque tous les téléphones et ordinateurs. Les fichiers 2K et 4K sont bien plus lourds et au format VP9 : un ancien appareil peut nécessiter un lecteur comme VLC."
-        },
-        {
-          "q": "Puis-je télécharger seulement le son ?",
-          "a": "Oui. Choisissez MP3, lisible partout, ou M4A pour garder le son d'origine sans conversion."
-        }
-      ]
-    },
-    "x": {
-      "metaTitle": "Télécharger une vidéo Twitter (X) : GIF et photos",
-      "description": "Collez le lien d'une publication X (Twitter) et enregistrez ses vidéos, GIF ou photos en taille réelle. Gratuit et sans inscription.",
-      "title": "Télécharger une vidéo X (Twitter)",
-      "accent": "Vidéos, GIF et photos",
-      "intro": "Collez le lien d'une publication X (Twitter) et enregistrez ses vidéos, GIF ou photos en taille réelle.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Pourquoi un GIF est-il enregistré en MP4 ?",
-          "a": "X transforme chaque GIF en courte vidéo muette. Nous enregistrons ce fichier d'origine, plus net et plus léger qu'un vrai GIF."
-        }
-      ]
-    },
-    "threads": {
-      "metaTitle": "Téléchargeur Threads: Vidéos et photos",
-      "description": "Collez le lien d'une publication Threads publique et enregistrez toutes ses vidéos et photos. Gratuit et sans inscription.",
-      "title": "Téléchargeur Threads",
-      "accent": "Vidéos et photos",
-      "intro": "Collez le lien d'une publication Threads publique et enregistrez toutes ses vidéos et photos.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Puis-je enregistrer toutes les photos d'un coup ?",
-          "a": "Oui. Si la publication contient plusieurs photos ou vidéos, un seul bouton les enregistre ensemble dans un fichier ZIP."
-        }
-      ]
-    },
-    "linkedin": {
-      "metaTitle": "Téléchargeur LinkedIn: Vidéos et photos",
-      "description": "Collez le lien d'une publication LinkedIn publique et enregistrez la vidéo ou les photos, ou le son en MP3. Gratuit et sans inscription.",
-      "title": "Téléchargeur LinkedIn",
-      "accent": "Vidéos et photos",
-      "intro": "Collez le lien d'une publication LinkedIn publique et enregistrez la vidéo ou les photos, ou le son en MP3.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Pourquoi certaines publications ne s'ouvrent-elles pas ?",
-          "a": "LinkedIn réserve de nombreuses publications aux membres connectés. Nous ne pouvons télécharger que celles que tout le monde peut voir."
-        }
-      ]
-    },
-    "twitch": {
-      "metaTitle": "Téléchargeur Twitch: Clips en HD",
-      "description": "Collez le lien d'un clip Twitch et enregistrez-le jusqu'en 1080p, ou gardez le son en MP3. Gratuit et sans inscription.",
-      "title": "Téléchargeur Twitch",
-      "accent": "Clips en HD",
-      "intro": "Collez le lien d'un clip Twitch et enregistrez-le jusqu'en 1080p, ou gardez le son en MP3.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Puis-je télécharger un stream entier ?",
-          "a": "Non, seulement les clips. Créez un clip du moment voulu, puis collez son lien ici."
-        }
-      ]
-    },
-    "dailymotion": {
-      "metaTitle": "Téléchargeur Dailymotion: Vidéos HD et MP3",
-      "description": "Collez un lien Dailymotion et enregistrez la vidéo dans la qualité voulue, ou en MP3. Gratuit et sans inscription.",
-      "title": "Téléchargeur Dailymotion",
-      "accent": "Vidéos HD et MP3",
-      "intro": "Collez un lien Dailymotion et enregistrez la vidéo dans la qualité voulue, ou en MP3.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Pourquoi le navigateur n'affiche-t-il pas la taille totale ?",
-          "a": "Dailymotion envoie les vidéos en petits morceaux. Nous les assemblons pendant le téléchargement : la taille finale n'est connue qu'à la fin."
-        }
-      ]
-    },
-    "snapchat": {
-      "metaTitle": "Téléchargeur Snapchat: Vidéos Spotlight",
-      "description": "Collez le lien d'une vidéo Snapchat Spotlight et enregistrez-la, ou gardez le son en MP3. Gratuit et sans inscription.",
-      "title": "Téléchargeur Snapchat",
-      "accent": "Vidéos Spotlight",
-      "intro": "Collez le lien d'une vidéo Snapchat Spotlight et enregistrez-la, ou gardez le son en MP3.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Puis-je enregistrer des Snaps ou stories privés ?",
-          "a": "Non, seulement les vidéos Spotlight publiques. Les Snaps entre amis sont privés et nous ne pouvons pas les voir."
-        }
-      ]
-    },
-    "reddit": {
-      "metaTitle": "Téléchargeur Reddit: Vidéos, GIF et galeries",
-      "description": "Collez le lien d'une publication Reddit et enregistrez sa vidéo avec le son, ou toutes ses photos. Gratuit et sans inscription.",
-      "title": "Téléchargeur Reddit",
-      "accent": "Vidéos, GIF et galeries",
-      "intro": "Collez le lien d'une publication Reddit et enregistrez sa vidéo avec le son, ou toutes ses photos.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "La vidéo garde-t-elle le son ?",
-          "a": "Oui. Reddit stocke l'image et le son dans des fichiers séparés, que nous assemblons pendant le téléchargement."
-        }
-      ]
-    },
-    "vimeo": {
-      "metaTitle": "Téléchargeur Vimeo: Vidéos HD et MP3",
-      "description": "Collez un lien Vimeo et enregistrez la vidéo dans la qualité voulue, ou en MP3. Gratuit et sans inscription.",
-      "title": "Téléchargeur Vimeo",
-      "accent": "Vidéos HD et MP3",
-      "intro": "Collez un lien Vimeo et enregistrez la vidéo dans la qualité voulue, ou en MP3.",
-      "copy": "Ouvrez la publication dans son application, touchez Partager, puis Copier le lien.",
-      "faqs": [
-        {
-          "q": "Pourquoi certaines vidéos sont-elles privées ?",
-          "a": "Le propriétaire peut protéger une vidéo par mot de passe ou limiter les sites où elle est lue. Ces vidéos ne peuvent pas être téléchargées ici."
-        }
-      ]
-    }
-  },
-  "tools": {
-    "youtube-mp3": {
-      "name": "YouTube en MP3",
-      "metaTitle": "Convertisseur YouTube en MP3 gratuit (YT MP3)",
-      "description": "Convertissez une vidéo ou un Short YouTube en MP3 en ligne. Collez le lien et gardez le son en MP3 ou M4A. Gratuit, sans appli ni inscription.",
-      "title": "YouTube en MP3",
-      "accent": "Convertisseur gratuit",
-      "intro": "Collez un lien YouTube et enregistrez seulement le son en MP3, ou en M4A dans sa qualité d'origine.",
-      "faqs": [
-        {
-          "q": "Que veut dire YTMP3 ?",
-          "a": "C'est l'abréviation de YouTube to MP3 : enregistrer le son d'une vidéo en fichier MP3. Collez le lien ici et choisissez MP3. Nous n'avons aucun lien avec les autres sites qui utilisent ce nom."
-        },
-        {
-          "q": "Faut-il choisir MP3 ou M4A ?",
-          "a": "Le MP3 se lit sur tous les téléphones, ordinateurs et autoradios. Le M4A garde le son d'origine sans conversion."
-        }
-      ]
-    },
-    "youtube-shorts": {
-      "name": "Télécharger des YouTube Shorts",
-      "metaTitle": "Télécharger des YouTube Shorts en HD",
-      "description": "Téléchargez des YouTube Shorts en MP4 HD, ou gardez seulement le son en MP3. Collez le lien du Short. Gratuit, sans appli ni inscription.",
-      "title": "Télécharger des YouTube Shorts",
-      "accent": "En qualité HD",
-      "intro": "Collez le lien d'un Short YouTube et enregistrez la vidéo verticale en MP4, ou seulement le son en MP3.",
-      "faqs": [
-        {
-          "q": "Comment copier le lien d'un Short ?",
-          "a": "Ouvrez le Short dans l'appli YouTube, touchez Partager, puis Copier le lien. Sur ordinateur, copiez la barre d'adresse."
-        },
-        {
-          "q": "Le Short enregistré garde-t-il le son ?",
-          "a": "Oui. YouTube stocke souvent l'image et le son séparément, et nous les réunissons pendant le téléchargement."
-        }
-      ]
-    },
-    "tiktok-mp3": {
-      "name": "TikTok en MP3",
-      "metaTitle": "TikTok en MP3 : télécharger un son TikTok",
-      "description": "Enregistrez le son d'une vidéo TikTok en MP3. Collez le lien et téléchargez la musique ou la voix. Gratuit, sans appli ni inscription.",
-      "title": "TikTok en MP3",
-      "accent": "Télécharger un son TikTok",
-      "intro": "Collez un lien TikTok et enregistrez seulement la musique ou la voix en fichier MP3.",
-      "faqs": [
-        {
-          "q": "Puis-je récupérer la musique d'un diaporama photo ?",
-          "a": "Oui. Collez le lien du diaporama et choisissez MP3 dans la partie audio."
-        },
-        {
-          "q": "Puis-je utiliser le MP3 dans mes vidéos ?",
-          "a": "Seulement si vous en avez le droit. Les chansons et les voix ont souvent un propriétaire : demandez l'autorisation ou choisissez une musique libre."
-        }
-      ]
-    },
-    "instagram-reels": {
-      "name": "Télécharger des Reels Instagram",
-      "metaTitle": "Télécharger des Reels Instagram en HD",
-      "description": "Téléchargez des Reels Instagram publics en MP4 HD, ou gardez le son en MP3. Collez le lien du Reel. Gratuit, sans connexion à Instagram.",
-      "title": "Télécharger des Reels Instagram",
-      "accent": "En qualité HD",
-      "intro": "Collez le lien d'un Reel public et enregistrez la vidéo en MP4, ou seulement le son en MP3.",
-      "faqs": [
-        {
-          "q": "Comment copier le lien d'un Reel ?",
-          "a": "Ouvrez le Reel, touchez l'icône de partage, puis Copier le lien. Sur ordinateur, copiez la barre d'adresse."
-        },
-        {
-          "q": "Puis-je garder seulement le son d'un Reel ?",
-          "a": "Oui. Choisissez MP3 dans la partie audio."
-        }
-      ]
-    }
-  }
+  "ad": "Publicité"
 }

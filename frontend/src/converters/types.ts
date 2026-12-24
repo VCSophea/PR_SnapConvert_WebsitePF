@@ -1,5 +1,5 @@
 export type ConvertErrorKey =
-  | "damaged" | "noAudio" | "memory" | "protected" | "timeout" | "network" | "tooLarge" | "busy" | "limited" | "pages" | "needTwo" | "failed";
+  | "damaged" | "noAudio" | "memory" | "protected" | "timeout" | "network" | "tooLarge" | "busy" | "limited" | "pages" | "times" | "needTwo" | "failed";
 
 /** Keys of "errors" in the locale files. */
 export class ConvertError extends Error {
@@ -11,10 +11,12 @@ export class ConvertError extends Error {
 export interface Options {
   /** Pictures: 10–100. */
   quality: number;
+  /** Pictures: largest result in KB; 0 = no limit. */
+  maxKb: number;
   /** Pictures: longest allowed width and height in pixels; 0 = keep. */
   maxWidth: number;
   maxHeight: number;
-  /** Clockwise. Pictures and PDF pages. */
+  /** Clockwise. Pictures, videos and PDF pages. */
   rotate: 0 | 90 | 180 | 270;
   grayscale: boolean;
   /** Fills see-through areas in formats that have none. */
@@ -40,7 +42,7 @@ export interface Options {
 }
 
 export const defaultOptions: Options = {
-  quality: 85, maxWidth: 0, maxHeight: 0, rotate: 0, grayscale: false, background: "#ffffff", combine: true, pageSize: "fit",
+  quality: 85, maxKb: 0, maxWidth: 0, maxHeight: 0, rotate: 0, grayscale: false, background: "#ffffff", combine: true, pageSize: "fit",
   height: 0, level: "medium", mute: false, fps: 12, bitrate: 192, start: 0, end: 0, pages: "", separate: false, dpi: 150,
 };
 

@@ -2,8 +2,10 @@
 
 import http.server
 import io
+import re
 import threading
 import zipfile
+import zlib
 from pathlib import Path
 
 import pytest
@@ -102,6 +104,7 @@ def test_old_text_encodings_are_read(client):
     (b"not a document", "docx", "wrong_type"), (b"\xd0\xcf\x11\xe0 encrypted", "xlsx", "protected"),
     (b"hello", "pdf", "wrong_type"), (b"a\0b", "txt", "wrong_type"), (b"", "txt", "invalid_request"),
     (pack({"xl/a.xml": "x"}), "docx", "wrong_type"), (b"%PDF-1.7 broken", "pdf", "convert_failed"),
+    (b"%PDF-1.7 broken /Encrypt 9 0 R", "pdf", "protected"),
 ])
 def test_bad_files_get_a_clear_answer(client, data, source, code):
     target = "docx" if source == "pdf" else "pdf"
@@ -175,3 +178,24 @@ def test_only_the_website_may_call_the_api(client):
     ask = {"Access-Control-Request-Method": "POST", "Access-Control-Request-Headers": "content-type"}
     assert client.options("/api/convert", headers={**ask, "Origin": "https://site.test"}).status_code == 200
     assert client.options("/api/convert", headers={**ask, "Origin": "https://evil.test"}).status_code == 400
+
+
+def pdf_fonts(data):
+    """Names of the fonts in a PDF, without the random prefix."""
+    parts = [data]
+    for m in re.finditer(rb"stream\r?\n", data):
+        try:
+            parts.append(zlib.decompressobj().decompress(data[m.end():]))
+        except zlib.error:
+            pass
+    return {name.decode() for part in parts for name in re.findall(rb"/BaseFont\s*/(?:[A-Z]{6}\+)?([\w-]+)", part)}
+
+
+@pytest.mark.parametrize("font", ["Khmer OS", "Khmer OS Battambang", "Arial", "Calibri", "Times New Roman"])
+def test_khmer_uses_one_font(client, font):
+    # Khmer letters borrowed from a second font lose their joined forms.
+    text = "".join(f"\\u{ord(c)}?" for c in "សួស្តី ខ្ញុំស្រឡាញ់កម្ពុជា")
+    rtf = "{\\rtf1\\ansi{\\fonttbl{\\f0 %s;}}{\\rtlch\\af0\\ltrch\\f0 %s}\\par}" % (font, text)
+    res = convert(client, rtf.encode(), "rtf", "pdf")
+    assert res.status_code == 200, res.text
+    assert len(pdf_fonts(res.content)) == 1, pdf_fonts(res.content)

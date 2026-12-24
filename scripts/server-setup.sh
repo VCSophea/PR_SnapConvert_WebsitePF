@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Prepares a fresh Ubuntu or Debian server. Run once, from the project folder: sudo ./scripts/server-setup.sh
 # Safe to run again. Installs Docker, opens the firewall for SSH and web only, adds swap on small
-# servers, turns on security updates, and schedules a weekly yt-dlp update.
+# servers, turns on security updates, and schedules a weekly API update.
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
@@ -49,10 +49,10 @@ ufw allow 443/tcp
 ufw allow 443/udp
 ufw --force enable
 
-say "5/5 Weekly yt-dlp update (Monday, about 04:00 server time)"
-cat > /etc/systemd/system/snapfetch-update.service <<UNIT
+say "5/5 Weekly API update (Monday, about 04:00 server time)"
+cat > /etc/systemd/system/snapconvert-update.service <<UNIT
 [Unit]
-Description=Rebuild the SnapFetch API with the newest yt-dlp
+Description=Rebuild the SnapConvert API with the newest LibreOffice and security fixes
 After=docker.service network-online.target
 Wants=network-online.target
 
@@ -61,9 +61,9 @@ Type=oneshot
 WorkingDirectory=$PWD
 ExecStart=$PWD/scripts/update.sh
 UNIT
-cat > /etc/systemd/system/snapfetch-update.timer <<'UNIT'
+cat > /etc/systemd/system/snapconvert-update.timer <<'UNIT'
 [Unit]
-Description=Weekly SnapFetch update
+Description=Weekly SnapConvert update
 
 [Timer]
 OnCalendar=Mon 04:00
@@ -74,6 +74,6 @@ Persistent=true
 WantedBy=timers.target
 UNIT
 systemctl daemon-reload
-systemctl enable --now snapfetch-update.timer
+systemctl enable --now snapconvert-update.timer
 
 say "Server is ready. Next: fill in .env, then run  ./scripts/deploy.sh"

@@ -119,6 +119,9 @@ async def convert(folder: Path, source: str, target: str) -> Path:
     if not result.is_file() or not result.stat().st_size:
         reason = said.decode("utf-8", "replace").replace(str(folder), "").strip()[-200:]
         log.warning("%s to %s failed (exit %s): %s", source, target, process.returncode, reason)
+        # Only now, because a PDF that merely forbids copying carries this mark too and converts fine.
+        if source == "pdf" and b"/Encrypt" in await asyncio.to_thread(file.read_bytes):
+            raise AppError("protected", "This file has a password. Remove it, then try again.")
         error = AppError("convert_failed", "This file couldn't be converted. It may be damaged or have a password.")
         error.reason = f"exit {process.returncode}"
         raise error

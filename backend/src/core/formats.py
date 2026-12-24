@@ -2,7 +2,7 @@
 
 # kind: (icon and name in Telegram messages, formats)
 KINDS: dict[str, tuple[str, str, tuple[str, ...]]] = {
-    "image": ("🖼", "Image", ("jpg", "png", "webp", "avif", "heic", "gif", "bmp", "tiff", "svg", "ico")),
+    "image": ("🖼", "Image", ("jpg", "jfif", "png", "webp", "avif", "heic", "gif", "bmp", "tiff", "svg", "ico")),
     "video": ("🎬", "Video", ("mp4", "mov", "webm", "mkv", "avi", "wmv", "flv", "3gp", "mpg", "ts")),
     "audio": ("🎵", "Audio", ("mp3", "wav", "m4a", "aac", "ogg", "opus", "flac", "wma", "aiff", "amr", "m4r")),
     "pdf": ("📕", "PDF", ("pdf",)),

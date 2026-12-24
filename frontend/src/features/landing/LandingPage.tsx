@@ -7,17 +7,19 @@ import { KindIcon } from "@/components/KindIcon";
 import { PageShell } from "@/components/PageShell";
 import { Tilt } from "@/components/Tilt";
 import { adsLive, pageScripts } from "@/config/ads";
-import { formatName, hubOf, info, kinds, pages, readable, type Kind, type Page } from "@/config/formats";
+import { compare } from "@/config/facts";
+import { aliases, formatName, hubOf, info, kinds, pairNames, pages, readable, type Format, type Kind, type Page } from "@/config/formats";
 import { getDictionary, type Dictionary } from "@/i18n";
 import { localePath, type Locale } from "@/i18n/config";
 import { fill } from "@/i18n/fill";
 import { Converter } from "../converter/Converter";
 import { pageContent } from "./content";
 import { structuredData } from "./structuredData";
+import { ToolSearch, type Entry } from "./ToolSearch";
 
 const stepIcons = [FilePlus2, SlidersHorizontal, Download];
 const featureIcons = [ShieldCheck, Layers, SlidersHorizontal, MonitorSmartphone];
-const pageName = (page: Page, t: Dictionary) => (page.type === "pair" ? fill(t.tools.name, { from: formatName(page.from), to: formatName(page.to) }) : t.pages[page.id].name);
+const pageName = (page: Page, t: Dictionary) => (page.type === "pair" ? fill(t.tools.name, pairNames(page)) : t.pages[page.id].name);
 
 /** The homepage and every category, tool and format page, in every language. */
 export function LandingPage({ lang, page }: { lang: Locale; page?: Page }) {
@@ -26,7 +28,8 @@ export function LandingPage({ lang, page }: { lang: Locale; page?: Page }) {
   const hub = page && page.type !== "hub" ? hubOf(page.kind) : undefined;
   const from = page && (page.type === "pair" ? [page.from] : page.type === "tool" ? page.from : readable(page.kind));
   const to = page && page.type !== "hub" ? page.to : undefined;
-  const faces = page && (page.type === "pair" ? [page.from, page.to] : readable(page.kind).slice(0, 6));
+  // The conversions the cube shows.
+  const flow = page && (page.type === "pair" ? [page] : page.type === "tool" ? page.from.slice(0, 4).map((f) => ({ from: f, to: f })) : pages.filter((p) => p.type === "pair").filter((p) => p.kind === page.kind).slice(0, 4)).map((p): [Format, Format] => [p.from, p.to]);
 
   return (
     <PageShell lang={lang} t={t} slug={page?.slug}>
@@ -61,8 +64,9 @@ export function LandingPage({ lang, page }: { lang: Locale; page?: Page }) {
               lang={lang}
               from={from}
               to={to}
-              faces={faces}
-              showOptions={page?.slug === "resize-image" || to === "split" || to === "rotate"}
+              flow={flow}
+              maxKb={page?.type === "tool" ? page.maxKb : undefined}
+              showOptions={page?.type === "tool" && ["resize-image", "compress-to-kb", "trim-video", "trim-audio", "rotate-image", "rotate-video", "split-pdf", "rotate-pdf"].includes(page.id)}
               t={{ drop: t.drop, queue: t.queue, targets: t.targets, options: t.options, errors: t.errors, kinds: t.kinds }}
             />
             <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-semibold">
@@ -98,19 +102,7 @@ export function LandingPage({ lang, page }: { lang: Locale; page?: Page }) {
           </div>
         </section>
 
-        {page?.type === "pair" && (
-          <section aria-labelledby="about" className="wrap pt-14">
-            <h2 id="about" className="heading text-center text-2xl sm:text-3xl">{fill(t.pair.about, { from: formatName(page.from), to: formatName(page.to) })}</h2>
-            <dl className="mt-7 grid gap-4 md:grid-cols-2">
-              {own.facts.map(({ format, text }) => (
-                <div key={format} className={`card tilt k-${info(format).kind} flex items-start gap-4 p-5`}>
-                  <dt className="k-solid grid h-12 min-w-16 shrink-0 place-items-center rounded-xl px-2 text-sm font-extrabold">{formatName(format)}</dt>
-                  <dd className="leading-relaxed text-muted">{text}</dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-        )}
+        {page?.type === "pair" && <About page={page} t={t} facts={own.facts} />}
 
         <AdBanner slot="middle" label={t.ad} className="px-5 pt-14" />
 
@@ -154,36 +146,117 @@ export function LandingPage({ lang, page }: { lang: Locale; page?: Page }) {
 
 type Shared = { t: Dictionary; lang: Locale };
 
-/** One card per kind, with links to all of its pages. */
-function AllTools({ t, lang }: Shared) {
+/** What both formats are good for, in words and side by side. */
+function About({ page, t, facts }: { page: Extract<Page, { type: "pair" }>; t: Dictionary; facts: { format: Format; text: string }[] }) {
+  const names = pairNames(page);
+  const cell = "border-t border-line px-3 py-3 sm:px-5";
   return (
-    <section aria-labelledby="tools" className="wrap py-14 sm:py-18">
-      <SectionTitle id="tools" kicker={t.tools.kicker} title={t.tools.title} text={t.tools.text} />
-      <ul className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        {kinds.map((kind) => (
-          <li key={kind} className={`card tilt k-${kind} p-5`}>
-            <h3>
-              <Link href={localePath(lang, hubOf(kind).slug)} className="group flex items-center gap-3 text-lg font-bold">
-                <span className="k-solid grid size-12 shrink-0 place-items-center rounded-2xl shadow-lg"><KindIcon kind={kind} className="size-6" /></span>
-                {t.pages[kind].name}
-                <ArrowRight className="ms-auto size-5 text-muted transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" aria-hidden />
-              </Link>
-            </h3>
-            <PageLinks list={pages.filter((p) => p.kind === kind && p.type !== "hub")} t={t} lang={lang} />
-          </li>
+    <section aria-labelledby="about" className="wrap pt-14">
+      <h2 id="about" className="heading text-center text-2xl sm:text-3xl">{fill(t.pair.about, names)}</h2>
+      <dl className="mt-7 grid gap-4 md:grid-cols-2">
+        {facts.map(({ format, text }, i) => (
+          <div key={format} className={`card tilt k-${info(format).kind} flex items-start gap-4 p-5`}>
+            <dt className="k-solid grid h-12 min-w-16 shrink-0 place-items-center rounded-xl px-2 text-sm font-extrabold">{i ? names.to : names.from}</dt>
+            <dd className="leading-relaxed text-muted">{text}</dd>
+          </div>
         ))}
-      </ul>
+      </dl>
+      <div className="card mt-4 overflow-hidden">
+        <table className="w-full table-fixed text-start text-sm sm:text-base">
+          <caption className="px-5 py-4 text-start text-lg font-bold">{fill(t.glance.title, names)}</caption>
+          <thead>
+            <tr className="bg-page">
+              <td className={cell} />
+              <th scope="col" className={`${cell} text-start`}>{names.from}</th>
+              <th scope="col" className={`${cell} text-start text-accent`}>{names.to}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {compare(page.from, page.to).map(({ key, values }) => (
+              <tr key={key}>
+                <th scope="row" className={`${cell} text-start font-medium text-muted`}>{t.glance[key]}</th>
+                {values.map((value, i) => <td key={i} className={`${cell} font-semibold`}>{t.glance[value]}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </section>
   );
 }
 
-/** The other pages of the same kind, then the other kinds. */
+const SHOWN = 8;
+
+/** A search over everything, and one card per kind with its most used pages. */
+function AllTools({ t, lang }: Shared) {
+  const entries = pages.map((p): Entry => {
+    const name = pageName(p, t);
+    const extra = p.type === "pair" ? `${p.from} ${p.to} ${info(p.from).also?.join(" ") ?? ""} ${info(p.to).also?.join(" ") ?? ""}` : "";
+    return { href: localePath(lang, p.slug), name, kind: p.kind, words: `${name} ${p.slug} ${extra} ${aliases[p.slug]?.join(" ") ?? ""}`.toLowerCase().replaceAll("-", " ") };
+  });
+  return (
+    <section aria-labelledby="tools" className="wrap py-14 sm:py-18">
+      <SectionTitle id="tools" kicker={t.tools.kicker} title={t.tools.title} text={t.tools.text} />
+      <ToolSearch entries={entries} placeholder={t.tools.search} none={t.tools.none} clear={t.nav.close}>
+        <ul className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {kinds.map((kind) => {
+            const list = pages.filter((p) => p.kind === kind && p.type !== "hub");
+            // Some editing tools and the most searched conversions, in equal parts.
+            const tools = list.filter((p) => p.type === "tool").slice(0, SHOWN / 2);
+            const shown = [...tools, ...list.filter((p) => p.type === "pair").slice(0, SHOWN - tools.length)];
+            const href = localePath(lang, hubOf(kind).slug);
+            return (
+              <li key={kind} className={`card tilt k-${kind} flex flex-col p-5`}>
+                <h3>
+                  <Link href={href} className="group flex items-center gap-3 text-lg font-bold">
+                    <span className="k-solid grid size-12 shrink-0 place-items-center rounded-2xl shadow-lg"><KindIcon kind={kind} className="size-6" /></span>
+                    {t.pages[kind].name}
+                  </Link>
+                </h3>
+                <PageLinks list={shown} t={t} lang={lang} />
+                {list.length > shown.length && (
+                  <Link href={href} className="mt-auto inline-flex min-h-11 items-center gap-1.5 self-start pt-3 text-sm font-bold text-accent hover:underline">
+                    {fill(t.tools.all, { count: String(list.length) })} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden />
+                  </Link>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </ToolSearch>
+    </section>
+  );
+}
+
+/** A category shows all of its pages. Other pages show the closest ones, then the other kinds. */
 function PageTools({ page, t, lang }: Shared & { page: Page }) {
   const same = pages.filter((p) => p.kind === page.kind && p !== page && p.type !== "hub");
+  const [tools, conversions] = [same.filter((p) => p.type === "tool"), same.filter((p) => p.type === "pair")];
+  const close = (p: Page) => (page.type === "pair" && p.type === "pair" ? (p.from === page.to && p.to === page.from ? 3 : p.from === page.from ? 2 : p.to === page.to ? 1 : 0) : page.type === "tool" && p.type === "tool" ? 3 : 0);
+  // The same format can also lead to another kind, such as HEIC to PDF.
+  const elsewhere = page.type === "pair" ? pages.filter((p) => p.type === "pair" && p.kind !== page.kind && (p.from === page.from || p.from === page.to)) : [];
+  const related = [...elsewhere, ...same].sort((a, b) => close(b) - close(a)).slice(0, 14);
+  const hub = hubOf(page.kind);
   return (
     <section aria-labelledby="tools" className="wrap py-14">
-      <h2 id="tools" className="heading text-center text-2xl sm:text-3xl">{t.tools.more}</h2>
-      <div className={`k-${page.kind} [&_ul]:justify-center`}><PageLinks list={same} t={t} lang={lang} /></div>
+      <h2 id="tools" className="heading text-center text-2xl sm:text-3xl">{page.type === "hub" ? t.tools.title : t.tools.related}</h2>
+      {page.type === "hub" ? (
+        <div className={`k-${page.kind} mt-7 grid gap-4`}>
+          {[{ title: t.tools.edit, list: tools }, { title: t.tools.convert, list: conversions }].map(({ title, list }) => list.length > 0 && (
+            <div key={title} className="card p-5">
+              <h3 className="font-bold">{title}</h3>
+              <PageLinks list={list} t={t} lang={lang} />
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div className={`k-${page.kind} text-center [&_ul]:justify-center`}>
+          <PageLinks list={related} t={t} lang={lang} />
+          <Link href={localePath(lang, hub.slug)} className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-accent hover:underline">
+            {fill(t.tools.all, { count: String(same.length + 1) })} <ArrowRight className="size-4 rtl:rotate-180" aria-hidden />
+          </Link>
+        </div>
+      )}
       <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
         {kinds.filter((kind) => kind !== page.kind).map((kind: Kind) => (
           <li key={kind} className={`k-${kind}`}>
@@ -203,7 +276,7 @@ function PageLinks({ list, t, lang }: Shared & { list: Page[] }) {
     <ul className="mt-4 flex flex-wrap gap-2">
       {list.map((p) => (
         <li key={p.slug}>
-          <Link href={localePath(lang, p.slug)} prefetch={false} className="inline-flex min-h-9 items-center rounded-lg border border-line bg-page px-3 text-sm font-medium transition-colors hover:border-(--k) hover:bg-hover">{pageName(p, t)}</Link>
+          <Link href={localePath(lang, p.slug)} prefetch={false} className="inline-flex min-h-10 items-center rounded-lg border border-line bg-page px-3 text-sm font-medium transition-colors hover:border-(--k) hover:bg-hover">{pageName(p, t)}</Link>
         </li>
       ))}
     </ul>

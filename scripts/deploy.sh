@@ -13,8 +13,6 @@ contact=$(setting CONTACT_EMAIL)
 [[ $site == *example.com* || $site == *your-domain* ]] && problems+=("SITE_URL is still the example address")
 [[ $contact == *@*.* && $contact != *@example.com ]] || problems+=("CONTACT_EMAIL must be a real address: it is shown on the contact and DMCA pages")
 [ "$(setting SHOW_AD_PLACEHOLDERS)" = true ] && problems+=("SHOW_AD_PLACEHOLDERS must be false, or visitors see empty ad boxes")
-cookies=$(setting COOKIES_FILE)
-[ -n "$cookies" ] && [ ! -f "secrets/${cookies##*/}" ] && problems+=("COOKIES_FILE is set but secrets/${cookies##*/} does not exist")
 if [ ${#problems[@]} -gt 0 ]; then
   printf '  - %s\n' "${problems[@]}"
   die "Fix these in $ENV_FILE, then run this again."
@@ -27,7 +25,7 @@ say "2/3 Building (a few minutes the first time)"
 dc build
 
 say "3/3 Starting"
-dc up -d --wait --wait-timeout 180 || { dc ps; die "Something did not start. See: docker logs snapfetch-backend, snapfetch-frontend or snapfetch-caddy"; }
+dc up -d --wait --wait-timeout 180 || { dc ps; die "Something did not start. See: docker logs snapconvert-backend, snapconvert-frontend or snapconvert-caddy"; }
 dc ps --format 'table {{.Name}}\t{{.Status}}'
 
 say "Started. Now check it from outside:  ./scripts/check.sh"

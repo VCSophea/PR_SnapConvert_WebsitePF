@@ -35,7 +35,7 @@ export function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
           <nav aria-labelledby="footer-kinds">
             <h2 id="footer-kinds" className="font-bold">{t.tools.more}</h2>
             <ul className="mt-1 text-muted">
-              {pages.map((p) => p.type !== "pair" && (
+              {pages.map((p) => p.type === "hub" && (
                 <li key={p.slug}>
                   <Link href={localePath(lang, p.slug)} prefetch={false} className={link}>{t.pages[p.id].name}</Link>
                 </li>

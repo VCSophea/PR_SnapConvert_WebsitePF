@@ -1,10 +1,17 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import type { NextConfig } from "next";
 import { aliases, pages } from "./src/config/formats";
 
 const legal = "terms-of-service|privacy-policy|dmca|contact";
 const slugs = `${pages.map((page) => page.slug).join("|")}|${legal}`;
 
+// Part of the converters' addresses, so that after an update no browser mixes old cached files with new ones.
+const engines = createHash("sha256");
+for (const file of ["engines/ffmpeg-worker.js", "scripts/copy-engines.mjs", "node_modules/@ffmpeg/core/package.json", "node_modules/pdfjs-dist/package.json"]) engines.update(readFileSync(file));
+
 const config: NextConfig = {
+  env: { ENGINES_VERSION: engines.digest("hex").slice(0, 10) },
   output: "standalone",
   poweredByHeader: false,
   experimental: { globalNotFound: true },

@@ -7,9 +7,9 @@
 # Compiled into the pages, so publish again after changing them.
 [build.environment]
   NODE_VERSION = "24"
-  # No slash at the end. Must equal FRONTEND_ORIGINS on the API, or browsers block every lookup.
-  NEXT_PUBLIC_SITE_URL = "https://snapfetch.site"
-  NEXT_PUBLIC_API_URL = "https://snapfetch-api-6b2d.onrender.com"
+  # No slash at the end. Must equal FRONTEND_ORIGINS on the API, or browsers block Office conversions.
+  NEXT_PUBLIC_SITE_URL = "https://snapconvert.example"
+  NEXT_PUBLIC_API_URL = "https://api.snapconvert.example"
   NEXT_PUBLIC_SHOW_AD_PLACEHOLDERS = "false"
 
 # Turns the Next.js build into pages Netlify can serve. Without it every address is "Page not found".

@@ -1,12 +1,68 @@
-import { Inter, Noto_Sans_Arabic, Noto_Sans_Devanagari, Noto_Sans_Khmer, Noto_Sans_Thai } from "next/font/google";
+import localFont from "next/font/local";
 
-// Self-hosted at build time. A browser only fetches the files whose letters appear on the
-// page, so the extra scripts cost an English visitor nothing. Chinese and Japanese use the
-// device's own fonts: web versions weigh several megabytes.
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const khmer = Noto_Sans_Khmer({ subsets: ["khmer"], variable: "--font-khmer", display: "swap", preload: false });
-const thai = Noto_Sans_Thai({ subsets: ["thai"], variable: "--font-thai", display: "swap", preload: false });
-const arabic = Noto_Sans_Arabic({ subsets: ["arabic"], variable: "--font-arabic", display: "swap", preload: false });
-const hindi = Noto_Sans_Devanagari({ subsets: ["devanagari"], variable: "--font-hindi", display: "swap", preload: false });
+// Inter and Noto Sans (SIL Open Font License), kept here so that a build never depends on Google's servers.
+// A browser only fetches the files whose letters appear on the page, so the extra scripts cost an English
+// visitor nothing. Chinese and Japanese use the device's own fonts: web versions weigh several megabytes.
+const interLatin = localFont({
+  src: "../fonts/inter-latin.woff2",
+  weight: "100 900",
+  variable: "--font-inter",
+  display: "swap",
+  declarations: [{ prop: "unicode-range", value: "U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD" }],
+});
+const interVietnamese = localFont({
+  src: "../fonts/inter-vietnamese.woff2",
+  weight: "100 900",
+  variable: "--font-inter-vi",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB" }],
+});
+const interExtended = localFont({
+  src: "../fonts/inter-extended.woff2",
+  weight: "100 900",
+  variable: "--font-inter-ext",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF" }],
+});
+const khmer = localFont({
+  src: "../fonts/khmer.woff2",
+  weight: "100 900",
+  variable: "--font-khmer",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+1780-17FF, U+19E0-19FF, U+200C-200D, U+25CC" }],
+});
+const thai = localFont({
+  src: "../fonts/thai.woff2",
+  weight: "100 900",
+  variable: "--font-thai",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+2D7, U+303, U+331, U+E01-E5B, U+200C-200D, U+25CC" }],
+});
+const arabic = localFont({
+  src: "../fonts/arabic.woff2",
+  weight: "100 900",
+  variable: "--font-arabic",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+6??, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF?, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1" }],
+});
+const hindi = localFont({
+  src: "../fonts/devanagari.woff2",
+  weight: "100 900",
+  variable: "--font-hindi",
+  display: "swap",
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A" }],
+});
 
-export const fontVariables = [inter, khmer, thai, arabic, hindi].map((font) => font.variable).join(" ");
+export const fontVariables = [interLatin, interVietnamese, interExtended, khmer, thai, arabic, hindi].map((font) => font.variable).join(" ");

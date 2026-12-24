@@ -73,9 +73,9 @@ export function FeedbackButton({ t, errors, close }: Props) {
         type="button"
         onClick={open}
         aria-haspopup="dialog"
-        className={`btn btn-primary fixed end-4 bottom-4 z-20 min-h-12 rounded-full shadow-xl ring-1 ring-white/20 ${scrolled ? "" : "max-sm:invisible"}`}
+        className={`btn btn-primary fixed end-4 bottom-4 z-20 min-h-12 rounded-full max-sm:size-12 max-sm:px-0 shadow-xl ring-1 ring-white/20 ${scrolled ? "" : "max-sm:invisible"}`}
       >
-        <MessageCircle className="size-5" aria-hidden /> {t.button}
+        <MessageCircle className="size-5" aria-hidden /> <span className="max-sm:sr-only">{t.button}</span>
       </button>
 
       <dialog

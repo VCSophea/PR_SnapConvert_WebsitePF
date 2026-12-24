@@ -1,7 +1,7 @@
 # Local:       docker compose up --build
 # Production:  docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
 # Settings come from .env (copy .env.example).
-name: snapfetch
+name: snapconvert
 
 # Without a limit, logs slowly fill the disk.
 x-logging: &logging
@@ -13,7 +13,7 @@ x-logging: &logging
 services:
   redis:
     image: redis:8-alpine
-    container_name: snapfetch-redis
+    container_name: snapconvert-redis
     # A cache, plus the usage totals: saved to disk so a restart doesn't lose today's numbers.
     command: redis-server --save 300 1 --appendonly no --maxmemory 256mb --maxmemory-policy volatile-lru
     restart: unless-stopped
@@ -27,33 +27,32 @@ services:
       retries: 5
 
   backend:
-    image: snapfetch-backend
-    container_name: snapfetch-backend
+    image: snapconvert-backend
+    container_name: snapconvert-backend
     build:
       context: ./backend
       target: production
-      args:
-        REFRESH: ${BACKEND_REFRESH:-}
     restart: unless-stopped
     logging: *logging
     init: true
+    # It opens files from strangers, so it gets no more rights and memory than it needs.
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 256
+    mem_limit: ${BACKEND_MEMORY:-1200m}
     environment:
       REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
-      WEB_CONCURRENCY: ${WEB_CONCURRENCY:-2}
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY:-1}
       FRONTEND_ORIGINS: ${SITE_URL:-http://localhost:3000}
       TRUSTED_PROXY_HOPS: 0
-      RATE_LIMIT_EXTRACT: ${RATE_LIMIT_EXTRACT:-15}
-      RATE_LIMIT_DOWNLOAD: ${RATE_LIMIT_DOWNLOAD:-90}
-      COOKIES_FILE: ${COOKIES_FILE:-}
+      RATE_LIMIT_CONVERT: ${RATE_LIMIT_CONVERT:-20}
       TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
       TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:-}
       TELEGRAM_THREAD_ID: ${TELEGRAM_THREAD_ID:-}
-      NOTIFY_DOWNLOADS: ${NOTIFY_DOWNLOADS:-true}
+      NOTIFY_CONVERSIONS: ${NOTIFY_CONVERSIONS:-true}
       NOTIFY_ERRORS: ${NOTIFY_ERRORS:-true}
       SPAM_STRIKES: ${SPAM_STRIKES:-20}
       USAGE_REPORT_HOUR: ${USAGE_REPORT_HOUR:-1}
-    volumes:
-      - ./secrets:/secrets:ro
     ports:
       - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
     depends_on:
@@ -61,8 +60,8 @@ services:
         condition: service_healthy
 
   frontend:
-    image: snapfetch-frontend
-    container_name: snapfetch-frontend
+    image: snapconvert-frontend
+    container_name: snapconvert-frontend
     build:
       context: ./frontend
       args:

@@ -1,45 +1,343 @@
 {
   "meta": {
-    "title": "Tải video YouTube, TikTok, Facebook và Instagram",
-    "description": "Tải video TikTok không logo, Facebook, Instagram và YouTube miễn phí. Dán liên kết và lưu dưới dạng MP4, MP3 hoặc ảnh. Không cần đăng ký."
+    "title": "Chuyển đổi file miễn phí: ảnh, video, âm thanh, PDF",
+    "description": "Chuyển đổi ảnh, video, nhạc, PDF và file Office trực tuyến miễn phí. Hầu hết file không rời khỏi thiết bị của bạn. Không cần đăng ký, không có watermark."
+  },
+  "kinds": {
+    "image": "Hình ảnh",
+    "video": "Video",
+    "audio": "Âm thanh",
+    "pdf": "PDF",
+    "document": "Tài liệu",
+    "data": "Dữ liệu"
+  },
+  "hero": {
+    "badge": "Công cụ chuyển đổi file miễn phí và riêng tư",
+    "title": "Chuyển đổi mọi file.",
+    "accent": "Đẹp và đơn giản.",
+    "intro": "Ảnh, video, nhạc, PDF và file Office. Thả vào, chọn định dạng, xong."
+  },
+  "trust": [
+    "Riêng tư ngay từ đầu",
+    "Miễn phí, không cần đăng ký",
+    "Không có watermark"
+  ],
+  "drop": {
+    "title": "Thả file của bạn vào đây",
+    "release": "Thả ra để thêm file",
+    "text": "hoặc chọn từ thiết bị. Bạn cũng có thể dán file.",
+    "choose": "Chọn file",
+    "add": "Thêm file",
+    "local": "File ở lại trên thiết bị của bạn. Không có gì được tải lên.",
+    "server": "File Office được chuyển đổi trên máy chủ của chúng tôi và bị xóa ngay sau đó.",
+    "limit": "Tối đa {size} mỗi file"
+  },
+  "queue": {
+    "title": "File của bạn",
+    "to": "Chuyển sang",
+    "allTo": "Chuyển tất cả sang",
+    "convert": "Chuyển đổi",
+    "convertAll": "Chuyển đổi {count} file",
+    "converting": "Đang chuyển đổi",
+    "cancel": "Hủy",
+    "download": "Tải xuống",
+    "downloadAll": "Tải tất cả (ZIP)",
+    "clear": "Xóa tất cả",
+    "remove": "Bỏ",
+    "options": "Tùy chọn",
+    "applyAll": "Dùng cho mọi file",
+    "up": "Chuyển lên",
+    "down": "Chuyển xuống",
+    "waiting": "Đang chờ",
+    "done": "Xong",
+    "engine": "Đang tải bộ chuyển đổi, chỉ lần đầu",
+    "smaller": "Nhỏ hơn {percent}%",
+    "same": "Đã nhỏ nhất có thể",
+    "combined": "Tất cả trong một file",
+    "files": "{count} file",
+    "retry": "Thử lại",
+    "skipped": "Không dùng được các file này ở đây: {names}",
+    "ready": "File của bạn đã sẵn sàng"
+  },
+  "targets": {
+    "compress": "Làm nhỏ lại",
+    "merge": "Gộp thành một PDF",
+    "split": "Tách trang",
+    "rotate": "Xoay trang"
+  },
+  "options": {
+    "quality": "Chất lượng",
+    "size": "Kích thước tối đa",
+    "width": "Rộng",
+    "height": "Cao",
+    "keep": "Giữ nguyên",
+    "rotate": "Xoay",
+    "none": "Không",
+    "grayscale": "Đen trắng",
+    "background": "Nền",
+    "combine": "Đưa mọi ảnh vào một PDF",
+    "page": "Khổ trang",
+    "fit": "Bằng ảnh",
+    "resolution": "Độ phân giải",
+    "level": "Chất lượng",
+    "high": "Tốt nhất",
+    "medium": "Cân bằng",
+    "small": "File nhỏ nhất",
+    "mute": "Bỏ âm thanh",
+    "fps": "Khung hình mỗi giây",
+    "bitrate": "Chất lượng âm thanh",
+    "start": "Bắt đầu (giây)",
+    "end": "Kết thúc (giây)",
+    "pages": "Trang",
+    "pagesHint": "Tất cả, hoặc ví dụ 1-3, 5",
+    "separate": "Mỗi trang một file",
+    "dpi": "Độ nét"
+  },
+  "errors": {
+    "damaged": "File này bị hỏng hoặc không đúng loại như tên của nó.",
+    "noAudio": "Video này không có âm thanh.",
+    "memory": "File quá lớn cho trình duyệt. Hãy chọn kích thước nhỏ hơn hoặc dùng máy tính.",
+    "protected": "File này có mật khẩu. Hãy gỡ mật khẩu trước.",
+    "timeout": "Mất quá nhiều thời gian. Hãy thử file nhỏ hơn.",
+    "network": "Không thể kết nối. Kiểm tra mạng rồi thử lại.",
+    "tooLarge": "File này quá lớn.",
+    "busy": "Máy chủ đang bận. Hãy thử lại sau giây lát.",
+    "limited": "Quá nhiều yêu cầu. Chờ một phút rồi thử lại.",
+    "pages": "Kiểm tra số trang, ví dụ 1-3, 5.",
+    "needTwo": "Thêm ít nhất hai PDF để gộp.",
+    "failed": "Không thể chuyển đổi file này. Kiểm tra tùy chọn rồi thử lại."
+  },
+  "tools": {
+    "kicker": "Tất cả công cụ",
+    "title": "Bạn muốn chuyển đổi gì?",
+    "text": "Chọn một công cụ, hoặc thả file ở phía trên.",
+    "popular": "Phổ biến",
+    "more": "Công cụ khác",
+    "name": "{from} sang {to}"
+  },
+  "how": {
+    "kicker": "Ba bước",
+    "title": "Cách sử dụng",
+    "pair": "Cách chuyển {from} sang {to}",
+    "steps": [
+      {
+        "title": "Thêm file",
+        "text": "Thả vào, dán, hoặc chọn từ điện thoại hay máy tính. Có thể thêm nhiều file cùng lúc."
+      },
+      {
+        "title": "Chọn kết quả",
+        "text": "Chọn định dạng. Mở Tùy chọn để đặt chất lượng, kích thước hoặc trang."
+      },
+      {
+        "title": "Tải xuống",
+        "text": "Nhấn Chuyển đổi rồi lưu file, hoặc lấy tất cả trong một ZIP."
+      }
+    ]
+  },
+  "features": {
+    "kicker": "Vì sao chọn SnapConvert",
+    "title": "Nhanh và riêng tư",
+    "items": [
+      {
+        "title": "File vẫn là của bạn",
+        "text": "Ảnh, video, âm thanh, PDF và dữ liệu được chính trình duyệt của bạn chuyển đổi. Chúng không bao giờ được gửi cho chúng tôi."
+      },
+      {
+        "title": "Nhiều file cùng lúc",
+        "text": "Thêm cả thư mục ảnh, chuyển đổi cùng nhau và nhận một file ZIP."
+      },
+      {
+        "title": "Tùy chỉnh thật sự",
+        "text": "Đặt chất lượng, kích thước, độ phân giải, chất lượng âm thanh, điểm đầu và cuối, hoặc số trang."
+      },
+      {
+        "title": "Dùng được mọi nơi",
+        "text": "Mọi trình duyệt hiện đại trên iPhone, Android, Mac, Windows hay Linux. Không cần cài đặt."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Nên biết",
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "q": "SnapConvert có miễn phí không?",
+        "a": "Có. Không cần tài khoản, không watermark và không giới hạn mỗi ngày. Quảng cáo giúp duy trì trang web."
+      },
+      {
+        "q": "File của tôi có bị tải lên không?",
+        "a": "Ảnh, video, âm thanh, công cụ PDF và file dữ liệu được chuyển đổi trong trình duyệt và không rời khỏi thiết bị. Chỉ chuyển đổi Office, như Word sang PDF hoặc PDF sang Word, mới dùng máy chủ của chúng tôi. Các file đó bị xóa ngay sau khi chuyển đổi."
+      },
+      {
+        "q": "File có thể lớn đến mức nào?",
+        "a": "Tối đa 1 GB cho video, 500 MB cho âm thanh, 200 MB cho PDF, 100 MB cho ảnh và 25 MB cho file Office. Video rất lớn cũng cần thiết bị có đủ bộ nhớ."
+      },
+      {
+        "q": "Vì sao video đầu tiên chậm hơn?",
+        "a": "Trình duyệt phải tải bộ chuyển đổi video trước, khoảng 10 MB. Sau đó là sẵn sàng. Video dài cần thời gian vì chính thiết bị của bạn xử lý."
+      },
+      {
+        "q": "Có dùng được trên điện thoại không?",
+        "a": "Có. Chọn file từ ứng dụng ảnh hoặc tệp và lưu kết quả tương tự. Máy tính nhanh hơn với video dài."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "Chuyển {from} sang {to} miễn phí trực tuyến",
+    "description": "Chuyển {from} sang {to} trực tuyến miễn phí. Nhiều file cùng lúc, không cần đăng ký, không watermark. {about}",
+    "accent": "Chuyển đổi trực tuyến miễn phí",
+    "intro": "Biến {from} thành {to} trong vài giây. Nhiều file cùng lúc, không cần đăng ký.",
+    "about": "Tìm hiểu {from} và {to}",
+    "howQ": "Làm sao để chuyển {from} sang {to}?",
+    "howA": "Thêm file {from} ở trên, kiểm tra đã chọn {to}, rồi nhấn Chuyển đổi. Sau đó tải kết quả xuống.",
+    "whereQ": "File {from} của tôi có bị tải lên không?",
+    "whereLocal": "Không. Chính trình duyệt của bạn chuyển đổi, nên file không rời khỏi thiết bị.",
+    "whereServer": "Có. Việc chuyển đổi này cần phần mềm văn phòng đầy đủ nên chạy trên máy chủ của chúng tôi. File bị xóa ngay sau khi chuyển đổi và không ai xem nó.",
+    "manyQ": "Có thể chuyển nhiều file {from} cùng lúc không?",
+    "manyA": "Có. Thêm bao nhiêu tùy thích, chuyển đổi cùng nhau, rồi tải từng file hoặc một ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Chuyển đổi ảnh",
+      "metaTitle": "Chuyển đổi ảnh: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Chuyển đổi ảnh giữa JPG, PNG, WebP, AVIF, HEIC, GIF, SVG, TIFF, BMP và ICO. Miễn phí, riêng tư, ngay trong trình duyệt.",
+      "title": "Chuyển đổi ảnh",
+      "intro": "Đổi ảnh sang bất kỳ định dạng nào hoặc làm nhỏ lại. Mọi thứ diễn ra trên thiết bị của bạn."
+    },
+    "video": {
+      "name": "Chuyển đổi video",
+      "metaTitle": "Chuyển đổi video: MP4, MOV, WebM, MKV, GIF",
+      "description": "Chuyển video sang MP4, MOV, WebM, MKV, AVI hoặc GIF. Cắt, đổi kích thước hoặc bỏ âm thanh. Miễn phí và riêng tư.",
+      "title": "Chuyển đổi video",
+      "intro": "Tạo video phát được ở mọi nơi. Cắt, đổi độ phân giải hoặc biến thành GIF."
+    },
+    "audio": {
+      "name": "Chuyển đổi âm thanh",
+      "metaTitle": "Chuyển đổi âm thanh: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Chuyển nhạc và bản ghi âm sang MP3, WAV, M4A, OGG, FLAC và hơn nữa, hoặc tách âm thanh khỏi video. Miễn phí và riêng tư.",
+      "title": "Chuyển đổi âm thanh",
+      "intro": "Chuyển đổi bài hát, tin nhắn thoại và bản ghi âm, hoặc lưu âm thanh của video."
+    },
+    "pdf": {
+      "name": "Công cụ PDF",
+      "metaTitle": "Công cụ PDF miễn phí: gộp, tách, nén, chuyển đổi",
+      "description": "Gộp, tách, nén, xoay và chuyển đổi PDF trực tuyến miễn phí. Không cần đăng ký, không watermark.",
+      "title": "Công cụ PDF",
+      "intro": "Gộp, tách, thu nhỏ, xoay hoặc chuyển đổi PDF. Không thêm watermark."
+    },
+    "document": {
+      "name": "Chuyển đổi tài liệu",
+      "metaTitle": "Chuyển đổi tài liệu: Word, Excel, PowerPoint sang PDF",
+      "description": "Chuyển Word, Excel, PowerPoint, OpenDocument và văn bản sang PDF và ngược lại. Miễn phí, file bị xóa ngay.",
+      "title": "Chuyển đổi tài liệu",
+      "intro": "Biến file Word, Excel và PowerPoint thành PDF hoặc định dạng văn phòng khác."
+    },
+    "data": {
+      "name": "Chuyển đổi dữ liệu",
+      "metaTitle": "Chuyển đổi dữ liệu: CSV, JSON, XML, YAML",
+      "description": "Chuyển đổi giữa CSV, JSON, XML, YAML và TSV ngay trong trình duyệt. Miễn phí, riêng tư, dữ liệu không bị tải lên.",
+      "title": "Chuyển đổi dữ liệu",
+      "intro": "Chuyển bảng và cấu hình giữa CSV, JSON, XML và YAML. Dữ liệu ở lại trên thiết bị."
+    },
+    "compress-image": {
+      "name": "Nén ảnh",
+      "metaTitle": "Nén ảnh: làm nhỏ JPG và PNG",
+      "description": "Làm nhỏ ảnh JPG, PNG, WebP và AVIF. Chọn chất lượng và xem tiết kiệm được bao nhiêu. Miễn phí và riêng tư.",
+      "title": "Nén ảnh",
+      "intro": "Làm nhỏ ảnh cho email, biểu mẫu và trang web. Bạn chọn mức độ."
+    },
+    "resize-image": {
+      "name": "Đổi kích thước ảnh",
+      "metaTitle": "Đổi kích thước ảnh trực tuyến miễn phí",
+      "description": "Đổi chiều rộng và chiều cao ảnh JPG, PNG, WebP và AVIF. Nhiều ảnh cùng lúc, miễn phí và riêng tư.",
+      "title": "Đổi kích thước ảnh",
+      "intro": "Đặt chiều rộng hoặc chiều cao tối đa theo pixel. Tỷ lệ ảnh giữ nguyên."
+    },
+    "compress-video": {
+      "name": "Nén video",
+      "metaTitle": "Nén video: làm nhỏ MP4 trực tuyến",
+      "description": "Làm nhỏ video MP4, MOV, WebM, MKV và AVI để gửi tin nhắn và email. Miễn phí, riêng tư, không watermark.",
+      "title": "Nén video",
+      "intro": "Làm video đủ nhỏ để gửi. Chọn độ phân giải thấp hơn để tiết kiệm thêm."
+    },
+    "merge-pdf": {
+      "name": "Gộp PDF",
+      "metaTitle": "Gộp PDF: ghép file PDF miễn phí",
+      "description": "Ghép nhiều PDF thành một theo thứ tự bạn chọn. Miễn phí, không cần đăng ký, file ở lại trên thiết bị.",
+      "title": "Gộp PDF",
+      "intro": "Thêm các PDF, sắp xếp thứ tự và lưu thành một file."
+    },
+    "split-pdf": {
+      "name": "Tách PDF",
+      "metaTitle": "Tách PDF: lấy trang ra miễn phí",
+      "description": "Lấy trang ra khỏi PDF, hoặc lưu mỗi trang thành một file. Miễn phí, không cần đăng ký, file ở lại trên thiết bị.",
+      "title": "Tách PDF",
+      "intro": "Chỉ giữ các trang bạn cần, hoặc lưu mỗi trang thành một file."
+    },
+    "compress-pdf": {
+      "name": "Nén PDF",
+      "metaTitle": "Nén PDF: giảm dung lượng PDF miễn phí",
+      "description": "Làm nhỏ PDF cho email và biểu mẫu. Chữ vẫn nét và tìm kiếm được. Miễn phí và riêng tư.",
+      "title": "Nén PDF",
+      "intro": "Thu nhỏ ảnh bên trong PDF. Chữ vẫn sắc nét."
+    },
+    "rotate-pdf": {
+      "name": "Xoay PDF",
+      "metaTitle": "Xoay trang PDF trực tuyến miễn phí",
+      "description": "Xoay tất cả hoặc một số trang PDF rồi lưu. Miễn phí, không cần đăng ký, file ở lại trên thiết bị.",
+      "title": "Xoay PDF",
+      "intro": "Xoay các trang nằm ngang về đúng chiều, tất cả hoặc chỉ vài trang."
+    }
+  },
+  "facts": {
+    "jpg": "JPG là định dạng ảnh mở được trên mọi điện thoại, máy tính và trang web.",
+    "png": "PNG giữ mọi chi tiết và vùng trong suốt, nên hợp với logo và ảnh chụp màn hình.",
+    "webp": "WebP giúp ảnh web nhỏ hơn, nhưng một số ứng dụng cũ không mở được.",
+    "avif": "AVIF là định dạng mới có file rất nhỏ mà nhiều ứng dụng chưa mở được.",
+    "heic": "HEIC là cách iPhone lưu ảnh. Nhiều ứng dụng Windows và Android không mở được.",
+    "gif": "GIF phát ảnh động ngắn, không tiếng ở hầu hết mọi nơi.",
+    "svg": "SVG là hình vẽ từ các hình khối, nét ở mọi kích thước, nhưng nhiều ứng dụng không mở được.",
+    "tiff": "TIFF dùng cho quét và in ấn, file rất lớn.",
+    "ico": "ICO là định dạng biểu tượng cho trang web và Windows.",
+    "mp4": "MP4 phát được trên hầu hết điện thoại, TV, máy tính và ứng dụng mạng xã hội.",
+    "mov": "MOV là định dạng iPhone và Mac quay, một số thiết bị khác không phát được.",
+    "mkv": "MKV phổ biến với phim, nhưng nhiều TV, điện thoại và phần mềm dựng không mở được.",
+    "webm": "WebM là định dạng video nhỏ dành cho trang web.",
+    "avi": "AVI là định dạng video Windows cũ với file lớn.",
+    "mp3": "MP3 phát trên mọi thiết bị và file nhỏ.",
+    "wav": "WAV là âm thanh không nén để chỉnh sửa, nên file lớn.",
+    "m4a": "M4A là định dạng âm thanh của iPhone và Apple Music.",
+    "ogg": "OGG là định dạng âm thanh mở dùng trong game và ứng dụng chat.",
+    "flac": "FLAC giữ trọn chất lượng âm thanh trong file lớn.",
+    "m4r": "M4R là định dạng nhạc chuông iPhone, dài tối đa 30 giây.",
+    "pdf": "PDF trông giống nhau trên mọi thiết bị, dễ in và chia sẻ.",
+    "docx": "File Word dễ chỉnh sửa, nhưng có thể trông khác trên thiết bị khác.",
+    "xlsx": "File Excel chứa bảng, công thức và biểu đồ.",
+    "pptx": "File PowerPoint chứa các trang trình chiếu.",
+    "txt": "TXT là văn bản thuần không định dạng.",
+    "odt": "ODT là định dạng tài liệu của LibreOffice và OpenOffice.",
+    "csv": "CSV là bảng đơn giản mà Excel, Google Sheets và cơ sở dữ liệu đọc được.",
+    "json": "JSON là định dạng dữ liệu mà ứng dụng và trang web trao đổi.",
+    "xml": "XML là định dạng dữ liệu có cấu trúc dùng trong nhiều hệ thống cũ.",
+    "yaml": "YAML là định dạng cấu hình dễ đọc.",
+    "md": "Markdown là văn bản thuần với ký hiệu đơn giản cho tiêu đề và danh sách.",
+    "html": "HTML là ngôn ngữ của trang web."
+  },
+  "footer": {
+    "about": "Chuyển đổi ảnh, video, âm thanh, PDF và file Office, riêng tư và miễn phí.",
+    "notice": "Chỉ chuyển đổi file của bạn hoặc file bạn được phép dùng.",
+    "legal": "Pháp lý và trợ giúp",
+    "terms": "Điều khoản dịch vụ",
+    "privacy": "Chính sách quyền riêng tư",
+    "dmca": "DMCA",
+    "contact": "Liên hệ"
   },
   "nav": {
     "home": "Trang chủ",
-    "platforms": "Nền tảng",
     "language": "Ngôn ngữ",
     "theme": "Chuyển giao diện sáng và tối",
     "skip": "Đến nội dung chính",
     "close": "Đóng"
-  },
-  "hero": {
-    "badge": "Công cụ tải tất cả trong một",
-    "title": "Tải từ mạng xã hội",
-    "accent": "Video và ảnh tức thì",
-    "intro": "Miễn phí, nhanh, không logo. Hỗ trợ {platforms}."
-  },
-  "form": {
-    "label": "Liên kết bài đăng",
-    "placeholder": "Dán liên kết bài đăng vào đây…",
-    "placeholderFor": "Dán liên kết {name} vào đây…",
-    "paste": "Dán",
-    "clear": "Xóa",
-    "download": "Tải xuống",
-    "loading": "Đang tìm",
-    "supports": "Hỗ trợ",
-    "note": "Miễn phí · Không cần đăng ký · Không lưu tệp nào tại đây"
-  },
-  "errors": {
-    "empty": "Hãy dán liên kết bài đăng trước.",
-    "clipboardEmpty": "Bộ nhớ tạm đang trống. Hãy sao chép liên kết bài đăng trước.",
-    "clipboardBlocked": "Trình duyệt đã chặn bộ nhớ tạm. Hãy nhấn giữ ô nhập để dán.",
-    "unsupported": "Hãy dán liên kết của một bài đăng trên {anyPlatform}.",
-    "private": "Bài đăng này ở chế độ riêng tư hoặc cần đăng nhập nên không tải được.",
-    "notFound": "Bài đăng đã bị xóa, không có ở khu vực của chúng tôi, hoặc liên kết sai.",
-    "noMedia": "Bài đăng này không có video hay ảnh để tải.",
-    "limited": "Quá nhiều yêu cầu. Hãy đợi một phút rồi thử lại.",
-    "retry": "Hiện chưa đọc được bài đăng này. Hãy thử lại sau giây lát.",
-    "blocked": "Trang này hiện đang chặn máy chủ của chúng tôi. Các trang khác vẫn hoạt động.",
-    "network": "Không kết nối được máy chủ. Hãy kiểm tra mạng rồi thử lại."
   },
   "feedback": {
     "button": "Góp ý",
@@ -59,406 +357,5 @@
     "empty": "Hãy viết tin nhắn trước.",
     "failed": "Không gửi được tin nhắn. Hãy thử lại sau giây lát."
   },
-  "result": {
-    "title": "Tệp của bạn đã sẵn sàng",
-    "another": "Tải liên kết khác",
-    "starting": "Đang bắt đầu",
-    "video": "Video",
-    "photo": "Ảnh",
-    "audio": "Âm thanh",
-    "noWatermark": "Không logo",
-    "withWatermark": "Có logo",
-    "noSound": "Bản gốc không có tiếng",
-    "best": "Nên chọn",
-    "more": "Tùy chọn khác",
-    "cover": "Ảnh bìa",
-    "allFiles": "Tất cả tệp",
-    "original": "Chất lượng gốc",
-    "withoutSound": "Không có tiếng",
-    "copyCaption": "Sao chép chú thích",
-    "copied": "Đã sao chép"
-  },
-  "how": {
-    "kicker": "Đơn giản, dễ dùng",
-    "title": "Cách sử dụng",
-    "titleFor": "Cách tải từ {name}",
-    "text": "Từ liên kết đến tệp chỉ với ba bước.",
-    "copy": {
-      "title": "Sao chép liên kết",
-      "text": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết."
-    },
-    "paste": {
-      "title": "Dán vào đây",
-      "text": "Chạm Dán và việc tìm kiếm sẽ tự bắt đầu. Liên kết rút gọn như youtu.be, fb.watch và pin.it cũng dùng được."
-    },
-    "save": {
-      "title": "Lưu tệp",
-      "text": "Chọn chất lượng video, ảnh hoặc MP3. Tệp được lưu vào thư mục Tải xuống."
-    }
-  },
-  "features": {
-    "kicker": "Dành cho nhu cầu hằng ngày",
-    "title": "Vì sao chọn SnapFetch?",
-    "text": "Đủ những gì bạn cần để lưu bài đăng, không rườm rà.",
-    "items": [
-      {
-        "title": "Không logo",
-        "text": "Video TikTok lấy từ tệp gốc, không có logo đè lên hình."
-      },
-      {
-        "title": "Miễn phí, không cần tài khoản",
-        "text": "Không cài đặt, không đăng ký và không giới hạn số lượt mỗi ngày."
-      },
-      {
-        "title": "HD khi có sẵn",
-        "text": "Chọn tới 4K để xem nét hơn, hoặc tệp nhỏ để tiết kiệm dữ liệu."
-      },
-      {
-        "title": "Dùng trên mọi thiết bị",
-        "text": "Bất kỳ trình duyệt hiện đại nào trên iPhone, Android, Mac hoặc PC."
-      }
-    ]
-  },
-  "faq": {
-    "kicker": "Thông tin cần biết",
-    "title": "Câu hỏi thường gặp",
-    "items": [
-      {
-        "q": "SnapFetch có miễn phí không?",
-        "a": "Có. Không cần tài khoản, không cần cài ứng dụng và không giới hạn mỗi ngày. Quảng cáo chi trả cho máy chủ. Chúng tôi giới hạn số yêu cầu mỗi phút để bot không làm chậm trang."
-      },
-      {
-        "q": "Hỗ trợ những liên kết và định dạng nào?",
-        "a": "Bài đăng công khai trên {platforms}. Video lưu thành MP4, âm thanh thành MP3 và ảnh thành tệp hình."
-      },
-      {
-        "q": "Các bạn có giữ bản sao video không?",
-        "a": "Không. Khi bạn tải, tệp đi từ nền tảng qua máy chủ của chúng tôi đến thiết bị của bạn và không được lưu lại ở đây."
-      },
-      {
-        "q": "Có dùng được trên điện thoại không?",
-        "a": "Có, trên mọi trình duyệt hiện đại. Với iPhone, Safari lưu tệp trong ứng dụng Tệp, mục Tải về. Với Android, tệp nằm trong thư mục Tải xuống."
-      },
-      {
-        "q": "Tải những video này có hợp pháp không?",
-        "a": "Tải bài của chính bạn hoặc bài bạn được phép dùng thì không sao. Phần lớn bài khác được bảo vệ bởi bản quyền và điều khoản của nền tảng, vì vậy hãy hỏi tác giả trước khi sử dụng lại."
-      }
-    ]
-  },
-  "more": {
-    "title": "Công cụ tải khác",
-    "link": "Tải video {name}"
-  },
-  "footer": {
-    "about": "Lưu video, ảnh và âm thanh công khai từ các mạng xã hội bạn dùng.",
-    "legal": "Pháp lý và trợ giúp",
-    "terms": "Điều khoản dịch vụ",
-    "privacy": "Chính sách quyền riêng tư",
-    "dmca": "DMCA",
-    "contact": "Liên hệ",
-    "notice": "Chúng tôi không lưu trữ nội dung nào. Chỉ tải bài đăng bạn sở hữu hoặc được phép sử dụng. Không liên kết với {anyPlatform}."
-  },
-  "ad": "Quảng cáo",
-  "platforms": {
-    "tiktok": {
-      "metaTitle": "Tải video TikTok không logo, chất lượng HD",
-      "description": "Tải video TikTok không logo chất lượng HD, lưu ảnh từ bài trình chiếu hoặc chỉ lấy âm thanh MP3. Miễn phí, không cần ứng dụng hay đăng ký.",
-      "title": "Tải video TikTok",
-      "accent": "Không logo",
-      "intro": "Dán liên kết TikTok để lưu video sạch, ảnh trong bài trình chiếu hoặc âm thanh dạng MP3.",
-      "copy": "Trong TikTok, chạm Chia sẻ trên video rồi chọn Sao chép liên kết. Trên máy tính, hãy sao chép từ thanh địa chỉ.",
-      "faqs": [
-        {
-          "q": "Có thật sự không còn logo không?",
-          "a": "Có. Chúng tôi dùng tệp video gốc mà TikTok phát, không có logo. Nếu chỉ có bản có logo, nút tải sẽ ghi rõ trước khi bạn tải."
-        },
-        {
-          "q": "Vì sao chất lượng cao nhất không mở được trên máy tính?",
-          "a": "TikTok thường lưu kích thước lớn nhất ở chuẩn H.265 mà một số trình phát cũ không mở được. Tệp ghi H.265 mở được bằng VLC, hoặc bạn chọn bản không có ghi chú đó."
-        },
-        {
-          "q": "Có tải được bài trình chiếu ảnh TikTok không?",
-          "a": "Có. Dán liên kết bài trình chiếu và mỗi ảnh sẽ có nút tải riêng."
-        },
-        {
-          "q": "Có lưu được video từ tài khoản riêng tư không?",
-          "a": "Không. Chỉ tải được bài đăng mà ai cũng xem được khi chưa đăng nhập."
-        }
-      ]
-    },
-    "facebook": {
-      "metaTitle": "Tải video Facebook và Reels chất lượng HD",
-      "description": "Tải video và Reels công khai trên Facebook ở chất lượng HD hoặc SD, hoặc lưu âm thanh MP3. Dùng được liên kết fb.watch. Miễn phí, không đăng ký.",
-      "title": "Tải video Facebook",
-      "accent": "Reels, video và ảnh",
-      "intro": "Dán liên kết video, Reel hoặc bài đăng ảnh công khai trên Facebook rồi chọn nội dung muốn lưu.",
-      "copy": "Chạm Chia sẻ dưới video hoặc Reel rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Vì sao báo bài đăng cần đăng nhập?",
-          "a": "Video được chia sẻ với bạn bè hoặc nhóm chứ không phải mọi người. Chỉ tải được video đặt ở chế độ Công khai."
-        },
-        {
-          "q": "Vì sao tải bản HD bắt đầu chậm?",
-          "a": "Facebook thường lưu hình HD và âm thanh thành hai tệp riêng. Chúng tôi ghép chúng trong lúc bạn tải nên trình duyệt không hiển thị được tổng dung lượng."
-        },
-        {
-          "q": "Có tải được ảnh Facebook không?",
-          "a": "Được. Dán liên kết ảnh hoặc bài đăng công khai. Nếu có nhiều ảnh, bạn có thể lưu tất cả trong một tệp ZIP."
-        }
-      ]
-    },
-    "instagram": {
-      "metaTitle": "Tải Instagram: lưu Reels, video và ảnh",
-      "description": "Tải Reels, video, ảnh và bài nhiều ảnh trên Instagram với chất lượng cao. Miễn phí ngay trên trình duyệt, không cần đăng nhập Instagram.",
-      "title": "Tải từ Instagram",
-      "accent": "Reels, video và ảnh",
-      "intro": "Dán liên kết Reel, bài đăng hoặc bài nhiều ảnh công khai và lưu mọi ảnh, video trong đó.",
-      "copy": "Chạm biểu tượng chia sẻ trên bài đăng hoặc Reel rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Tôi có cần đăng nhập Instagram không?",
-          "a": "Không, và chúng tôi không bao giờ hỏi mật khẩu. Nếu một trang kiểu này đòi đăng nhập Instagram, hãy đóng nó lại."
-        },
-        {
-          "q": "Có tải được Stories không?",
-          "a": "Đôi khi. Instagram giới hạn người xem được Stories, nên ngay cả tin công khai chúng tôi cũng không phải lúc nào cũng lấy được."
-        },
-        {
-          "q": "Có tải được từ tài khoản riêng tư không?",
-          "a": "Không, kể cả khi bạn theo dõi tài khoản đó. Chúng tôi chỉ thấy nội dung công khai."
-        },
-        {
-          "q": "Chủ tài khoản có nhận được thông báo không?",
-          "a": "Instagram không báo cho họ khi bài công khai được tải theo cách này. Nếu bạn định dùng lại tác phẩm, hãy xin phép trước."
-        }
-      ]
-    },
-    "pinterest": {
-      "metaTitle": "Tải video và ảnh Pinterest",
-      "description": "Tải video Pinterest dạng MP4 và ảnh ở kích thước đầy đủ. Dùng được liên kết rút gọn pin.it. Miễn phí, không cần đăng ký.",
-      "title": "Tải từ Pinterest",
-      "accent": "Video và hình ảnh",
-      "intro": "Dán một ghim để lưu video dạng MP4 hoặc ảnh ở kích thước lớn nhất mà Pinterest có.",
-      "copy": "Mở ghim, chạm biểu tượng chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Ảnh có kích thước bao nhiêu?",
-          "a": "Chúng tôi cung cấp bản tải lên gốc nếu Pinterest còn giữ, không phải ảnh xem trước nhỏ trên bảng tin."
-        },
-        {
-          "q": "Có tải được cả bảng không?",
-          "a": "Không. Hãy dán từng ghim một."
-        },
-        {
-          "q": "Tôi dùng ảnh trong sản phẩm của mình được không?",
-          "a": "Không, nếu chưa được phép. Ghim thường thuộc về nhiếp ảnh gia hoặc nhà thiết kế, hãy xem liên kết nguồn trên ghim."
-        }
-      ]
-    },
-    "youtube": {
-      "metaTitle": "Tải video YouTube: MP4, Shorts và MP3",
-      "description": "Dán liên kết video hoặc Shorts trên YouTube, chọn chất lượng từ 144p đến 4K, hoặc chỉ lưu âm thanh MP3. Miễn phí, không cần đăng ký.",
-      "title": "Tải video YouTube",
-      "accent": "Video, Shorts và MP3",
-      "intro": "Dán liên kết video hoặc Shorts trên YouTube, chọn chất lượng từ 144p đến 4K, hoặc chỉ lưu âm thanh MP3.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Tôi nên chọn chất lượng nào?",
-          "a": "1080p trở xuống phát được trên hầu hết điện thoại và máy tính. Tệp 2K và 4K lớn hơn nhiều và dùng định dạng VP9, nên thiết bị cũ có thể cần trình phát như VLC."
-        },
-        {
-          "q": "Tôi có thể chỉ tải âm thanh không?",
-          "a": "Có. Chọn MP3 để phát ở mọi nơi, hoặc M4A để giữ âm thanh gốc không qua chuyển đổi."
-        }
-      ]
-    },
-    "x": {
-      "metaTitle": "Tải video Twitter (X): video, GIF và ảnh",
-      "description": "Dán liên kết bài đăng trên X (Twitter) để lưu video, GIF hoặc ảnh kích thước đầy đủ. Miễn phí, không cần đăng ký.",
-      "title": "Tải video X (Twitter)",
-      "accent": "Video, GIF và ảnh",
-      "intro": "Dán liên kết bài đăng trên X (Twitter) để lưu video, GIF hoặc ảnh kích thước đầy đủ.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Vì sao GIF được lưu thành MP4?",
-          "a": "X chuyển mọi GIF thành video ngắn không tiếng. Chúng tôi lưu đúng tệp gốc đó, nét hơn và nhẹ hơn GIF thật."
-        }
-      ]
-    },
-    "threads": {
-      "metaTitle": "Tải video Threads: Video và ảnh",
-      "description": "Dán liên kết bài đăng công khai trên Threads để lưu mọi video và ảnh trong đó. Miễn phí, không cần đăng ký.",
-      "title": "Tải video Threads",
-      "accent": "Video và ảnh",
-      "intro": "Dán liên kết bài đăng công khai trên Threads để lưu mọi video và ảnh trong đó.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Tôi có thể lưu tất cả ảnh cùng lúc không?",
-          "a": "Có. Khi bài đăng có nhiều ảnh hoặc video, một nút sẽ lưu tất cả vào một tệp ZIP."
-        }
-      ]
-    },
-    "linkedin": {
-      "metaTitle": "Tải video LinkedIn: Video và ảnh",
-      "description": "Dán liên kết bài đăng công khai trên LinkedIn để lưu video, ảnh, hoặc âm thanh dạng MP3. Miễn phí, không cần đăng ký.",
-      "title": "Tải video LinkedIn",
-      "accent": "Video và ảnh",
-      "intro": "Dán liên kết bài đăng công khai trên LinkedIn để lưu video, ảnh, hoặc âm thanh dạng MP3.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Vì sao một số bài đăng không mở được?",
-          "a": "LinkedIn chỉ hiển thị nhiều bài đăng cho thành viên đã đăng nhập. Chúng tôi chỉ tải được bài mà ai cũng xem được."
-        }
-      ]
-    },
-    "twitch": {
-      "metaTitle": "Tải video Twitch: Clip HD",
-      "description": "Dán liên kết clip Twitch để lưu tới 1080p, hoặc giữ âm thanh dạng MP3. Miễn phí, không cần đăng ký.",
-      "title": "Tải video Twitch",
-      "accent": "Clip HD",
-      "intro": "Dán liên kết clip Twitch để lưu tới 1080p, hoặc giữ âm thanh dạng MP3.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Tôi có thể tải cả buổi phát trực tiếp không?",
-          "a": "Không, chỉ hỗ trợ clip. Hãy tạo clip cho khoảnh khắc bạn muốn rồi dán liên kết vào đây."
-        }
-      ]
-    },
-    "dailymotion": {
-      "metaTitle": "Tải video Dailymotion: Video HD và MP3",
-      "description": "Dán liên kết Dailymotion để lưu video với chất lượng bạn muốn, hoặc dạng MP3. Miễn phí, không cần đăng ký.",
-      "title": "Tải video Dailymotion",
-      "accent": "Video HD và MP3",
-      "intro": "Dán liên kết Dailymotion để lưu video với chất lượng bạn muốn, hoặc dạng MP3.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Vì sao trình duyệt không hiện tổng dung lượng?",
-          "a": "Dailymotion gửi video thành từng phần nhỏ. Chúng tôi ghép lại trong lúc bạn tải, nên chỉ biết dung lượng khi tải xong."
-        }
-      ]
-    },
-    "snapchat": {
-      "metaTitle": "Tải video Snapchat: Video Spotlight",
-      "description": "Dán liên kết video Snapchat Spotlight để lưu lại, hoặc giữ âm thanh dạng MP3. Miễn phí, không cần đăng ký.",
-      "title": "Tải video Snapchat",
-      "accent": "Video Spotlight",
-      "intro": "Dán liên kết video Snapchat Spotlight để lưu lại, hoặc giữ âm thanh dạng MP3.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Tôi có thể lưu Snap hoặc Story riêng tư không?",
-          "a": "Không, chỉ hỗ trợ video Spotlight công khai. Snap gửi giữa bạn bè là riêng tư và chúng tôi không xem được."
-        }
-      ]
-    },
-    "reddit": {
-      "metaTitle": "Tải video Reddit: Video, GIF và album ảnh",
-      "description": "Dán liên kết bài đăng Reddit để lưu video có tiếng, hoặc tất cả ảnh. Miễn phí, không cần đăng ký.",
-      "title": "Tải video Reddit",
-      "accent": "Video, GIF và album ảnh",
-      "intro": "Dán liên kết bài đăng Reddit để lưu video có tiếng, hoặc tất cả ảnh.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Video có giữ được âm thanh không?",
-          "a": "Có. Reddit lưu hình và tiếng thành các tệp riêng, và chúng tôi ghép lại trong lúc bạn tải."
-        }
-      ]
-    },
-    "vimeo": {
-      "metaTitle": "Tải video Vimeo: Video HD và MP3",
-      "description": "Dán liên kết Vimeo để lưu video với chất lượng bạn muốn, hoặc dạng MP3. Miễn phí, không cần đăng ký.",
-      "title": "Tải video Vimeo",
-      "accent": "Video HD và MP3",
-      "intro": "Dán liên kết Vimeo để lưu video với chất lượng bạn muốn, hoặc dạng MP3.",
-      "copy": "Mở bài đăng trong ứng dụng, chạm Chia sẻ rồi chọn Sao chép liên kết.",
-      "faqs": [
-        {
-          "q": "Vì sao một số video báo là riêng tư?",
-          "a": "Chủ video có thể đặt mật khẩu hoặc giới hạn nơi phát. Những video đó không tải được ở đây."
-        }
-      ]
-    }
-  },
-  "tools": {
-    "youtube-mp3": {
-      "name": "YouTube sang MP3",
-      "metaTitle": "Chuyển YouTube sang MP3 miễn phí (YT to MP3)",
-      "description": "Chuyển video hoặc Shorts trên YouTube sang MP3 trực tuyến. Dán liên kết, lưu âm thanh dạng MP3 hoặc M4A. Miễn phí, không cần cài app hay đăng ký.",
-      "title": "Chuyển YouTube sang MP3",
-      "accent": "Miễn phí, trực tuyến",
-      "intro": "Dán liên kết YouTube và chỉ lưu âm thanh dạng MP3, hoặc M4A với chất lượng gốc.",
-      "faqs": [
-        {
-          "q": "YTMP3 nghĩa là gì?",
-          "a": "Đó là viết tắt của YouTube to MP3: lưu âm thanh của video thành tệp MP3. Dán liên kết vào đây rồi chọn MP3. Chúng tôi không liên quan đến các trang khác dùng tên này."
-        },
-        {
-          "q": "Nên chọn MP3 hay M4A?",
-          "a": "MP3 phát được trên mọi điện thoại, máy tính và dàn âm thanh xe hơi. M4A giữ âm thanh gốc không qua chuyển đổi."
-        }
-      ]
-    },
-    "youtube-shorts": {
-      "name": "Tải YouTube Shorts",
-      "metaTitle": "Tải YouTube Shorts chất lượng HD",
-      "description": "Tải YouTube Shorts dạng MP4 chất lượng HD, hoặc chỉ lưu âm thanh MP3. Chỉ cần dán liên kết. Miễn phí, không cần cài app hay đăng ký.",
-      "title": "Tải YouTube Shorts",
-      "accent": "Chất lượng HD",
-      "intro": "Dán liên kết YouTube Shorts để lưu video dọc dạng MP4, hoặc chỉ âm thanh dạng MP3.",
-      "faqs": [
-        {
-          "q": "Làm sao để sao chép liên kết Shorts?",
-          "a": "Mở Shorts trong ứng dụng YouTube, nhấn Chia sẻ rồi Sao chép đường liên kết. Trên máy tính, sao chép thanh địa chỉ."
-        },
-        {
-          "q": "Shorts đã lưu có tiếng không?",
-          "a": "Có. YouTube thường lưu hình và tiếng riêng, chúng tôi ghép lại khi bạn tải xuống."
-        }
-      ]
-    },
-    "tiktok-mp3": {
-      "name": "TikTok sang MP3",
-      "metaTitle": "TikTok sang MP3: tải nhạc TikTok miễn phí",
-      "description": "Lưu âm thanh của video TikTok dạng MP3. Dán liên kết để tải nhạc hoặc giọng nói. Miễn phí, không cần cài app hay đăng ký.",
-      "title": "TikTok sang MP3",
-      "accent": "Tải nhạc TikTok",
-      "intro": "Dán liên kết TikTok và chỉ lưu nhạc hoặc giọng nói thành tệp MP3.",
-      "faqs": [
-        {
-          "q": "Tôi có thể lấy nhạc từ bài trình chiếu ảnh không?",
-          "a": "Có. Dán liên kết bài trình chiếu rồi chọn MP3 trong phần âm thanh."
-        },
-        {
-          "q": "Tôi có thể dùng MP3 trong video của mình không?",
-          "a": "Chỉ khi bạn được phép. Bài hát và giọng nói thường có chủ sở hữu, hãy xin phép trước hoặc chọn nhạc bạn có quyền dùng."
-        }
-      ]
-    },
-    "instagram-reels": {
-      "name": "Tải Instagram Reels",
-      "metaTitle": "Tải Instagram Reels chất lượng HD",
-      "description": "Tải Instagram Reels công khai dạng MP4 chất lượng HD, hoặc lưu âm thanh MP3. Miễn phí, không cần đăng nhập Instagram.",
-      "title": "Tải Instagram Reels",
-      "accent": "Chất lượng HD",
-      "intro": "Dán liên kết Reel công khai để lưu video dạng MP4, hoặc chỉ âm thanh dạng MP3.",
-      "faqs": [
-        {
-          "q": "Làm sao để sao chép liên kết Reel?",
-          "a": "Mở Reel, nhấn biểu tượng chia sẻ rồi Sao chép liên kết. Trên máy tính, sao chép thanh địa chỉ."
-        },
-        {
-          "q": "Tôi có thể chỉ lưu âm thanh của Reel không?",
-          "a": "Có. Chọn MP3 trong phần âm thanh."
-        }
-      ]
-    }
-  }
+  "ad": "Quảng cáo"
 }

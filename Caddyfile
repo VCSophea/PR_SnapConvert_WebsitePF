@@ -4,7 +4,8 @@
 
 	handle /api/* {
 		request_body {
-			max_size 16KB
+			# A little above the API's 25 MB file limit, so the API can answer with a clear message.
+			max_size 27MB
 		}
 		reverse_proxy backend:8000
 	}

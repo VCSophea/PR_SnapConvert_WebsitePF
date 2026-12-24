@@ -34,28 +34,13 @@ say "API"
 has "Healthy, with Redis" "$(get "$site/api/health")" '"store":"redis"'
 check "Other websites can't use the API" "$(get -o /dev/null -D - -H 'Origin: https://other-site.test' "$site/api/health" | grep -ci '^access-control-allow-origin')" 0
 
-say "Real lookups (this is where a blocked server IP shows up)"
-lookup() {
-  local out
-  out=$(get --max-time 60 -w '\n%{http_code}' -H 'Content-Type: application/json' -d "{\"url\":\"$2\"}" "$site/api/extract" 2>&1)
-  if [ "${out##*$'\n'}" = 200 ]; then pass "$1"; else fail "$1: $(head -c 200 <<< "$out" | tr '\n' ' ')"; fi
-}
-# Public posts. If one gets deleted, replace the link here.
-results=$(
-  lookup TikTok https://www.tiktok.com/@tiktok/video/7106594312292453675 &
-  lookup YouTube 'https://www.youtube.com/watch?v=aqz-KE-bpKQ' &
-  lookup Reddit https://www.reddit.com/r/aww/comments/90bu6w/ &
-  lookup Vimeo https://vimeo.com/1084537 &
-  lookup X https://x.com/i/status/719944021058060289 &
-  lookup Twitch https://clips.twitch.tv/FaintLightGullWholeWheat &
-  lookup Dailymotion https://www.dailymotion.com/video/x89eyek &
-  lookup Facebook https://www.facebook.com/reel/1195289147628387 &
-  lookup Instagram https://www.instagram.com/reel/Chunk8-jurw &
-  lookup Pinterest https://www.pinterest.com/pin/664281013778109217 &
-  wait
-)
-printf '%s\n' "$results"
-[[ $results == *FAIL* ]] && failed=1
+say "Converters"
+check "Video converter file" "$(code "$site/engines/ffmpeg/ffmpeg-core.bin")" 200
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+printf 'name,city\nDara,Phnom Penh\n' > "$tmp/check.csv"
+get --max-time 100 -H 'Content-Type: application/octet-stream' --data-binary "@$tmp/check.csv" -o "$tmp/check.pdf" "$site/api/convert?source=csv&target=pdf"
+if [ "$(head -c 5 "$tmp/check.pdf" 2>/dev/null)" = "%PDF-" ]; then pass "A real document becomes a PDF"; else fail "Document conversion: $(head -c 200 "$tmp/check.pdf" 2>/dev/null)"; fi
 
 if [ "$failed" = 0 ]; then say "All checks passed."; else say "Some checks failed."; fi
 exit "$failed"

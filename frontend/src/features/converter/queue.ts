@@ -23,6 +23,8 @@ export interface Preset {
   /** What the page is about. New files get this result when their format allows it. */
   from?: Format[];
   to?: Target;
+  /** For pages such as "Compress image to 100 KB". */
+  maxKb?: number;
 }
 
 interface State {
@@ -77,7 +79,7 @@ export function addFiles(files: File[]) {
     }
     // Files like the ones already here most likely want the same result.
     const like = [...added, ...state.items].find((item) => item.format === format);
-    added.push({ id: ++nextId, file, format, target: like?.target ?? fits(format) ?? targetsOf(format)[0], options: like?.options ?? defaultOptions, ...fresh });
+    added.push({ id: ++nextId, file, format, target: like?.target ?? fits(format) ?? targetsOf(format)[0], options: like?.options ?? { ...defaultOptions, maxKb: preset.maxKb ?? 0 }, ...fresh });
   }
   set({ items: [...state.items, ...added], skipped });
 }
@@ -165,7 +167,7 @@ export async function start() {
       if (!(error instanceof ConvertError)) console.error(error);
       patch(ids, { status: "error", error: key, loading: false });
       // The server already knows about its own errors, and a visitor's typing mistake isn't a fault.
-      if (!needsServer(first.format, first.target) && !["pages", "needTwo", "tooLarge"].includes(key)) reportUse({ ...event, result: "failed" });
+      if (!needsServer(first.format, first.target) && !["pages", "times", "needTwo", "tooLarge"].includes(key)) reportUse({ ...event, result: "failed" });
     }
   }
   set({ running: false, items: state.items.map((item) => (item.status === "waiting" || item.status === "working" ? { ...item, ...fresh } : item)) });

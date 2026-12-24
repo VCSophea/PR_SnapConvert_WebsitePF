@@ -10,7 +10,7 @@ import type { Dictionary } from "@/i18n";
 import { fill } from "@/i18n/fill";
 import { fieldsFor, OptionFields } from "./OptionFields";
 import { addFiles, cancel, change, changeAll, clearAll, joins, move, removeItem, save, saveAll, setPreset, start, useOptionsForAll, useQueue, type Item } from "./queue";
-import { Scene } from "./Scene";
+import { Scene, type Flow } from "./Scene";
 
 export type ConverterTexts = Pick<Dictionary, "drop" | "queue" | "targets" | "options" | "errors" | "kinds">;
 
@@ -20,15 +20,16 @@ interface Props {
   /** What the page is about. */
   from?: Format[];
   to?: Target;
-  faces?: Format[];
+  flow?: Flow;
+  maxKb?: number;
   /** Opens the options of the first file, for pages such as "Resize image". */
   showOptions?: boolean;
 }
 
-const previewable = new Set<Format>(["jpg", "png", "webp", "avif", "gif", "svg", "bmp"]);
+const previewable = new Set<Format>(["jpg", "jfif", "png", "webp", "avif", "gif", "svg", "bmp"]);
 const targetName = (target: Target, t: ConverterTexts) => (isOperation(target) ? t.targets[target] : formatName(target));
 
-export function Converter({ lang, t, from, to, faces, showOptions = false }: Props) {
+export function Converter({ lang, t, from, to, flow, maxKb, showOptions = false }: Props) {
   const { items, skipped, running } = useQueue();
   const input = useRef<HTMLInputElement>(null);
   const list = useRef<HTMLElement>(null);
@@ -44,7 +45,7 @@ export function Converter({ lang, t, from, to, faces, showOptions = false }: Pro
   }, [lang]);
 
   const fromKey = from?.join();
-  useEffect(() => setPreset({ from, to }), [fromKey, to]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => setPreset({ from, to, maxKb }), [fromKey, to, maxKb]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Files can be dropped and pasted anywhere on the page.
   useEffect(() => {
@@ -94,6 +95,11 @@ export function Converter({ lang, t, from, to, faces, showOptions = false }: Pro
   const todo = items.filter((item) => item.status === "idle" || item.status === "error").length;
   const outputs = items.flatMap((item) => item.outputs);
   const shared = items.length ? targetsOf(items[0].format).filter((target) => items.every((item) => targetsOf(item.format).includes(target))) : [];
+  // Up to 20 results are easier to find under a heading.
+  const groups = [
+    ...kinds.map((kind) => ({ name: t.kinds[kind], list: shared.filter((target) => !isOperation(target) && info(target).kind === kind) })),
+    { name: t.queue.edit, list: shared.filter(isOperation) as Target[] },
+  ].filter(({ list }) => list.length);
   const kind = items.length && items.every((item) => info(item.format).kind === info(items[0].format).kind) ? info(items[0].format).kind : undefined;
   const servers = items.length ? items.some((item) => needsServer(item.format, item.target)) : Boolean(from && to && needsServer(from[0], to));
   // iPhones hide files whose type they don't know, so the picker only narrows down when the page is about one format.
@@ -119,7 +125,7 @@ export function Converter({ lang, t, from, to, faces, showOptions = false }: Pro
         {picker}
         {/* The whole box can be clicked; the button inside is what keyboards and screen readers use. */}
         <div onClick={() => input.current?.click()} className={`cursor-pointer rounded-2xl border-2 border-dashed px-4 pt-5 pb-6 transition-colors sm:pt-7 sm:pb-8 ${over ? "border-brand bg-soft" : "border-line hover:border-brand/60"}`}>
-          <Scene faces={faces} busy={over} />
+          <Scene flow={flow} busy={over} />
           <p className="mt-5 text-xl font-bold sm:text-2xl">{over ? t.drop.release : t.drop.title}</p>
           <p className="mt-1.5 text-sm text-muted sm:text-base">{t.drop.text}</p>
           <button type="button" onClick={(e) => (e.stopPropagation(), input.current?.click())} className="btn btn-primary btn-glow mt-5 min-h-13 px-8 text-base">
@@ -147,16 +153,23 @@ export function Converter({ lang, t, from, to, faces, showOptions = false }: Pro
       {shared.length > 0 && (
         <fieldset disabled={running} className="mt-4 disabled:opacity-60">
           <legend className="mb-2 ps-1 text-sm font-semibold text-muted">{items.length > 1 ? t.queue.allTo : t.queue.to}</legend>
-          <div className="flex flex-wrap gap-1.5">
-            {shared.map((target) => {
-              const on = items.every((item) => item.target === target);
-              return (
-                <button key={target} type="button" aria-pressed={on} onClick={() => changeAll(target)}
-                  className={`btn min-w-14 border px-3 ${on ? "btn-primary btn-glow border-transparent" : "border-line bg-page hover:border-brand"}`}>
-                  {targetName(target, t)}
-                </button>
-              );
-            })}
+          <div className="grid gap-2.5">
+            {groups.map(({ name, list }) => (
+              <div key={name} role="group" aria-label={name} className="sm:flex sm:items-start sm:gap-3">
+                {groups.length > 1 && <p aria-hidden className="mb-1 ps-1 text-xs font-semibold text-muted sm:mb-0 sm:w-24 sm:shrink-0 sm:pt-3.5">{name}</p>}
+                <div className="flex flex-wrap gap-1.5">
+                  {list.map((target) => {
+                    const on = items.every((item) => item.target === target);
+                    return (
+                      <button key={target} type="button" aria-pressed={on} onClick={() => changeAll(target)}
+                        className={`btn min-w-14 border px-3 ${on ? "btn-primary btn-glow border-transparent" : "border-line bg-page hover:border-brand"}`}>
+                        {targetName(target, t)}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
           </div>
         </fieldset>
       )}
@@ -259,7 +272,7 @@ function Row({ item, t, size, running, count, index, open: openFirst }: RowProps
           </p>
         </div>
 
-        <div className="flex items-center gap-1 max-sm:w-full">
+        <div className={`flex items-center gap-1 ${count > 1 || fields.length ? "max-sm:w-full" : ""}`}>
           {ordered && (
             <>
               <button type="button" disabled={running || index === 0} onClick={() => move(item.id, -1)} aria-label={`${t.queue.up}: ${item.file.name}`} className={small}><ArrowUp className="size-4" aria-hidden /></button>

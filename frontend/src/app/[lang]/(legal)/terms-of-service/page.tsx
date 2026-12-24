@@ -42,6 +42,13 @@ export default function Terms() {
         The service is provided as is. Some conversions change how a file looks or lose quality, and we can&apos;t promise that
         every file will work or that the site will always be available. As far as the law allows, we are not liable for losses that come from using it.
       </p>
+      <h2>Open-source software</h2>
+      <p>
+        Video and audio are converted by{" "}
+        <a href="https://github.com/ffmpegwasm/ffmpeg.wasm" rel="noopener">FFmpeg</a>, licensed under the GPL version 2 or later, and HEIC photos are
+        opened by <a href="https://github.com/hoppergee/heic-to" rel="noopener">heic-to</a>, licensed under the LGPL version 3. The links lead to their
+        source code. Both run in your browser as separate programs.
+      </p>
       <h2>Changes</h2>
       <p>We may update these terms. The date below shows the latest version.</p>
     </>

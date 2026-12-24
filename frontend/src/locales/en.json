@@ -57,13 +57,16 @@
     "files": "{count} files",
     "retry": "Try again",
     "skipped": "These files can't be used here: {names}",
-    "ready": "Your files are ready"
+    "ready": "Your files are ready",
+    "edit": "Edit"
   },
   "targets": {
     "compress": "Make smaller",
+    "trim": "Trim",
+    "mute": "Remove sound",
+    "rotate": "Rotate",
     "merge": "Merge into one PDF",
-    "split": "Take out pages",
-    "rotate": "Rotate pages"
+    "split": "Take out pages"
   },
   "options": {
     "quality": "Quality",
@@ -91,7 +94,9 @@
     "pages": "Pages",
     "pagesHint": "All, or e.g. 1-3, 5",
     "separate": "One file per page",
-    "dpi": "Sharpness"
+    "dpi": "Sharpness",
+    "maxKb": "Largest file (KB)",
+    "keepAny": "Any size"
   },
   "errors": {
     "damaged": "This file is damaged, or it isn't the type its name says.",
@@ -105,7 +110,8 @@
     "limited": "Too many requests. Wait a minute, then try again.",
     "pages": "Check the page numbers, e.g. 1-3, 5.",
     "needTwo": "Add at least two PDFs to merge.",
-    "failed": "This file couldn't be converted. Check the options and try again."
+    "failed": "This file couldn't be converted. Check the options and try again.",
+    "times": "Check the start and end. The start must come first and lie inside the file."
   },
   "tools": {
     "kicker": "All tools",
@@ -113,7 +119,13 @@
     "text": "Pick a tool, or just drop a file above.",
     "popular": "Popular",
     "more": "More converters",
-    "name": "{from} to {to}"
+    "name": "{from} to {to}",
+    "search": "Search, e.g. HEIC to JPG or trim",
+    "none": "Nothing found. Drop your file above to see everything it can become.",
+    "all": "See all {count}",
+    "edit": "Edit and shrink",
+    "convert": "Convert",
+    "related": "Related converters"
   },
   "how": {
     "kicker": "Three steps",
@@ -132,7 +144,8 @@
         "title": "Download",
         "text": "Press Convert and save the file, or take everything as one ZIP."
       }
-    ]
+    ],
+    "tool": "{name} in three steps"
   },
   "features": {
     "kicker": "Why SnapConvert",
@@ -202,91 +215,198 @@
       "metaTitle": "Image Converter: JPG, PNG, WebP, HEIC, AVIF",
       "description": "Convert images between JPG, PNG, WebP, AVIF, HEIC, GIF, SVG, TIFF, BMP and ICO. Free, private and in your browser.",
       "title": "Image Converter",
-      "intro": "Change photos and pictures into any format, or make them smaller. Everything happens on your device."
+      "intro": "Change photos and pictures into any format, or make them smaller. Everything happens on your device.",
+      "q": "Which image format should I choose?",
+      "a": "JPG for photos that must open everywhere, PNG for logos and screenshots, WebP or AVIF for the smallest files on a website."
     },
     "video": {
       "name": "Video converter",
       "metaTitle": "Video Converter: MP4, MOV, WebM, MKV, GIF",
       "description": "Convert videos to MP4, MOV, WebM, MKV, AVI or GIF online. Trim, resize or remove the sound. Free and private.",
       "title": "Video Converter",
-      "intro": "Make videos that play everywhere. Trim them, change the resolution or turn them into a GIF."
+      "intro": "Make videos that play everywhere. Trim them, change the resolution or turn them into a GIF.",
+      "q": "Which video format works everywhere?",
+      "a": "MP4. It plays on phones, TVs, computers and social apps, so choose it if you aren't sure."
     },
     "audio": {
       "name": "Audio converter",
       "metaTitle": "Audio Converter: MP3, WAV, M4A, FLAC, OGG",
       "description": "Convert music and recordings to MP3, WAV, M4A, OGG, FLAC and more, or take the sound out of a video. Free and private.",
       "title": "Audio Converter",
-      "intro": "Convert songs, voice messages and recordings, or save the sound of a video."
+      "intro": "Convert songs, voice messages and recordings, or save the sound of a video.",
+      "q": "Does converting MP3 to WAV make it sound better?",
+      "a": "No. Detail that MP3 removed can't come back. Convert to WAV only when a program asks for it."
     },
     "pdf": {
       "name": "PDF tools",
       "metaTitle": "Free PDF Tools: Merge, Split, Compress, Convert",
       "description": "Merge, split, compress, rotate and convert PDF files online for free. No sign-up and no watermark.",
       "title": "PDF Tools",
-      "intro": "Merge, split, shrink, rotate or convert PDF files. No watermark is added."
+      "intro": "Merge, split, shrink, rotate or convert PDF files. No watermark is added.",
+      "q": "Do the PDF tools need an account or a program?",
+      "a": "No. They run in your browser. Only PDF to Word uses our server, and the file is deleted right after."
     },
     "document": {
       "name": "Document converter",
       "metaTitle": "Document Converter: Word, Excel, PowerPoint to PDF",
       "description": "Convert Word, Excel, PowerPoint, OpenDocument and text files to PDF and back. Free, and your files are deleted right away.",
       "title": "Document Converter",
-      "intro": "Turn Word, Excel and PowerPoint files into PDF, or into another office format."
+      "intro": "Turn Word, Excel and PowerPoint files into PDF, or into another office format.",
+      "q": "Will my document look the same?",
+      "a": "Mostly, yes. Unusual fonts are replaced by similar ones, so look through the result before you send it."
     },
     "data": {
       "name": "Data converter",
       "metaTitle": "Data Converter: CSV, JSON, XML, YAML",
       "description": "Convert between CSV, JSON, XML, YAML and TSV in your browser. Free and private, your data is never uploaded.",
       "title": "Data Converter",
-      "intro": "Move tables and settings between CSV, JSON, XML and YAML. Your data stays on your device."
+      "intro": "Move tables and settings between CSV, JSON, XML and YAML. Your data stays on your device.",
+      "q": "What happens to nested JSON in a CSV file?",
+      "a": "A table has no levels, so nested values become columns with a combined name, or stay as text."
     },
     "compress-image": {
       "name": "Compress image",
       "metaTitle": "Compress Image: Make JPG and PNG Smaller",
       "description": "Make JPG, PNG, WebP and AVIF images smaller online. Choose the quality and see how much you save. Free and private.",
       "title": "Compress Image",
-      "intro": "Make photos smaller for email, forms and websites. You choose how much."
+      "intro": "Make photos smaller for email, forms and websites. You choose how much.",
+      "q": "How much smaller will my picture get?",
+      "a": "Photos often shrink by half or more at 80% quality, and the difference is hard to see. You can try several settings."
     },
     "resize-image": {
       "name": "Resize image",
       "metaTitle": "Resize Image Online: Change Photo Size Free",
       "description": "Change the width and height of JPG, PNG, WebP and AVIF images online. Many photos at once, free and private.",
       "title": "Resize Image",
-      "intro": "Set the largest width or height in pixels. The shape of the picture stays the same."
+      "intro": "Set the largest width or height in pixels. The shape of the picture stays the same.",
+      "q": "Can I make a picture larger?",
+      "a": "No, only smaller. Enlarging would make it blurry, so small pictures keep their size."
     },
     "compress-video": {
       "name": "Compress video",
       "metaTitle": "Compress Video: Make MP4 Smaller Online",
       "description": "Make MP4, MOV, WebM, MKV and AVI videos smaller for chat and email. Free, private and without a watermark.",
       "title": "Compress Video",
-      "intro": "Make a video small enough to send. Pick a lower resolution to save even more."
+      "intro": "Make a video small enough to send. Pick a lower resolution to save even more.",
+      "q": "How do I get a video small enough to send?",
+      "a": "Pick 720p or 480p and \"Smallest file\". You can also set a start and end to send only the part that matters."
     },
     "merge-pdf": {
       "name": "Merge PDF",
       "metaTitle": "Merge PDF: Combine PDF Files Free",
       "description": "Combine several PDF files into one, in the order you choose. Free, no sign-up, and your files stay on your device.",
       "title": "Merge PDF",
-      "intro": "Add your PDFs, put them in order and save them as one file."
+      "intro": "Add your PDFs, put them in order and save them as one file.",
+      "q": "Can I change the order of the files?",
+      "a": "Yes. Use the arrows next to each file before you merge."
     },
     "split-pdf": {
       "name": "Split PDF",
       "metaTitle": "Split PDF: Take Out Pages Free",
       "description": "Take pages out of a PDF, or save every page as its own file. Free, no sign-up, and your files stay on your device.",
       "title": "Split PDF",
-      "intro": "Keep only the pages you need, or save each page as its own file."
+      "intro": "Keep only the pages you need, or save each page as its own file.",
+      "q": "How do I choose the pages?",
+      "a": "Open Options and type them, for example 1-3, 5. Tick \"One file per page\" to get every page on its own."
     },
     "compress-pdf": {
       "name": "Compress PDF",
       "metaTitle": "Compress PDF: Reduce PDF File Size Free",
       "description": "Make a PDF smaller for email and forms. The text stays sharp and searchable. Free and private.",
       "title": "Compress PDF",
-      "intro": "Shrinks the pictures inside the PDF. The text stays sharp."
+      "intro": "Shrinks the pictures inside the PDF. The text stays sharp.",
+      "q": "Why did my PDF hardly get smaller?",
+      "a": "The pictures inside are what can shrink. A PDF with only text is already small."
     },
     "rotate-pdf": {
       "name": "Rotate PDF",
       "metaTitle": "Rotate PDF Pages Online Free",
       "description": "Turn all pages of a PDF, or only some, and save it. Free, no sign-up, and your files stay on your device.",
       "title": "Rotate PDF",
-      "intro": "Turn sideways pages the right way up, all of them or only some."
+      "intro": "Turn sideways pages the right way up, all of them or only some.",
+      "q": "Can I turn just one page?",
+      "a": "Yes. Type its number under Pages and leave the others as they are."
+    },
+    "compress-jpg": {
+      "name": "Compress JPG",
+      "metaTitle": "Compress JPG: Make JPEG Photos Smaller",
+      "description": "Make JPG and JPEG photos smaller online. Choose the quality or the largest size in KB. Many at once, free and private.",
+      "title": "Compress JPG",
+      "intro": "Smaller JPG photos for email, forms and websites, with quality you choose.",
+      "q": "What is the best quality for a JPG?",
+      "a": "80 to 85% looks almost the same as the original. Below 60% you start to see blocks and blurry edges."
+    },
+    "compress-png": {
+      "name": "Compress PNG",
+      "metaTitle": "Compress PNG: Smaller Files, Still Transparent",
+      "description": "Make PNG images smaller online and keep the transparent background. Many at once, free and private.",
+      "title": "Compress PNG",
+      "intro": "Smaller logos and screenshots. The transparent background stays.",
+      "q": "How does a PNG get smaller?",
+      "a": "It uses fewer colors. Logos and screenshots look the same. For photos, WebP or JPG saves much more."
+    },
+    "compress-to-kb": {
+      "name": "Compress image to KB",
+      "metaTitle": "Compress Image to 100KB, 50KB or 20KB Free",
+      "description": "Make a photo smaller than 100 KB, 50 KB, 20 KB or any size you type. For forms, exams and visa photos. Free and private.",
+      "title": "Compress Image to 100 KB",
+      "intro": "Type the largest size your form accepts. You get the best quality that fits.",
+      "q": "How do I get 50 KB or 20 KB instead?",
+      "a": "Open Options and type the number under \"Largest file (KB)\". If quality alone isn't enough, the picture also gets a little smaller."
+    },
+    "rotate-image": {
+      "name": "Rotate image",
+      "metaTitle": "Rotate Image Online: Turn Photos Free",
+      "description": "Turn JPG, PNG, WebP and AVIF photos by 90, 180 or 270 degrees. Many at once, free and private.",
+      "title": "Rotate image",
+      "intro": "Turn sideways photos the right way up, one or many at once.",
+      "q": "Does the photo lose quality?",
+      "a": "PNG stays exact. JPG, WebP and AVIF are saved again at high quality, and the difference is hard to see."
+    },
+    "trim-video": {
+      "name": "Trim video",
+      "metaTitle": "Trim Video Online: Cut MP4 and MOV Free",
+      "description": "Cut the start and end off MP4, MOV, WebM, MKV and AVI videos. Free, no watermark, and nothing is uploaded.",
+      "title": "Trim video",
+      "intro": "Type a start and an end in seconds and keep only the part you want.",
+      "q": "How do I cut out the middle of a video?",
+      "a": "Trim it twice: once for the first part and once for the second. Each trim keeps one piece."
+    },
+    "mute-video": {
+      "name": "Mute video",
+      "metaTitle": "Mute Video: Remove Sound from MP4 Free",
+      "description": "Remove the sound from MP4, MOV, WebM, MKV and AVI videos online. Free, no watermark, and nothing is uploaded.",
+      "title": "Mute video",
+      "intro": "Take the sound out of a video before you share it.",
+      "q": "Does the picture change?",
+      "a": "For most MP4 and MOV files the picture is copied exactly, so it takes only seconds."
+    },
+    "rotate-video": {
+      "name": "Rotate video",
+      "metaTitle": "Rotate Video Online: Turn MP4 Free",
+      "description": "Turn a sideways or upside-down MP4, MOV, WebM, MKV or AVI video. Free, no watermark, and nothing is uploaded.",
+      "title": "Rotate video",
+      "intro": "Fix videos that were filmed sideways or upside down.",
+      "q": "Which way does it turn?",
+      "a": "Clockwise. Choose 90° for a quarter turn, 180° for upside down and 270° for a quarter turn to the left."
+    },
+    "trim-audio": {
+      "name": "Trim audio",
+      "metaTitle": "MP3 Cutter: Trim Audio Online Free",
+      "description": "Cut MP3, M4A, WAV, OGG and FLAC files online. Set the start and end, then save. Free and private.",
+      "title": "MP3 Cutter",
+      "intro": "Cut a song or recording to the part you need.",
+      "q": "How do I make a ringtone?",
+      "a": "For iPhone, choose M4R as the format. For Android, trim an MP3 and pick it in the sound settings."
+    },
+    "compress-audio": {
+      "name": "Compress audio",
+      "metaTitle": "Compress MP3 and Audio Files Online Free",
+      "description": "Make MP3, M4A, OGG, AAC and OPUS files smaller for email and chat. Free, private and many at once.",
+      "title": "Compress audio",
+      "intro": "Smaller recordings and songs that are easier to send.",
+      "q": "How small can a recording get?",
+      "a": "Speech still sounds clear with \"Smallest file\", about half a megabyte per minute. Use \"Balanced\" for music."
     }
   },
   "facts": {
@@ -321,7 +441,26 @@
     "xml": "XML is a structured data format used by many older systems.",
     "yaml": "YAML is an easy-to-read format for settings.",
     "md": "Markdown is plain text with simple signs for headings and lists.",
-    "html": "HTML is the language of web pages."
+    "html": "HTML is the language of web pages.",
+    "jfif": "JFIF is a JPG photo under another name. Windows sometimes saves web pictures this way.",
+    "bmp": "BMP is an old Windows picture format without compression, so its files are huge.",
+    "wmv": "WMV is an old Windows video format that phones and Macs can't play by themselves.",
+    "flv": "FLV is the old Flash video format. Hardly any player supports it today.",
+    "3gp": "3GP is a small, low-quality video format from older mobile phones.",
+    "mpg": "MPG is the video format of DVDs and older cameras.",
+    "ts": "TS is used by TV recorders and camcorders, and many editors can't open it.",
+    "aac": "AAC is raw compressed sound that some players don't recognize.",
+    "opus": "Opus is the small sound format of voice messages in chat apps.",
+    "wma": "WMA is an old Windows sound format that phones often can't play.",
+    "amr": "AMR is the voice recording format of older phones.",
+    "aiff": "AIFF is uncompressed sound from Macs, with large files.",
+    "doc": "DOC is the Word format from before 2007. Newer programs may show it differently.",
+    "xls": "XLS is the Excel format from before 2007 and holds at most 65,536 rows.",
+    "ppt": "PPT is the PowerPoint format from before 2007.",
+    "rtf": "RTF is simple formatted text that nearly every word processor opens.",
+    "ods": "ODS is the spreadsheet format of LibreOffice and OpenOffice.",
+    "odp": "ODP is the presentation format of LibreOffice and OpenOffice.",
+    "tsv": "TSV is a simple table with tabs between the columns."
   },
   "footer": {
     "about": "Convert images, video, audio, PDF and Office files, privately and for free.",
@@ -357,5 +496,20 @@
     "empty": "Write a message first.",
     "failed": "Your message couldn't be sent. Try again in a moment."
   },
-  "ad": "Advertisement"
+  "ad": "Advertisement",
+  "glance": {
+    "title": "{from} or {to}?",
+    "size": "File size",
+    "small": "Small",
+    "medium": "Medium",
+    "large": "Large",
+    "opens": "Opens on",
+    "most": "Almost every device",
+    "some": "Some apps only",
+    "lossless": "Keeps full quality",
+    "clear": "See-through areas",
+    "editable": "Easy to edit",
+    "yes": "Yes",
+    "no": "No"
+  }
 }

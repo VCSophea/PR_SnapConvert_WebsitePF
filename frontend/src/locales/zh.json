@@ -1,45 +1,343 @@
 {
   "meta": {
-    "title": "YouTube、TikTok、Facebook 和 Instagram 视频下载器",
-    "description": "免费下载无水印 TikTok 视频，以及 Facebook、Instagram 和 YouTube 内容。粘贴链接即可保存为 MP4、MP3 或图片，无需注册。"
+    "title": "免费文件转换器：图片、视频、音频、PDF",
+    "description": "免费在线转换图片、视频、音乐、PDF 和 Office 文件。大多数文件不会离开你的设备。无需注册，没有水印。"
+  },
+  "kinds": {
+    "image": "图片",
+    "video": "视频",
+    "audio": "音频",
+    "pdf": "PDF",
+    "document": "文档",
+    "data": "数据"
+  },
+  "hero": {
+    "badge": "免费又私密的文件转换器",
+    "title": "转换任何文件，",
+    "accent": "简单又漂亮。",
+    "intro": "图片、视频、音乐、PDF 和 Office 文件。放进来，选格式，就好了。"
+  },
+  "trust": [
+    "注重隐私",
+    "免费，无需注册",
+    "没有水印"
+  ],
+  "drop": {
+    "title": "把文件拖到这里",
+    "release": "松开即可添加",
+    "text": "或从设备中选择，也可以直接粘贴。",
+    "choose": "选择文件",
+    "add": "添加文件",
+    "local": "文件留在你的设备上，不会上传。",
+    "server": "Office 文件在我们的服务器上转换，完成后立即删除。",
+    "limit": "每个文件最大 {size}"
+  },
+  "queue": {
+    "title": "你的文件",
+    "to": "转换为",
+    "allTo": "全部转换为",
+    "convert": "转换",
+    "convertAll": "转换 {count} 个文件",
+    "converting": "正在转换",
+    "cancel": "取消",
+    "download": "下载",
+    "downloadAll": "全部下载（ZIP）",
+    "clear": "全部清除",
+    "remove": "移除",
+    "options": "选项",
+    "applyAll": "应用到所有文件",
+    "up": "上移",
+    "down": "下移",
+    "waiting": "等待中",
+    "done": "完成",
+    "engine": "正在加载转换器，仅首次需要",
+    "smaller": "缩小了 {percent}%",
+    "same": "已经是最小了",
+    "combined": "已合并为一个文件",
+    "files": "{count} 个文件",
+    "retry": "重试",
+    "skipped": "这些文件无法在此使用：{names}",
+    "ready": "你的文件已准备好"
+  },
+  "targets": {
+    "compress": "缩小体积",
+    "merge": "合并为一个 PDF",
+    "split": "提取页面",
+    "rotate": "旋转页面"
+  },
+  "options": {
+    "quality": "质量",
+    "size": "最大尺寸",
+    "width": "宽",
+    "height": "高",
+    "keep": "保持原样",
+    "rotate": "旋转",
+    "none": "不旋转",
+    "grayscale": "黑白",
+    "background": "背景",
+    "combine": "把所有图片放进一个 PDF",
+    "page": "页面大小",
+    "fit": "与图片相同",
+    "resolution": "分辨率",
+    "level": "质量",
+    "high": "最佳质量",
+    "medium": "均衡",
+    "small": "最小文件",
+    "mute": "去除声音",
+    "fps": "每秒帧数",
+    "bitrate": "音质",
+    "start": "开始（秒）",
+    "end": "结束（秒）",
+    "pages": "页码",
+    "pagesHint": "全部，或如 1-3, 5",
+    "separate": "每页一个文件",
+    "dpi": "清晰度"
+  },
+  "errors": {
+    "damaged": "文件已损坏，或者与扩展名不符。",
+    "noAudio": "这个视频没有声音。",
+    "memory": "文件对浏览器来说太大了。请减小尺寸，或改用电脑。",
+    "protected": "文件有密码，请先移除密码。",
+    "timeout": "耗时太长，请换一个较小的文件。",
+    "network": "无法连接。请检查网络后重试。",
+    "tooLarge": "文件太大。",
+    "busy": "服务器繁忙，请稍后再试。",
+    "limited": "请求过多。请等一分钟再试。",
+    "pages": "请检查页码，例如 1-3, 5。",
+    "needTwo": "请至少添加两个 PDF 再合并。",
+    "failed": "无法转换此文件。请检查选项后重试。"
+  },
+  "tools": {
+    "kicker": "全部工具",
+    "title": "你想转换什么？",
+    "text": "选择一个工具，或直接把文件拖到上方。",
+    "popular": "热门",
+    "more": "更多转换器",
+    "name": "{from} 转 {to}"
+  },
+  "how": {
+    "kicker": "三个步骤",
+    "title": "使用方法",
+    "pair": "如何把 {from} 转换为 {to}",
+    "steps": [
+      {
+        "title": "添加文件",
+        "text": "拖入、粘贴，或从手机、电脑中选择。可以一次添加多个。"
+      },
+      {
+        "title": "选择结果",
+        "text": "选择格式。打开“选项”可设置质量、尺寸或页码。"
+      },
+      {
+        "title": "下载",
+        "text": "点击“转换”，然后保存文件，或把全部结果打包成一个 ZIP。"
+      }
+    ]
+  },
+  "features": {
+    "kicker": "为什么选择 SnapConvert",
+    "title": "快速又私密",
+    "items": [
+      {
+        "title": "文件始终属于你",
+        "text": "图片、视频、声音、PDF 和数据由你自己的浏览器转换，绝不会发送给我们。"
+      },
+      {
+        "title": "一次处理多个文件",
+        "text": "添加整个文件夹的照片，一起转换，得到一个 ZIP。"
+      },
+      {
+        "title": "真正可控",
+        "text": "可设置质量、尺寸、分辨率、音质、起止时间或页码。"
+      },
+      {
+        "title": "随处可用",
+        "text": "支持 iPhone、Android、Mac、Windows 或 Linux 上的任何现代浏览器，无需安装。"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "使用须知",
+    "title": "常见问题",
+    "items": [
+      {
+        "q": "SnapConvert 免费吗？",
+        "a": "免费。无需账号，没有水印，也没有每日次数限制。网站靠广告维持。"
+      },
+      {
+        "q": "我的文件会上传吗？",
+        "a": "图片、视频、音频、PDF 工具和数据文件都在你的浏览器中转换，不会离开设备。只有 Office 转换（例如 Word 转 PDF 或 PDF 转 Word）使用我们的服务器，文件在转换后立即删除。"
+      },
+      {
+        "q": "文件最大可以多大？",
+        "a": "视频最大 1 GB，音频 500 MB，PDF 200 MB，图片 100 MB，Office 文件 25 MB。非常大的视频还需要设备有足够的内存。"
+      },
+      {
+        "q": "为什么第一个视频比较慢？",
+        "a": "浏览器需要先加载视频转换器，约 10 MB，之后就可以直接使用。长视频需要时间，因为是你自己的设备在处理。"
+      },
+      {
+        "q": "手机上能用吗？",
+        "a": "可以。从照片或文件应用中选择文件，再用同样的方式保存结果。处理长视频时电脑更快。"
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "{from} 转 {to}：免费在线转换",
+    "description": "免费在线把 {from} 转换为 {to}。可一次处理多个文件，无需注册，没有水印。{about}",
+    "accent": "免费在线转换",
+    "intro": "几秒钟把 {from} 变成 {to}。可一次处理多个文件，无需注册。",
+    "about": "了解 {from} 和 {to}",
+    "howQ": "如何把 {from} 转换为 {to}？",
+    "howA": "在上方添加 {from} 文件，确认已选择 {to}，然后点击“转换”，再下载结果。",
+    "whereQ": "我的 {from} 文件会上传吗？",
+    "whereLocal": "不会。由你自己的浏览器转换，文件不会离开你的设备。",
+    "whereServer": "会。这种转换需要完整的办公软件，所以在我们的服务器上进行。文件在转换后立即删除，没有人会查看。",
+    "manyQ": "可以一次转换多个 {from} 文件吗？",
+    "manyA": "可以。想加多少就加多少，一起转换，然后逐个下载或打包成 ZIP。"
+  },
+  "pages": {
+    "image": {
+      "name": "图片转换器",
+      "metaTitle": "图片转换器：JPG、PNG、WebP、HEIC、AVIF",
+      "description": "在 JPG、PNG、WebP、AVIF、HEIC、GIF、SVG、TIFF、BMP 和 ICO 之间转换图片。免费、私密，在浏览器中完成。",
+      "title": "图片转换器",
+      "intro": "把照片和图片变成任何格式，或缩小体积。一切都在你的设备上完成。"
+    },
+    "video": {
+      "name": "视频转换器",
+      "metaTitle": "视频转换器：MP4、MOV、WebM、MKV、GIF",
+      "description": "在线把视频转换为 MP4、MOV、WebM、MKV、AVI 或 GIF。可剪切、调整大小或去除声音。免费又私密。",
+      "title": "视频转换器",
+      "intro": "制作到处都能播放的视频。可以剪切、改变分辨率或变成 GIF。"
+    },
+    "audio": {
+      "name": "音频转换器",
+      "metaTitle": "音频转换器：MP3、WAV、M4A、FLAC、OGG",
+      "description": "把音乐和录音转换为 MP3、WAV、M4A、OGG、FLAC 等格式，或从视频中提取声音。免费又私密。",
+      "title": "音频转换器",
+      "intro": "转换歌曲、语音消息和录音，或保存视频中的声音。"
+    },
+    "pdf": {
+      "name": "PDF 工具",
+      "metaTitle": "免费 PDF 工具：合并、拆分、压缩、转换",
+      "description": "免费在线合并、拆分、压缩、旋转和转换 PDF 文件。无需注册，没有水印。",
+      "title": "PDF 工具",
+      "intro": "合并、拆分、缩小、旋转或转换 PDF 文件，不会添加水印。"
+    },
+    "document": {
+      "name": "文档转换器",
+      "metaTitle": "文档转换器：Word、Excel、PowerPoint 转 PDF",
+      "description": "把 Word、Excel、PowerPoint、OpenDocument 和文本文件转换为 PDF，也可以转回来。免费，文件立即删除。",
+      "title": "文档转换器",
+      "intro": "把 Word、Excel 和 PowerPoint 文件变成 PDF 或其他办公格式。"
+    },
+    "data": {
+      "name": "数据转换器",
+      "metaTitle": "数据转换器：CSV、JSON、XML、YAML",
+      "description": "在浏览器中转换 CSV、JSON、XML、YAML 和 TSV。免费又私密，数据不会上传。",
+      "title": "数据转换器",
+      "intro": "在 CSV、JSON、XML 和 YAML 之间转换表格和设置。数据留在你的设备上。"
+    },
+    "compress-image": {
+      "name": "压缩图片",
+      "metaTitle": "压缩图片：缩小 JPG 和 PNG",
+      "description": "在线缩小 JPG、PNG、WebP 和 AVIF 图片。选择质量，查看节省了多少。免费又私密。",
+      "title": "压缩图片",
+      "intro": "为邮件、表单和网站缩小照片，缩小多少由你决定。"
+    },
+    "resize-image": {
+      "name": "调整图片大小",
+      "metaTitle": "在线调整图片大小：免费修改照片尺寸",
+      "description": "在线修改 JPG、PNG、WebP 和 AVIF 图片的宽和高。可一次处理多张，免费又私密。",
+      "title": "调整图片大小",
+      "intro": "设置最大宽度或高度（像素），图片比例保持不变。"
+    },
+    "compress-video": {
+      "name": "压缩视频",
+      "metaTitle": "压缩视频：在线缩小 MP4",
+      "description": "缩小 MP4、MOV、WebM、MKV 和 AVI 视频，方便聊天和邮件发送。免费、私密，没有水印。",
+      "title": "压缩视频",
+      "intro": "把视频缩小到可以发送。选择较低的分辨率可以更小。"
+    },
+    "merge-pdf": {
+      "name": "合并 PDF",
+      "metaTitle": "合并 PDF：免费合并多个 PDF",
+      "description": "按你选择的顺序把多个 PDF 合并为一个。免费，无需注册，文件留在你的设备上。",
+      "title": "合并 PDF",
+      "intro": "添加 PDF，排好顺序，保存为一个文件。"
+    },
+    "split-pdf": {
+      "name": "拆分 PDF",
+      "metaTitle": "拆分 PDF：免费提取页面",
+      "description": "从 PDF 中提取页面，或把每一页保存为单独的文件。免费，无需注册，文件留在你的设备上。",
+      "title": "拆分 PDF",
+      "intro": "只保留需要的页面，或把每一页保存为单独的文件。"
+    },
+    "compress-pdf": {
+      "name": "压缩 PDF",
+      "metaTitle": "压缩 PDF：免费缩小 PDF 文件",
+      "description": "为邮件和表单缩小 PDF。文字依然清晰，仍可搜索。免费又私密。",
+      "title": "压缩 PDF",
+      "intro": "缩小 PDF 中的图片，文字保持清晰。"
+    },
+    "rotate-pdf": {
+      "name": "旋转 PDF",
+      "metaTitle": "免费在线旋转 PDF 页面",
+      "description": "旋转 PDF 的全部或部分页面并保存。免费，无需注册，文件留在你的设备上。",
+      "title": "旋转 PDF",
+      "intro": "把横放的页面转正，可以是全部，也可以只是几页。"
+    }
+  },
+  "facts": {
+    "jpg": "JPG 是所有手机、电脑和网站都能打开的照片格式。",
+    "png": "PNG 保留所有细节和透明区域，适合标志和截图。",
+    "webp": "WebP 让网页图片更小，但一些旧应用无法打开。",
+    "avif": "AVIF 是文件非常小的新格式，很多应用还打不开。",
+    "heic": "HEIC 是 iPhone 保存照片的格式，很多 Windows 和 Android 应用无法打开。",
+    "gif": "GIF 几乎到处都能播放短小无声的动画。",
+    "svg": "SVG 是由图形组成的图，任何尺寸都清晰，但很多应用无法打开。",
+    "tiff": "TIFF 用于扫描和印刷，文件非常大。",
+    "ico": "ICO 是网站和 Windows 图标的格式。",
+    "mp4": "MP4 几乎可以在所有手机、电视、电脑和社交应用上播放。",
+    "mov": "MOV 是 iPhone 和 Mac 录制的格式，有些设备无法播放。",
+    "mkv": "MKV 常用于电影，但很多电视、手机和剪辑软件打不开。",
+    "webm": "WebM 是为网站设计的小体积视频格式。",
+    "avi": "AVI 是较老的 Windows 视频格式，文件较大。",
+    "mp3": "MP3 可以在任何设备上播放，文件也小。",
+    "wav": "WAV 是用于编辑的无压缩声音，所以文件很大。",
+    "m4a": "M4A 是 iPhone 和 Apple Music 的声音格式。",
+    "ogg": "OGG 是游戏和聊天应用使用的开放声音格式。",
+    "flac": "FLAC 保留完整音质，文件较大。",
+    "m4r": "M4R 是 iPhone 铃声格式，最长 30 秒。",
+    "pdf": "PDF 在任何设备上看起来都一样，便于打印和分享。",
+    "docx": "Word 文件容易编辑，但在其他设备上可能看起来不同。",
+    "xlsx": "Excel 文件包含表格、公式和图表。",
+    "pptx": "PowerPoint 文件包含演示用的幻灯片。",
+    "txt": "TXT 是没有任何格式的纯文本。",
+    "odt": "ODT 是 LibreOffice 和 OpenOffice 的文档格式。",
+    "csv": "CSV 是 Excel、Google 表格和数据库都能读取的简单表格。",
+    "json": "JSON 是应用和网站之间交换数据的格式。",
+    "xml": "XML 是许多较老系统使用的结构化数据格式。",
+    "yaml": "YAML 是易于阅读的设置格式。",
+    "md": "Markdown 是用简单符号表示标题和列表的纯文本。",
+    "html": "HTML 是网页的语言。"
+  },
+  "footer": {
+    "about": "私密、免费地转换图片、视频、音频、PDF 和 Office 文件。",
+    "notice": "请只转换你拥有或有权使用的文件。",
+    "legal": "法律与帮助",
+    "terms": "服务条款",
+    "privacy": "隐私政策",
+    "dmca": "DMCA",
+    "contact": "联系我们"
   },
   "nav": {
     "home": "首页",
-    "platforms": "平台",
     "language": "语言",
     "theme": "切换浅色和深色模式",
     "skip": "跳到正文",
     "close": "关闭"
-  },
-  "hero": {
-    "badge": "一站式媒体下载工具",
-    "title": "下载社交媒体内容",
-    "accent": "视频和图片，即刻保存",
-    "intro": "免费、快速、无水印。支持 {platforms}。"
-  },
-  "form": {
-    "label": "帖子链接",
-    "placeholder": "在此粘贴帖子链接…",
-    "placeholderFor": "在此粘贴 {name} 链接…",
-    "paste": "粘贴",
-    "clear": "清除",
-    "download": "下载",
-    "loading": "正在获取",
-    "supports": "支持",
-    "note": "免费 · 无需注册 · 我们不保存任何文件"
-  },
-  "errors": {
-    "empty": "请先粘贴帖子链接。",
-    "clipboardEmpty": "剪贴板是空的，请先复制帖子链接。",
-    "clipboardBlocked": "浏览器阻止了读取剪贴板，请长按输入框进行粘贴。",
-    "unsupported": "请粘贴 {anyPlatform} 的单个帖子链接。",
-    "private": "该帖子是私密的或需要登录，因此无法下载。",
-    "notFound": "该帖子已删除、在我们所在地区不可用，或链接有误。",
-    "noMedia": "该帖子中没有可下载的视频或图片。",
-    "limited": "请求过于频繁，请等待一分钟后重试。",
-    "retry": "暂时无法读取该帖子，请稍后重试。",
-    "blocked": "该网站目前屏蔽了我们的服务器。其他网站仍可正常使用。",
-    "network": "无法连接服务器，请检查网络后重试。"
   },
   "feedback": {
     "button": "反馈",
@@ -59,406 +357,5 @@
     "empty": "请先填写留言。",
     "failed": "留言发送失败，请稍后再试。"
   },
-  "result": {
-    "title": "文件已准备好",
-    "another": "下载其他链接",
-    "starting": "正在开始",
-    "video": "视频",
-    "photo": "图片",
-    "audio": "音频",
-    "noWatermark": "无水印",
-    "withWatermark": "有水印",
-    "noSound": "原视频无声音",
-    "best": "推荐",
-    "more": "更多选项",
-    "cover": "封面图",
-    "allFiles": "全部文件",
-    "original": "原始音质",
-    "withoutSound": "无声音",
-    "copyCaption": "复制文案",
-    "copied": "已复制"
-  },
-  "how": {
-    "kicker": "简单易用",
-    "title": "使用方法",
-    "titleFor": "如何从 {name} 下载",
-    "text": "从链接到文件，只需三步。",
-    "copy": {
-      "title": "复制链接",
-      "text": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。"
-    },
-    "paste": {
-      "title": "粘贴到这里",
-      "text": "点击“粘贴”，系统会自动开始查找。youtu.be、fb.watch 和 pin.it 等短链接同样可用。"
-    },
-    "save": {
-      "title": "保存文件",
-      "text": "选择视频画质、图片或 MP3，文件会保存到“下载”文件夹。"
-    }
-  },
-  "features": {
-    "kicker": "为日常使用而设计",
-    "title": "为什么选择 SnapFetch？",
-    "text": "保存帖子所需的功能都有，没有多余的干扰。",
-    "items": [
-      {
-        "title": "无水印",
-        "text": "TikTok 视频取自原始文件，画面上没有标志。"
-      },
-      {
-        "title": "免费，无需账号",
-        "text": "不用安装，不用注册，也没有每日次数限制。"
-      },
-      {
-        "title": "有高清就给高清",
-        "text": "最高可选 4K，也可以选较小的文件节省流量。"
-      },
-      {
-        "title": "所有设备可用",
-        "text": "iPhone、Android、Mac 或 PC 上的任意现代浏览器都能使用。"
-      }
-    ]
-  },
-  "faq": {
-    "kicker": "使用须知",
-    "title": "常见问题",
-    "items": [
-      {
-        "q": "SnapFetch 是免费的吗？",
-        "a": "是的。无需账号、无需安装应用，也没有每日次数限制。服务器费用由广告承担。我们设有每分钟的请求上限，以防机器人拖慢网站。"
-      },
-      {
-        "q": "支持哪些链接和格式？",
-        "a": "支持 {platforms} 的公开帖子。视频保存为 MP4，声音保存为 MP3，图片保存为图像文件。"
-      },
-      {
-        "q": "你们会保留视频副本吗？",
-        "a": "不会。下载时，文件从平台经由我们的服务器直接传到您的设备，不会保存在这里。"
-      },
-      {
-        "q": "手机上能用吗？",
-        "a": "可以，任意现代浏览器均可。在 iPhone 上，Safari 会把文件存到“文件”应用的“下载”中；在 Android 上，文件会进入“下载”文件夹。"
-      },
-      {
-        "q": "下载这些视频合法吗？",
-        "a": "下载自己的帖子或已获授权的帖子没有问题。其他大多数帖子受版权和平台条款保护，再次使用前请先征得创作者同意。"
-      }
-    ]
-  },
-  "more": {
-    "title": "更多下载工具",
-    "link": "{name} 下载器"
-  },
-  "footer": {
-    "about": "保存常用社交平台上的公开视频、图片和声音。",
-    "legal": "法律与帮助",
-    "terms": "服务条款",
-    "privacy": "隐私政策",
-    "dmca": "DMCA",
-    "contact": "联系我们",
-    "notice": "我们不托管任何媒体文件。请只下载您拥有或已获授权的内容。本站与 {anyPlatform} 没有关联。"
-  },
-  "ad": "广告",
-  "platforms": {
-    "tiktok": {
-      "metaTitle": "TikTok 下载器：保存无水印视频",
-      "description": "下载高清无水印 TikTok 视频，保存图集照片，或只提取声音为 MP3。免费，无需安装应用，也无需注册。",
-      "title": "TikTok 视频下载器",
-      "accent": "无水印保存",
-      "intro": "粘贴 TikTok 链接，保存无水印视频、图集中的照片，或将声音存为 MP3。",
-      "copy": "在 TikTok 中点击视频上的“分享”，再选择“复制链接”。在电脑上请复制地址栏中的网址。",
-      "faqs": [
-        {
-          "q": "水印真的没有了吗？",
-          "a": "是的。我们使用 TikTok 播放的原始视频文件，上面没有标志。如果只有带水印的版本，下载前按钮上会注明。"
-        },
-        {
-          "q": "为什么最高画质在我的电脑上无法播放？",
-          "a": "TikTok 常用 H.265 存储最大尺寸的视频，一些旧播放器无法打开。标有 H.265 的文件可用 VLC 播放，您也可以选择没有该标记的版本。"
-        },
-        {
-          "q": "可以下载 TikTok 图集吗？",
-          "a": "可以。粘贴图集链接后，每张照片都有单独的下载按钮。"
-        },
-        {
-          "q": "可以保存私密账号的视频吗？",
-          "a": "不可以。只能下载无需登录、任何人都能查看的帖子。"
-        }
-      ]
-    },
-    "facebook": {
-      "metaTitle": "Facebook 视频下载器：高清保存 Reels 和视频",
-      "description": "下载 Facebook 公开视频和 Reels，可选高清或标清，也可将声音存为 MP3。支持 fb.watch 链接，免费且无需注册。",
-      "title": "Facebook 视频下载器",
-      "accent": "保存 Reels、视频和照片",
-      "intro": "粘贴 Facebook 公开视频、Reel 或照片帖子的链接，然后选择要保存的内容。",
-      "copy": "点击视频或 Reel 下方的“分享”，再选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "为什么提示需要登录？",
-          "a": "该视频只分享给了好友或小组，并非对所有人公开。只有设为“公开”的视频才能下载。"
-        },
-        {
-          "q": "为什么高清下载开始得较慢？",
-          "a": "Facebook 通常将高清画面和声音存为两个文件。我们会在您下载时将它们合并，因此浏览器无法显示总大小。"
-        },
-        {
-          "q": "可以下载 Facebook 照片吗？",
-          "a": "可以。粘贴公开照片或帖子的链接即可。如果有多张照片，可以打包成一个 ZIP 文件保存。"
-        }
-      ]
-    },
-    "instagram": {
-      "metaTitle": "Instagram 下载器：保存 Reels、视频和照片",
-      "description": "高质量下载 Instagram Reels、视频、照片和多图帖子。免费，在浏览器中即可使用，无需登录 Instagram。",
-      "title": "Instagram 下载器",
-      "accent": "Reels、视频和照片",
-      "intro": "粘贴公开 Reel、帖子或多图帖子的链接，保存其中的每张照片和每个视频。",
-      "copy": "点击帖子或 Reel 上的分享图标，再选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "需要登录 Instagram 吗？",
-          "a": "不需要，我们也绝不会索要您的密码。如果类似网站要求您登录 Instagram，请关闭它。"
-        },
-        {
-          "q": "可以下载快拍（Stories）吗？",
-          "a": "有时可以。Instagram 限制了快拍的可见范围，因此即使是公开的快拍，我们也不一定能获取。"
-        },
-        {
-          "q": "可以从私密账号下载吗？",
-          "a": "不可以，即使您已关注该账号。我们只能看到公开内容。"
-        },
-        {
-          "q": "账号主人会收到通知吗？",
-          "a": "以这种方式下载公开帖子时，Instagram 不会通知对方。如果您打算再次使用其作品，请先征得同意。"
-        }
-      ]
-    },
-    "pinterest": {
-      "metaTitle": "Pinterest 下载器：保存视频和图片",
-      "description": "将 Pinterest 视频保存为 MP4，并下载原尺寸图片。支持 pin.it 短链接，免费且无需注册。",
-      "title": "Pinterest 下载器",
-      "accent": "视频和图片",
-      "intro": "粘贴 Pin 链接，将视频保存为 MP4，或保存 Pinterest 提供的最大尺寸图片。",
-      "copy": "打开 Pin，点击分享图标，再选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "图片是什么尺寸？",
-          "a": "只要 Pinterest 仍保留原图，我们就提供原图，而不是信息流中的小预览图。"
-        },
-        {
-          "q": "可以下载整个图板吗？",
-          "a": "不可以，请一次粘贴一个 Pin。"
-        },
-        {
-          "q": "可以在自己的作品中使用这些图片吗？",
-          "a": "未经许可不可以。Pin 通常属于拍摄或设计它的人，请查看 Pin 上的来源链接。"
-        }
-      ]
-    },
-    "youtube": {
-      "metaTitle": "YouTube 视频下载器：MP4、Shorts 和 MP3",
-      "description": "粘贴 YouTube 视频或 Shorts 链接，选择 144p 到 4K 的清晰度，或只保存 MP3 声音。 免费，无需注册。",
-      "title": "YouTube 视频下载器",
-      "accent": "视频、Shorts 和 MP3",
-      "intro": "粘贴 YouTube 视频或 Shorts 链接，选择 144p 到 4K 的清晰度，或只保存 MP3 声音。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "应该选哪个清晰度？",
-          "a": "1080p 及以下几乎能在所有手机和电脑上播放。2K 和 4K 文件大得多，并使用 VP9 格式，旧设备可能需要 VLC 等播放器。"
-        },
-        {
-          "q": "可以只下载声音吗？",
-          "a": "可以。选择通用的 MP3，或选择 M4A 保留未经转换的原始声音。"
-        }
-      ]
-    },
-    "x": {
-      "metaTitle": "Twitter (X) 视频下载器：视频、GIF 和图片",
-      "description": "粘贴 X（Twitter）帖子链接，保存其中的视频、GIF 或原尺寸图片。 免费，无需注册。",
-      "title": "X (Twitter) 视频下载器",
-      "accent": "视频、GIF 和图片",
-      "intro": "粘贴 X（Twitter）帖子链接，保存其中的视频、GIF 或原尺寸图片。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "为什么 GIF 保存为 MP4？",
-          "a": "X 会把所有 GIF 转成无声短视频。我们保存的就是这个原始文件，比真正的 GIF 更清晰、更小。"
-        }
-      ]
-    },
-    "threads": {
-      "metaTitle": "Threads 下载器: 视频和图片",
-      "description": "粘贴公开的 Threads 帖子链接，保存其中的所有视频和图片。 免费，无需注册。",
-      "title": "Threads 下载器",
-      "accent": "视频和图片",
-      "intro": "粘贴公开的 Threads 帖子链接，保存其中的所有视频和图片。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "可以一次保存所有图片吗？",
-          "a": "可以。帖子包含多张图片或多个视频时，点一个按钮即可打包成 ZIP 文件保存。"
-        }
-      ]
-    },
-    "linkedin": {
-      "metaTitle": "LinkedIn 下载器: 视频和图片",
-      "description": "粘贴公开的 LinkedIn 帖子链接，保存视频、照片或 MP3 声音。 免费，无需注册。",
-      "title": "LinkedIn 下载器",
-      "accent": "视频和图片",
-      "intro": "粘贴公开的 LinkedIn 帖子链接，保存视频、照片或 MP3 声音。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "为什么有些帖子打不开？",
-          "a": "LinkedIn 的许多帖子只对已登录会员显示。我们只能下载任何人都能查看的帖子。"
-        }
-      ]
-    },
-    "twitch": {
-      "metaTitle": "Twitch 下载器: 高清剪辑",
-      "description": "粘贴 Twitch 剪辑链接，最高以 1080p 保存，或只保存 MP3 声音。 免费，无需注册。",
-      "title": "Twitch 下载器",
-      "accent": "高清剪辑",
-      "intro": "粘贴 Twitch 剪辑链接，最高以 1080p 保存，或只保存 MP3 声音。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "可以下载完整直播吗？",
-          "a": "不可以，仅支持剪辑。请先把想要的片段做成剪辑，再把链接粘贴到这里。"
-        }
-      ]
-    },
-    "dailymotion": {
-      "metaTitle": "Dailymotion 下载器: 高清视频和 MP3",
-      "description": "粘贴 Dailymotion 链接，按所需清晰度保存视频，或保存为 MP3。 免费，无需注册。",
-      "title": "Dailymotion 下载器",
-      "accent": "高清视频和 MP3",
-      "intro": "粘贴 Dailymotion 链接，按所需清晰度保存视频，或保存为 MP3。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "为什么浏览器不显示总大小？",
-          "a": "Dailymotion 以小片段传送视频。我们在您下载时将其合并，因此下载结束时才知道最终大小。"
-        }
-      ]
-    },
-    "snapchat": {
-      "metaTitle": "Snapchat 下载器: Spotlight 视频",
-      "description": "粘贴 Snapchat Spotlight 视频链接即可保存，也可以只保存 MP3 声音。 免费，无需注册。",
-      "title": "Snapchat 下载器",
-      "accent": "Spotlight 视频",
-      "intro": "粘贴 Snapchat Spotlight 视频链接即可保存，也可以只保存 MP3 声音。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "可以保存私密 Snap 或快拍吗？",
-          "a": "不可以，仅支持公开的 Spotlight 视频。好友之间发送的 Snap 是私密的，我们无法看到。"
-        }
-      ]
-    },
-    "reddit": {
-      "metaTitle": "Reddit 下载器: 视频、GIF 和图集",
-      "description": "粘贴 Reddit 帖子链接，保存带声音的视频或全部图片。 免费，无需注册。",
-      "title": "Reddit 下载器",
-      "accent": "视频、GIF 和图集",
-      "intro": "粘贴 Reddit 帖子链接，保存带声音的视频或全部图片。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "视频会保留声音吗？",
-          "a": "会。Reddit 将画面和声音分开存储，我们会在您下载时将它们合并。"
-        }
-      ]
-    },
-    "vimeo": {
-      "metaTitle": "Vimeo 下载器: 高清视频和 MP3",
-      "description": "粘贴 Vimeo 链接，按所需清晰度保存视频，或保存为 MP3。 免费，无需注册。",
-      "title": "Vimeo 下载器",
-      "accent": "高清视频和 MP3",
-      "intro": "粘贴 Vimeo 链接，按所需清晰度保存视频，或保存为 MP3。",
-      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
-      "faqs": [
-        {
-          "q": "为什么有些视频显示为私密？",
-          "a": "作者可以为视频设置密码或限制播放网站。这类视频无法在这里下载。"
-        }
-      ]
-    }
-  },
-  "tools": {
-    "youtube-mp3": {
-      "name": "YouTube 转 MP3",
-      "metaTitle": "YouTube 转 MP3：免费在线转换器 (YT to MP3)",
-      "description": "在线将 YouTube 视频或 Shorts 转换为 MP3。粘贴链接，将声音保存为 MP3 或 M4A。免费，无需安装应用或注册。",
-      "title": "YouTube 转 MP3",
-      "accent": "免费在线转换",
-      "intro": "粘贴 YouTube 链接，只保存声音，可选 MP3 或原始音质的 M4A。",
-      "faqs": [
-        {
-          "q": "YTMP3 是什么意思？",
-          "a": "它是 YouTube to MP3 的缩写，指把视频的声音保存为 MP3 文件。在这里粘贴链接并选择 MP3 即可。我们与其他使用该名称的网站无关。"
-        },
-        {
-          "q": "应该选 MP3 还是 M4A？",
-          "a": "MP3 可在所有手机、电脑和车载音响上播放。M4A 保留未经转换的原始声音。"
-        }
-      ]
-    },
-    "youtube-shorts": {
-      "name": "YouTube Shorts 下载器",
-      "metaTitle": "YouTube Shorts 下载器：保存高清短视频",
-      "description": "将 YouTube Shorts 下载为高清 MP4，或只保存 MP3 声音。粘贴链接即可。免费，无需安装应用或注册。",
-      "title": "YouTube Shorts 下载器",
-      "accent": "保存高清短视频",
-      "intro": "粘贴 YouTube Shorts 链接，将竖屏视频保存为 MP4，或只将声音存为 MP3。",
-      "faqs": [
-        {
-          "q": "如何复制 Shorts 的链接？",
-          "a": "在 YouTube 应用中打开 Shorts，点按“分享”，再点按“复制链接”。在电脑上复制地址栏即可。"
-        },
-        {
-          "q": "保存的 Shorts 有声音吗？",
-          "a": "有。YouTube 通常将画面和声音分开存储，我们会在下载时将它们合并。"
-        }
-      ]
-    },
-    "tiktok-mp3": {
-      "name": "TikTok 转 MP3",
-      "metaTitle": "TikTok 转 MP3：免费下载 TikTok 声音",
-      "description": "将 TikTok 视频的声音保存为 MP3。粘贴链接，下载音乐或人声。免费，无需安装应用或注册。",
-      "title": "TikTok 转 MP3",
-      "accent": "下载 TikTok 声音",
-      "intro": "粘贴 TikTok 链接，只将音乐或人声保存为 MP3 文件。",
-      "faqs": [
-        {
-          "q": "可以保存图集里的音乐吗？",
-          "a": "可以。粘贴图集链接，然后在音频部分选择 MP3。"
-        },
-        {
-          "q": "我可以在自己的视频中使用 MP3 吗？",
-          "a": "需要先获得许可。歌曲和声音通常有版权，请先征得同意，或选择您有权使用的音乐。"
-        }
-      ]
-    },
-    "instagram-reels": {
-      "name": "Instagram Reels 下载器",
-      "metaTitle": "Instagram Reels 下载器：保存高清 Reels",
-      "description": "将公开的 Instagram Reels 下载为高清 MP4，或将声音存为 MP3。粘贴链接即可。免费，无需登录 Instagram。",
-      "title": "Instagram Reels 下载器",
-      "accent": "保存高清 Reels",
-      "intro": "粘贴公开 Reel 的链接，将视频保存为 MP4，或只将声音存为 MP3。",
-      "faqs": [
-        {
-          "q": "如何复制 Reel 的链接？",
-          "a": "打开 Reel，点按分享图标，再点按“复制链接”。在电脑上复制地址栏即可。"
-        },
-        {
-          "q": "可以只保存 Reel 的声音吗？",
-          "a": "可以。在音频部分选择 MP3。"
-        }
-      ]
-    }
-  }
+  "ad": "广告"
 }

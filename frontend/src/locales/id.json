@@ -1,45 +1,343 @@
 {
   "meta": {
-    "title": "Download Video YouTube, TikTok, Facebook & Instagram",
-    "description": "Download video TikTok tanpa watermark, Facebook, Instagram, dan YouTube gratis. Tempel link lalu simpan sebagai MP4, MP3, atau foto. Tanpa daftar."
+    "title": "Konverter File Gratis: Gambar, Video, Audio, PDF",
+    "description": "Ubah gambar, video, musik, PDF, dan file Office secara online gratis. Sebagian besar file tidak meninggalkan perangkatmu. Tanpa daftar, tanpa watermark."
+  },
+  "kinds": {
+    "image": "Gambar",
+    "video": "Video",
+    "audio": "Audio",
+    "pdf": "PDF",
+    "document": "Dokumen",
+    "data": "Data"
+  },
+  "hero": {
+    "badge": "Konverter file gratis dan privat",
+    "title": "Ubah file apa saja.",
+    "accent": "Mudah dan indah.",
+    "intro": "Gambar, video, musik, PDF, dan file Office. Masukkan, pilih format, selesai."
+  },
+  "trust": [
+    "Menjaga privasi",
+    "Gratis, tanpa daftar",
+    "Tanpa watermark"
+  ],
+  "drop": {
+    "title": "Taruh file di sini",
+    "release": "Lepaskan untuk menambahkan",
+    "text": "atau pilih dari perangkatmu. Bisa juga ditempel.",
+    "choose": "Pilih file",
+    "add": "Tambah file",
+    "local": "File tetap di perangkatmu. Tidak ada yang diunggah.",
+    "server": "File Office dikonversi di server kami dan langsung dihapus setelahnya.",
+    "limit": "Maksimal {size} per file"
+  },
+  "queue": {
+    "title": "File kamu",
+    "to": "Ubah ke",
+    "allTo": "Ubah semua ke",
+    "convert": "Konversi",
+    "convertAll": "Konversi {count} file",
+    "converting": "Mengonversi",
+    "cancel": "Batal",
+    "download": "Unduh",
+    "downloadAll": "Unduh semua (ZIP)",
+    "clear": "Hapus semua",
+    "remove": "Buang",
+    "options": "Opsi",
+    "applyAll": "Pakai untuk semua file",
+    "up": "Naikkan",
+    "down": "Turunkan",
+    "waiting": "Menunggu",
+    "done": "Selesai",
+    "engine": "Memuat konverter, hanya pertama kali",
+    "smaller": "{percent}% lebih kecil",
+    "same": "Sudah sekecil mungkin",
+    "combined": "Semua dalam satu file",
+    "files": "{count} file",
+    "retry": "Coba lagi",
+    "skipped": "File ini tidak bisa dipakai di sini: {names}",
+    "ready": "File kamu sudah siap"
+  },
+  "targets": {
+    "compress": "Perkecil",
+    "merge": "Gabung jadi satu PDF",
+    "split": "Ambil halaman",
+    "rotate": "Putar halaman"
+  },
+  "options": {
+    "quality": "Kualitas",
+    "size": "Ukuran maksimal",
+    "width": "Lebar",
+    "height": "Tinggi",
+    "keep": "Tetap asli",
+    "rotate": "Putar",
+    "none": "Tidak",
+    "grayscale": "Hitam putih",
+    "background": "Latar belakang",
+    "combine": "Gabung semua gambar dalam satu PDF",
+    "page": "Ukuran halaman",
+    "fit": "Sama dengan gambar",
+    "resolution": "Resolusi",
+    "level": "Kualitas",
+    "high": "Kualitas terbaik",
+    "medium": "Seimbang",
+    "small": "File terkecil",
+    "mute": "Hapus suara",
+    "fps": "Frame per detik",
+    "bitrate": "Kualitas suara",
+    "start": "Mulai (detik)",
+    "end": "Selesai (detik)",
+    "pages": "Halaman",
+    "pagesHint": "Semua, atau mis. 1-3, 5",
+    "separate": "Satu file per halaman",
+    "dpi": "Ketajaman"
+  },
+  "errors": {
+    "damaged": "File ini rusak, atau jenisnya tidak sesuai namanya.",
+    "noAudio": "Video ini tidak punya suara.",
+    "memory": "File ini terlalu besar untuk browser. Coba ukuran lebih kecil, atau pakai komputer.",
+    "protected": "File ini memakai kata sandi. Hapus dulu kata sandinya.",
+    "timeout": "Terlalu lama. Coba file yang lebih kecil.",
+    "network": "Tidak bisa terhubung. Periksa internetmu lalu coba lagi.",
+    "tooLarge": "File ini terlalu besar.",
+    "busy": "Server sedang sibuk. Coba lagi sebentar lagi.",
+    "limited": "Terlalu banyak permintaan. Tunggu satu menit, lalu coba lagi.",
+    "pages": "Periksa nomor halaman, mis. 1-3, 5.",
+    "needTwo": "Tambahkan minimal dua PDF untuk digabung.",
+    "failed": "File ini tidak bisa dikonversi. Periksa opsi lalu coba lagi."
+  },
+  "tools": {
+    "kicker": "Semua alat",
+    "title": "Apa yang ingin kamu ubah?",
+    "text": "Pilih alat, atau taruh file di atas.",
+    "popular": "Populer",
+    "more": "Konverter lainnya",
+    "name": "{from} ke {to}"
+  },
+  "how": {
+    "kicker": "Tiga langkah",
+    "title": "Cara kerjanya",
+    "pair": "Cara mengubah {from} ke {to}",
+    "steps": [
+      {
+        "title": "Tambahkan file",
+        "text": "Taruh, tempel, atau pilih dari ponsel atau komputer. Boleh beberapa sekaligus."
+      },
+      {
+        "title": "Pilih hasil",
+        "text": "Pilih formatnya. Buka Opsi untuk mengatur kualitas, ukuran, atau halaman."
+      },
+      {
+        "title": "Unduh",
+        "text": "Tekan Konversi lalu simpan filenya, atau ambil semuanya dalam satu ZIP."
+      }
+    ]
+  },
+  "features": {
+    "kicker": "Kenapa SnapConvert",
+    "title": "Dibuat cepat dan privat",
+    "items": [
+      {
+        "title": "File tetap milikmu",
+        "text": "Gambar, video, suara, PDF, dan data dikonversi oleh browsermu sendiri. Tidak pernah dikirim ke kami."
+      },
+      {
+        "title": "Banyak file sekaligus",
+        "text": "Tambahkan satu folder foto, konversi bersama, dan dapatkan satu ZIP."
+      },
+      {
+        "title": "Kendali penuh",
+        "text": "Atur kualitas, ukuran, resolusi, kualitas suara, awal dan akhir, atau nomor halaman."
+      },
+      {
+        "title": "Jalan di mana saja",
+        "text": "Browser modern apa pun di iPhone, Android, Mac, Windows, atau Linux. Tanpa instalasi."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Perlu diketahui",
+    "title": "Pertanyaan umum",
+    "items": [
+      {
+        "q": "Apakah SnapConvert gratis?",
+        "a": "Ya. Tanpa akun, tanpa watermark, dan tanpa batas harian. Situs ini dibiayai iklan."
+      },
+      {
+        "q": "Apakah file saya diunggah?",
+        "a": "Gambar, video, audio, alat PDF, dan file data dikonversi di browser dan tidak meninggalkan perangkatmu. Hanya konversi Office, seperti Word ke PDF atau PDF ke Word, yang memakai server kami. File itu langsung dihapus setelah dikonversi."
+      },
+      {
+        "q": "Seberapa besar file yang bisa dipakai?",
+        "a": "Hingga 1 GB untuk video, 500 MB audio, 200 MB PDF, 100 MB gambar, dan 25 MB file Office. Video yang sangat besar juga butuh perangkat dengan memori cukup."
+      },
+      {
+        "q": "Kenapa video pertama lebih lambat?",
+        "a": "Browser perlu memuat konverter video dulu, sekitar 10 MB. Setelah itu siap dipakai. Video panjang butuh waktu karena perangkatmu sendiri yang bekerja."
+      },
+      {
+        "q": "Apakah bisa di ponsel?",
+        "a": "Bisa. Pilih file dari aplikasi foto atau file, lalu simpan hasilnya dengan cara yang sama. Komputer lebih cepat untuk video panjang."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "Konverter {from} ke {to}: Gratis Online",
+    "description": "Ubah {from} ke {to} online gratis. Beberapa file sekaligus, tanpa daftar, tanpa watermark. {about}",
+    "accent": "Konverter online gratis",
+    "intro": "Ubah {from} menjadi {to} dalam hitungan detik. Beberapa file sekaligus, tanpa daftar.",
+    "about": "Mengenal {from} dan {to}",
+    "howQ": "Bagaimana cara mengubah {from} ke {to}?",
+    "howA": "Tambahkan file {from} di atas, pastikan {to} terpilih, lalu tekan Konversi. Setelah itu unduh hasilnya.",
+    "whereQ": "Apakah file {from} saya diunggah?",
+    "whereLocal": "Tidak. Browsermu sendiri yang mengonversi, jadi file tidak meninggalkan perangkatmu.",
+    "whereServer": "Ya, konversi ini butuh program office lengkap, jadi berjalan di server kami. File langsung dihapus setelah dikonversi, dan tidak ada yang melihatnya.",
+    "manyQ": "Bisakah mengubah beberapa file {from} sekaligus?",
+    "manyA": "Bisa. Tambahkan sebanyak yang kamu mau, konversi bersama, lalu unduh satu per satu atau sebagai ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Konverter gambar",
+      "metaTitle": "Konverter Gambar: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Ubah gambar antara JPG, PNG, WebP, AVIF, HEIC, GIF, SVG, TIFF, BMP, dan ICO. Gratis, privat, dan di browsermu.",
+      "title": "Konverter Gambar",
+      "intro": "Ubah foto dan gambar ke format apa pun, atau perkecil. Semuanya terjadi di perangkatmu."
+    },
+    "video": {
+      "name": "Konverter video",
+      "metaTitle": "Konverter Video: MP4, MOV, WebM, MKV, GIF",
+      "description": "Ubah video ke MP4, MOV, WebM, MKV, AVI, atau GIF. Potong, ubah ukuran, atau hapus suaranya. Gratis dan privat.",
+      "title": "Konverter Video",
+      "intro": "Buat video yang bisa diputar di mana saja. Potong, ubah resolusi, atau jadikan GIF."
+    },
+    "audio": {
+      "name": "Konverter audio",
+      "metaTitle": "Konverter Audio: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Ubah musik dan rekaman ke MP3, WAV, M4A, OGG, FLAC, dan lainnya, atau ambil suara dari video. Gratis dan privat.",
+      "title": "Konverter Audio",
+      "intro": "Ubah lagu, pesan suara, dan rekaman, atau simpan suara dari video."
+    },
+    "pdf": {
+      "name": "Alat PDF",
+      "metaTitle": "Alat PDF Gratis: Gabung, Pisah, Kompres, Konversi",
+      "description": "Gabung, pisah, kompres, putar, dan konversi PDF online gratis. Tanpa daftar, tanpa watermark.",
+      "title": "Alat PDF",
+      "intro": "Gabung, pisah, perkecil, putar, atau konversi PDF. Tanpa tambahan watermark."
+    },
+    "document": {
+      "name": "Konverter dokumen",
+      "metaTitle": "Konverter Dokumen: Word, Excel, PowerPoint ke PDF",
+      "description": "Ubah Word, Excel, PowerPoint, OpenDocument, dan teks ke PDF dan sebaliknya. Gratis, file langsung dihapus.",
+      "title": "Konverter Dokumen",
+      "intro": "Ubah file Word, Excel, dan PowerPoint menjadi PDF atau format office lain."
+    },
+    "data": {
+      "name": "Konverter data",
+      "metaTitle": "Konverter Data: CSV, JSON, XML, YAML",
+      "description": "Ubah antara CSV, JSON, XML, YAML, dan TSV di browsermu. Gratis dan privat, data tidak diunggah.",
+      "title": "Konverter Data",
+      "intro": "Pindahkan tabel dan pengaturan antara CSV, JSON, XML, dan YAML. Data tetap di perangkatmu."
+    },
+    "compress-image": {
+      "name": "Kompres gambar",
+      "metaTitle": "Kompres Gambar: Perkecil JPG dan PNG",
+      "description": "Perkecil gambar JPG, PNG, WebP, dan AVIF. Pilih kualitas dan lihat penghematannya. Gratis dan privat.",
+      "title": "Kompres Gambar",
+      "intro": "Perkecil foto untuk email, formulir, dan situs web. Kamu yang menentukan seberapa kecil."
+    },
+    "resize-image": {
+      "name": "Ubah ukuran gambar",
+      "metaTitle": "Ubah Ukuran Gambar Online Gratis",
+      "description": "Ubah lebar dan tinggi gambar JPG, PNG, WebP, dan AVIF. Banyak foto sekaligus, gratis dan privat.",
+      "title": "Ubah Ukuran Gambar",
+      "intro": "Atur lebar atau tinggi maksimal dalam piksel. Bentuk gambar tetap sama."
+    },
+    "compress-video": {
+      "name": "Kompres video",
+      "metaTitle": "Kompres Video: Perkecil MP4 Online",
+      "description": "Perkecil video MP4, MOV, WebM, MKV, dan AVI untuk chat dan email. Gratis, privat, tanpa watermark.",
+      "title": "Kompres Video",
+      "intro": "Buat video cukup kecil untuk dikirim. Pilih resolusi lebih rendah agar lebih hemat."
+    },
+    "merge-pdf": {
+      "name": "Gabung PDF",
+      "metaTitle": "Gabung PDF: Satukan File PDF Gratis",
+      "description": "Gabungkan beberapa PDF menjadi satu sesuai urutan pilihanmu. Gratis, tanpa daftar, file tetap di perangkatmu.",
+      "title": "Gabung PDF",
+      "intro": "Tambahkan PDF, atur urutannya, dan simpan sebagai satu file."
+    },
+    "split-pdf": {
+      "name": "Pisah PDF",
+      "metaTitle": "Pisah PDF: Ambil Halaman Gratis",
+      "description": "Ambil halaman dari PDF, atau simpan tiap halaman sebagai file sendiri. Gratis, tanpa daftar, file tetap di perangkatmu.",
+      "title": "Pisah PDF",
+      "intro": "Simpan hanya halaman yang kamu perlukan, atau tiap halaman sebagai file sendiri."
+    },
+    "compress-pdf": {
+      "name": "Kompres PDF",
+      "metaTitle": "Kompres PDF: Perkecil Ukuran PDF Gratis",
+      "description": "Perkecil PDF untuk email dan formulir. Teks tetap tajam dan bisa dicari. Gratis dan privat.",
+      "title": "Kompres PDF",
+      "intro": "Memperkecil gambar di dalam PDF. Teksnya tetap tajam."
+    },
+    "rotate-pdf": {
+      "name": "Putar PDF",
+      "metaTitle": "Putar Halaman PDF Online Gratis",
+      "description": "Putar semua atau beberapa halaman PDF lalu simpan. Gratis, tanpa daftar, file tetap di perangkatmu.",
+      "title": "Putar PDF",
+      "intro": "Tegakkan halaman yang miring, semuanya atau sebagian."
+    }
+  },
+  "facts": {
+    "jpg": "JPG adalah format foto yang terbuka di semua ponsel, komputer, dan situs web.",
+    "png": "PNG menyimpan setiap detail dan area transparan, cocok untuk logo dan tangkapan layar.",
+    "webp": "WebP membuat gambar web lebih kecil, tetapi beberapa aplikasi lama tidak bisa membukanya.",
+    "avif": "AVIF adalah format baru dengan file sangat kecil yang belum bisa dibuka banyak aplikasi.",
+    "heic": "HEIC adalah cara iPhone menyimpan foto. Banyak aplikasi Windows dan Android tidak bisa membukanya.",
+    "gif": "GIF memutar animasi pendek tanpa suara hampir di mana saja.",
+    "svg": "SVG adalah gambar dari bentuk, tajam di semua ukuran, tetapi banyak aplikasi tidak bisa membukanya.",
+    "tiff": "TIFF dipakai untuk pindaian dan cetak, dan filenya sangat besar.",
+    "ico": "ICO adalah format ikon situs web dan Windows.",
+    "mp4": "MP4 bisa diputar di hampir semua ponsel, TV, komputer, dan aplikasi sosial.",
+    "mov": "MOV adalah format rekaman iPhone dan Mac, dan beberapa perangkat lain tidak bisa memutarnya.",
+    "mkv": "MKV umum untuk film, tetapi banyak TV, ponsel, dan editor tidak bisa membukanya.",
+    "webm": "WebM adalah format video kecil untuk situs web.",
+    "avi": "AVI adalah format video Windows lama dengan file besar.",
+    "mp3": "MP3 bisa diputar di semua perangkat dan filenya kecil.",
+    "wav": "WAV adalah suara tanpa kompresi untuk penyuntingan, jadi filenya besar.",
+    "m4a": "M4A adalah format suara iPhone dan Apple Music.",
+    "ogg": "OGG adalah format suara terbuka yang dipakai game dan aplikasi chat.",
+    "flac": "FLAC menjaga kualitas suara penuh dalam file besar.",
+    "m4r": "M4R adalah format nada dering iPhone, paling lama 30 detik.",
+    "pdf": "PDF terlihat sama di semua perangkat serta mudah dicetak dan dibagikan.",
+    "docx": "File Word mudah diedit, tetapi bisa terlihat berbeda di perangkat lain.",
+    "xlsx": "File Excel berisi tabel, rumus, dan grafik.",
+    "pptx": "File PowerPoint berisi slide untuk presentasi.",
+    "txt": "TXT adalah teks polos tanpa format.",
+    "odt": "ODT adalah format dokumen LibreOffice dan OpenOffice.",
+    "csv": "CSV adalah tabel sederhana yang dibaca Excel, Google Sheets, dan basis data.",
+    "json": "JSON adalah format data yang dipertukarkan aplikasi dan situs web.",
+    "xml": "XML adalah format data terstruktur yang dipakai banyak sistem lama.",
+    "yaml": "YAML adalah format pengaturan yang mudah dibaca.",
+    "md": "Markdown adalah teks polos dengan tanda sederhana untuk judul dan daftar.",
+    "html": "HTML adalah bahasa halaman web."
+  },
+  "footer": {
+    "about": "Ubah gambar, video, audio, PDF, dan file Office secara privat dan gratis.",
+    "notice": "Hanya konversi file milikmu atau yang boleh kamu pakai.",
+    "legal": "Legal dan bantuan",
+    "terms": "Ketentuan layanan",
+    "privacy": "Kebijakan privasi",
+    "dmca": "DMCA",
+    "contact": "Kontak"
   },
   "nav": {
     "home": "Beranda",
-    "platforms": "Platform",
     "language": "Bahasa",
     "theme": "Ganti mode terang dan gelap",
     "skip": "Langsung ke konten",
     "close": "Tutup"
-  },
-  "hero": {
-    "badge": "Satu alat untuk semua unduhan",
-    "title": "Download Media Sosial",
-    "accent": "Video & Foto Seketika",
-    "intro": "Gratis, cepat, tanpa watermark. Mendukung {platforms}."
-  },
-  "form": {
-    "label": "Link postingan",
-    "placeholder": "Tempel link postingan di sini…",
-    "placeholderFor": "Tempel link {name} di sini…",
-    "paste": "Tempel",
-    "clear": "Hapus",
-    "download": "Download",
-    "loading": "Mencari",
-    "supports": "Mendukung",
-    "note": "Gratis · Tanpa daftar · File tidak pernah disimpan di sini"
-  },
-  "errors": {
-    "empty": "Tempel link postingan dulu.",
-    "clipboardEmpty": "Papan klip kosong. Salin link postingan dulu.",
-    "clipboardBlocked": "Browser memblokir papan klip. Tekan lama kotak ini untuk menempel.",
-    "unsupported": "Tempel link satu postingan dari {anyPlatform}.",
-    "private": "Postingan ini privat atau butuh login, jadi tidak bisa diunduh.",
-    "notFound": "Postingan ini sudah dihapus, tidak tersedia di wilayah kami, atau link-nya salah.",
-    "noMedia": "Tidak ada video atau foto yang bisa diunduh di postingan ini.",
-    "limited": "Terlalu banyak permintaan. Tunggu satu menit, lalu coba lagi.",
-    "retry": "Postingan ini belum bisa dibaca sekarang. Coba lagi sebentar lagi.",
-    "blocked": "Situs ini sedang memblokir server kami. Situs lain tetap berfungsi.",
-    "network": "Tidak bisa terhubung ke server. Periksa koneksi, lalu coba lagi."
   },
   "feedback": {
     "button": "Masukan",
@@ -59,406 +357,5 @@
     "empty": "Tulis pesan dulu.",
     "failed": "Pesan tidak dapat dikirim. Coba lagi sebentar lagi."
   },
-  "result": {
-    "title": "File kamu sudah siap",
-    "another": "Download link lain",
-    "starting": "Memulai",
-    "video": "Video",
-    "photo": "Foto",
-    "audio": "Audio",
-    "noWatermark": "Tanpa watermark",
-    "withWatermark": "Dengan watermark",
-    "noSound": "Aslinya tanpa suara",
-    "best": "Pilihan terbaik",
-    "more": "Opsi lainnya",
-    "cover": "Gambar sampul",
-    "allFiles": "Semua file",
-    "original": "Kualitas asli",
-    "withoutSound": "Tanpa suara",
-    "copyCaption": "Salin caption",
-    "copied": "Tersalin"
-  },
-  "how": {
-    "kicker": "Mudah dipakai",
-    "title": "Cara kerja",
-    "titleFor": "Cara download dari {name}",
-    "text": "Dari link jadi file dalam tiga langkah.",
-    "copy": {
-      "title": "Salin link",
-      "text": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link."
-    },
-    "paste": {
-      "title": "Tempel di sini",
-      "text": "Ketuk Tempel dan pencarian langsung berjalan. Link pendek seperti youtu.be, fb.watch, dan pin.it juga bisa."
-    },
-    "save": {
-      "title": "Simpan file",
-      "text": "Pilih kualitas video, foto, atau MP3. File tersimpan di folder Download."
-    }
-  },
-  "features": {
-    "kicker": "Untuk dipakai setiap hari",
-    "title": "Kenapa SnapFetch?",
-    "text": "Semua yang dibutuhkan untuk menyimpan postingan, tanpa ribet.",
-    "items": [
-      {
-        "title": "Tanpa watermark",
-        "text": "Video TikTok diambil dari file aslinya, tanpa logo di atas gambar."
-      },
-      {
-        "title": "Gratis, tanpa akun",
-        "text": "Tidak perlu instal, tidak perlu daftar, dan tanpa kuota harian."
-      },
-      {
-        "title": "HD jika tersedia",
-        "text": "Pilih sampai 4K agar lebih tajam, atau ukuran kecil untuk hemat kuota."
-      },
-      {
-        "title": "Jalan di semua perangkat",
-        "text": "Browser modern apa pun di iPhone, Android, Mac, atau PC."
-      }
-    ]
-  },
-  "faq": {
-    "kicker": "Perlu diketahui",
-    "title": "Pertanyaan yang sering diajukan",
-    "items": [
-      {
-        "q": "Apakah SnapFetch gratis?",
-        "a": "Ya. Tanpa akun, tanpa instal aplikasi, dan tanpa kuota harian. Biaya server dibayar dari iklan. Ada batas permintaan per menit supaya bot tidak memperlambat situs."
-      },
-      {
-        "q": "Link dan format apa saja yang didukung?",
-        "a": "Postingan publik dari {platforms}. Video disimpan sebagai MP4, suara sebagai MP3, dan foto sebagai file gambar."
-      },
-      {
-        "q": "Apakah kalian menyimpan salinan videonya?",
-        "a": "Tidak. Saat kamu mengunduh, file mengalir dari platform lewat server kami ke perangkatmu dan tidak disimpan di sini."
-      },
-      {
-        "q": "Bisa dipakai di HP?",
-        "a": "Bisa, di browser modern apa pun. Di iPhone, Safari menaruh file di aplikasi File bagian Unduhan. Di Android, file masuk ke folder Download."
-      },
-      {
-        "q": "Apakah mengunduh video ini legal?",
-        "a": "Mengunduh postingan sendiri atau yang sudah diizinkan tidak masalah. Sebagian besar postingan lain dilindungi hak cipta dan ketentuan platform, jadi minta izin ke pembuatnya sebelum memakainya lagi."
-      }
-    ]
-  },
-  "more": {
-    "title": "Downloader lainnya",
-    "link": "Downloader {name}"
-  },
-  "footer": {
-    "about": "Simpan video, foto, dan suara publik dari media sosial yang kamu pakai.",
-    "legal": "Legal dan bantuan",
-    "terms": "Ketentuan layanan",
-    "privacy": "Kebijakan privasi",
-    "dmca": "DMCA",
-    "contact": "Kontak",
-    "notice": "Kami tidak menyimpan media apa pun. Unduh hanya postingan milikmu atau yang boleh kamu gunakan. Tidak berafiliasi dengan {anyPlatform}."
-  },
-  "ad": "Iklan",
-  "platforms": {
-    "tiktok": {
-      "metaTitle": "Download Video TikTok Tanpa Watermark",
-      "description": "Download video TikTok tanpa watermark kualitas HD, simpan foto slideshow, atau ambil suaranya saja jadi MP3. Gratis, tanpa aplikasi, tanpa daftar.",
-      "title": "Download Video TikTok",
-      "accent": "Tanpa Watermark",
-      "intro": "Tempel link TikTok untuk menyimpan video bersih, foto dari slideshow, atau suaranya sebagai MP3.",
-      "copy": "Di TikTok, ketuk Bagikan pada video, lalu Salin link. Di komputer, salin dari bilah alamat.",
-      "faqs": [
-        {
-          "q": "Apakah watermark-nya benar-benar hilang?",
-          "a": "Ya. Kami memakai file video asli yang diputar TikTok, yang tidak ada logonya. Jika hanya ada versi ber-watermark, tombolnya akan memberi tahu sebelum kamu mengunduh."
-        },
-        {
-          "q": "Kenapa kualitas tertinggi tidak bisa diputar di komputer saya?",
-          "a": "TikTok sering menyimpan ukuran terbesar dalam H.265 yang tidak bisa dibuka beberapa pemutar lama. File bertanda H.265 bisa diputar di VLC, atau pilih versi tanpa tanda itu."
-        },
-        {
-          "q": "Bisa download slideshow foto TikTok?",
-          "a": "Bisa. Tempel link slideshow dan setiap foto punya tombol download sendiri."
-        },
-        {
-          "q": "Bisa menyimpan video dari akun privat?",
-          "a": "Tidak. Hanya postingan yang bisa dilihat siapa saja tanpa login yang bisa diunduh."
-        }
-      ]
-    },
-    "facebook": {
-      "metaTitle": "Download Video Facebook dan Reels Kualitas HD",
-      "description": "Download video dan Reels publik Facebook dalam HD atau SD, atau simpan audionya sebagai MP3. Bisa pakai link fb.watch. Gratis, tanpa daftar.",
-      "title": "Download Video Facebook",
-      "accent": "Reels, Video & Foto",
-      "intro": "Tempel link video, Reel, atau postingan foto publik Facebook, lalu pilih yang ingin disimpan.",
-      "copy": "Ketuk Bagikan di bawah video atau Reel, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Kenapa muncul pesan harus login?",
-          "a": "Video itu dibagikan ke teman atau grup, bukan ke semua orang. Hanya video yang diatur Publik yang bisa diunduh."
-        },
-        {
-          "q": "Kenapa download HD mulainya lambat?",
-          "a": "Facebook sering menyimpan gambar HD dan suara sebagai dua file terpisah. Kami menggabungkannya saat kamu mengunduh, jadi browser tidak bisa menampilkan ukuran totalnya."
-        },
-        {
-          "q": "Bisa download foto Facebook?",
-          "a": "Bisa. Tempel link foto atau postingan publik. Kalau fotonya banyak, semuanya bisa disimpan dalam satu file ZIP."
-        }
-      ]
-    },
-    "instagram": {
-      "metaTitle": "Download Instagram: Simpan Reels, Video, dan Foto",
-      "description": "Download Reels, video, foto, dan carousel Instagram kualitas tinggi. Gratis lewat browser, tanpa login Instagram.",
-      "title": "Downloader Instagram",
-      "accent": "Reels, Video & Foto",
-      "intro": "Tempel link Reel, postingan, atau carousel publik dan simpan semua foto serta video di dalamnya.",
-      "copy": "Ketuk ikon bagikan di postingan atau Reel, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Apakah saya harus login ke Instagram?",
-          "a": "Tidak, dan kami tidak pernah meminta kata sandi. Jika situs seperti ini meminta login Instagram, tutup saja."
-        },
-        {
-          "q": "Bisa download Stories?",
-          "a": "Kadang bisa. Instagram membatasi siapa yang bisa melihat Stories, jadi yang publik pun tidak selalu bisa kami akses."
-        },
-        {
-          "q": "Bisa download dari akun privat?",
-          "a": "Tidak, walaupun kamu mengikuti akun itu. Kami hanya bisa melihat yang publik."
-        },
-        {
-          "q": "Apakah pemilik akun akan diberi tahu?",
-          "a": "Instagram tidak memberi tahu saat postingan publik diunduh dengan cara ini. Kalau ingin memakai karyanya lagi, minta izin dulu."
-        }
-      ]
-    },
-    "pinterest": {
-      "metaTitle": "Download Video dan Gambar Pinterest",
-      "description": "Download video Pinterest sebagai MP4 dan pin sebagai gambar ukuran penuh. Bisa pakai link pendek pin.it. Gratis, tanpa daftar.",
-      "title": "Downloader Pinterest",
-      "accent": "Video & Gambar",
-      "intro": "Tempel pin untuk menyimpan videonya sebagai MP4 atau gambarnya dalam ukuran terbesar yang dimiliki Pinterest.",
-      "copy": "Buka pin, ketuk ikon bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Berapa ukuran gambarnya?",
-          "a": "Kami memberikan unggahan asli selama Pinterest masih menyimpannya, bukan pratinjau kecil di beranda."
-        },
-        {
-          "q": "Bisa download satu papan sekaligus?",
-          "a": "Tidak. Tempel satu pin setiap kali."
-        },
-        {
-          "q": "Boleh memakai gambarnya untuk karya saya?",
-          "a": "Tidak tanpa izin. Pin biasanya milik fotografer atau desainer yang membuatnya, jadi periksa link sumber di pin."
-        }
-      ]
-    },
-    "youtube": {
-      "metaTitle": "Download Video YouTube: MP4, Shorts & MP3",
-      "description": "Tempel link video atau Shorts YouTube, pilih kualitas 144p sampai 4K, atau simpan suaranya saja sebagai MP3. Gratis, tanpa daftar.",
-      "title": "Download Video YouTube",
-      "accent": "Video, Shorts & MP3",
-      "intro": "Tempel link video atau Shorts YouTube, pilih kualitas 144p sampai 4K, atau simpan suaranya saja sebagai MP3.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Kualitas mana yang sebaiknya dipilih?",
-          "a": "1080p ke bawah bisa diputar di hampir semua HP dan komputer. File 2K dan 4K jauh lebih besar dan memakai format VP9, jadi perangkat lama mungkin perlu pemutar seperti VLC."
-        },
-        {
-          "q": "Bisakah mengunduh suaranya saja?",
-          "a": "Bisa. Pilih MP3 yang bisa diputar di mana saja, atau M4A untuk suara asli tanpa konversi."
-        }
-      ]
-    },
-    "x": {
-      "metaTitle": "Download Video Twitter (X): Video, GIF & Foto",
-      "description": "Tempel link postingan di X (Twitter) lalu simpan video, GIF, atau foto ukuran penuh. Gratis, tanpa daftar.",
-      "title": "Download Video X (Twitter)",
-      "accent": "Video, GIF & Foto",
-      "intro": "Tempel link postingan di X (Twitter) lalu simpan video, GIF, atau foto ukuran penuh.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Kenapa GIF disimpan sebagai MP4?",
-          "a": "X mengubah semua GIF menjadi video pendek tanpa suara. Kami menyimpan file asli itu, yang lebih tajam dan lebih kecil dari GIF sungguhan."
-        }
-      ]
-    },
-    "threads": {
-      "metaTitle": "Downloader Threads: Video & Foto",
-      "description": "Tempel link postingan publik Threads lalu simpan semua video dan foto di dalamnya. Gratis, tanpa daftar.",
-      "title": "Downloader Threads",
-      "accent": "Video & Foto",
-      "intro": "Tempel link postingan publik Threads lalu simpan semua video dan foto di dalamnya.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Bisakah menyimpan semua foto sekaligus?",
-          "a": "Bisa. Jika postingan berisi beberapa foto atau video, satu tombol menyimpan semuanya dalam file ZIP."
-        }
-      ]
-    },
-    "linkedin": {
-      "metaTitle": "Downloader LinkedIn: Video & Foto",
-      "description": "Tempel link postingan publik LinkedIn lalu simpan video atau fotonya, atau suaranya sebagai MP3. Gratis, tanpa daftar.",
-      "title": "Downloader LinkedIn",
-      "accent": "Video & Foto",
-      "intro": "Tempel link postingan publik LinkedIn lalu simpan video atau fotonya, atau suaranya sebagai MP3.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Kenapa sebagian postingan tidak bisa dibuka?",
-          "a": "LinkedIn menampilkan banyak postingan hanya untuk anggota yang login. Kami hanya bisa mengunduh postingan yang bisa dilihat siapa saja."
-        }
-      ]
-    },
-    "twitch": {
-      "metaTitle": "Downloader Twitch: Klip HD",
-      "description": "Tempel link klip Twitch lalu simpan hingga 1080p, atau simpan suaranya sebagai MP3. Gratis, tanpa daftar.",
-      "title": "Downloader Twitch",
-      "accent": "Klip HD",
-      "intro": "Tempel link klip Twitch lalu simpan hingga 1080p, atau simpan suaranya sebagai MP3.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Bisakah mengunduh siaran penuh?",
-          "a": "Tidak, hanya klip. Buat klip dari momen yang kamu mau, lalu tempel link-nya di sini."
-        }
-      ]
-    },
-    "dailymotion": {
-      "metaTitle": "Downloader Dailymotion: Video HD & MP3",
-      "description": "Tempel link Dailymotion lalu simpan video dengan kualitas yang kamu mau, atau sebagai MP3. Gratis, tanpa daftar.",
-      "title": "Downloader Dailymotion",
-      "accent": "Video HD & MP3",
-      "intro": "Tempel link Dailymotion lalu simpan video dengan kualitas yang kamu mau, atau sebagai MP3.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Kenapa browser tidak menampilkan ukuran total?",
-          "a": "Dailymotion mengirim video dalam potongan kecil. Kami menggabungkannya saat kamu mengunduh, jadi ukuran akhir baru diketahui setelah selesai."
-        }
-      ]
-    },
-    "snapchat": {
-      "metaTitle": "Downloader Snapchat: Video Spotlight",
-      "description": "Tempel link video Snapchat Spotlight lalu simpan, atau ambil suaranya saja sebagai MP3. Gratis, tanpa daftar.",
-      "title": "Downloader Snapchat",
-      "accent": "Video Spotlight",
-      "intro": "Tempel link video Snapchat Spotlight lalu simpan, atau ambil suaranya saja sebagai MP3.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Bisakah menyimpan Snap atau Story pribadi?",
-          "a": "Tidak, hanya video Spotlight publik. Snap antar teman bersifat pribadi dan tidak bisa kami lihat."
-        }
-      ]
-    },
-    "reddit": {
-      "metaTitle": "Downloader Reddit: Video, GIF & Galeri",
-      "description": "Tempel link postingan Reddit lalu simpan videonya lengkap dengan suara, atau semua fotonya. Gratis, tanpa daftar.",
-      "title": "Downloader Reddit",
-      "accent": "Video, GIF & Galeri",
-      "intro": "Tempel link postingan Reddit lalu simpan videonya lengkap dengan suara, atau semua fotonya.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Apakah videonya tetap bersuara?",
-          "a": "Ya. Reddit menyimpan gambar dan suara secara terpisah, dan kami menggabungkannya saat kamu mengunduh."
-        }
-      ]
-    },
-    "vimeo": {
-      "metaTitle": "Downloader Vimeo: Video HD & MP3",
-      "description": "Tempel link Vimeo lalu simpan video dengan kualitas yang kamu mau, atau sebagai MP3. Gratis, tanpa daftar.",
-      "title": "Downloader Vimeo",
-      "accent": "Video HD & MP3",
-      "intro": "Tempel link Vimeo lalu simpan video dengan kualitas yang kamu mau, atau sebagai MP3.",
-      "copy": "Buka postingan di aplikasinya, ketuk Bagikan, lalu Salin link.",
-      "faqs": [
-        {
-          "q": "Kenapa sebagian video disebut pribadi?",
-          "a": "Pemilik bisa mengunci video dengan kata sandi atau membatasi tempat pemutarannya. Video itu tidak bisa diunduh di sini."
-        }
-      ]
-    }
-  },
-  "tools": {
-    "youtube-mp3": {
-      "name": "YouTube ke MP3",
-      "metaTitle": "Convert YouTube ke MP3 Gratis (YT to MP3)",
-      "description": "Ubah video atau Shorts YouTube menjadi MP3 secara online. Tempel link, simpan suaranya sebagai MP3 atau M4A. Gratis, tanpa aplikasi dan tanpa daftar.",
-      "title": "YouTube ke MP3",
-      "accent": "Convert Gratis",
-      "intro": "Tempel link YouTube dan simpan suaranya saja sebagai MP3, atau M4A dengan kualitas asli.",
-      "faqs": [
-        {
-          "q": "Apa arti YTMP3?",
-          "a": "Singkatan dari YouTube to MP3: menyimpan suara video sebagai file MP3. Tempel link di sini lalu pilih MP3. Kami tidak terkait dengan situs lain yang memakai nama itu."
-        },
-        {
-          "q": "Sebaiknya pilih MP3 atau M4A?",
-          "a": "MP3 bisa diputar di semua HP, komputer, dan audio mobil. M4A menyimpan suara asli tanpa konversi."
-        }
-      ]
-    },
-    "youtube-shorts": {
-      "name": "Download YouTube Shorts",
-      "metaTitle": "Download YouTube Shorts Kualitas HD",
-      "description": "Download YouTube Shorts sebagai MP4 kualitas HD, atau simpan suaranya saja sebagai MP3. Cukup tempel link. Gratis, tanpa aplikasi dan tanpa daftar.",
-      "title": "Download YouTube Shorts",
-      "accent": "Kualitas HD",
-      "intro": "Tempel link YouTube Shorts dan simpan video vertikalnya sebagai MP4, atau suaranya saja sebagai MP3.",
-      "faqs": [
-        {
-          "q": "Bagaimana cara menyalin link Shorts?",
-          "a": "Buka Shorts di aplikasi YouTube, ketuk Bagikan, lalu Salin link. Di komputer, salin dari bilah alamat."
-        },
-        {
-          "q": "Apakah Shorts yang disimpan ada suaranya?",
-          "a": "Ada. YouTube sering menyimpan gambar dan suara secara terpisah, dan kami menggabungkannya saat Anda mengunduh."
-        }
-      ]
-    },
-    "tiktok-mp3": {
-      "name": "TikTok ke MP3",
-      "metaTitle": "TikTok ke MP3: Download Sound TikTok Gratis",
-      "description": "Simpan suara video TikTok sebagai MP3. Tempel link lalu download musik atau suaranya. Gratis, tanpa aplikasi dan tanpa daftar.",
-      "title": "TikTok ke MP3",
-      "accent": "Download Sound TikTok",
-      "intro": "Tempel link TikTok dan simpan musik atau suaranya saja sebagai file MP3.",
-      "faqs": [
-        {
-          "q": "Bisakah mengambil musik dari slideshow foto?",
-          "a": "Bisa. Tempel link slideshow lalu pilih MP3 di bagian audio."
-        },
-        {
-          "q": "Bolehkah MP3 dipakai di video saya?",
-          "a": "Hanya jika Anda punya izin. Lagu dan suara biasanya ada pemiliknya, jadi minta izin dulu atau pilih musik yang boleh Anda pakai."
-        }
-      ]
-    },
-    "instagram-reels": {
-      "name": "Download Instagram Reels",
-      "metaTitle": "Download Instagram Reels Kualitas HD",
-      "description": "Download Instagram Reels publik sebagai MP4 kualitas HD, atau simpan suaranya sebagai MP3. Gratis, tanpa login Instagram.",
-      "title": "Download Instagram Reels",
-      "accent": "Kualitas HD",
-      "intro": "Tempel link Reel publik dan simpan videonya sebagai MP4, atau suaranya saja sebagai MP3.",
-      "faqs": [
-        {
-          "q": "Bagaimana cara menyalin link Reel?",
-          "a": "Buka Reel, ketuk ikon bagikan, lalu Salin tautan. Di komputer, salin dari bilah alamat."
-        },
-        {
-          "q": "Bisakah menyimpan suara Reel saja?",
-          "a": "Bisa. Pilih MP3 di bagian audio."
-        }
-      ]
-    }
-  }
+  "ad": "Iklan"
 }

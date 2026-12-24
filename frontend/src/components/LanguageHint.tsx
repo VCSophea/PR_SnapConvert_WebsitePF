@@ -32,10 +32,14 @@ export function LanguageHint({ lang, slug, close }: { lang: Locale; slug: string
     const wanted = navigator.languages.map((tag) => tag.split("-")[0].toLowerCase()).find(isLocale);
     if (!wanted || wanted === lang) return;
     setOffer(wanted);
-    // Get out of the way once the visitor starts using the page.
+    // Get out of the way once the visitor starts using the page, or soon anyway: on phones it covers the main button.
     const hide = () => setOffer(null);
+    const timer = setTimeout(hide, 8000);
     window.addEventListener("scroll", hide, { once: true, passive: true });
-    return () => window.removeEventListener("scroll", hide);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("scroll", hide);
+    };
   }, [lang]);
 
   function dismiss() {

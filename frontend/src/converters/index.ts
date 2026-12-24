@@ -3,6 +3,8 @@ import { baseName, ConvertError, type Output, type Task } from "./types";
 
 export * from "./types";
 
+const suffixes = { compress: "-compressed", trim: "-trimmed", mute: "-muted", rotate: "-rotated", merge: "", split: "" };
+
 /** Converts one file. Each converter is downloaded when it is first needed. */
 export async function convert(file: File, source: Format, target: Target, task: Task): Promise<Output[]> {
   const kind = info(source).kind;
@@ -13,8 +15,7 @@ export async function convert(file: File, source: Format, target: Target, task: 
   }
   if (kind === "video" || kind === "audio" || (source === "gif" && (target === "mp4" || target === "webm"))) {
     const { blob, format } = await (await import("./media")).convertMedia(file, source, target, task);
-    if (target !== "compress") return named(blob, format);
-    return named(blob.size < file.size ? blob : file, format, "-compressed");
+    return named(target === "compress" && blob.size >= file.size ? file : blob, format, isOperation(target) ? suffixes[target] : "");
   }
   if (kind === "pdf") {
     const pdf = await import("./pdf");
@@ -25,11 +26,12 @@ export async function convert(file: File, source: Format, target: Target, task: 
   if (kind === "image") {
     if (target === "pdf") return named(await (await import("./pdf")).imagesToPdf([{ file, format: source }], task.options, task));
     const { convertImage } = await import("./image");
-    if (target !== "compress") return named(await convertImage(file, source, target as Format, task.options, task.signal));
-    const blob = await convertImage(file, source, source, task.options, task.signal);
-    const { maxWidth, maxHeight, rotate, grayscale } = task.options;
+    if (!isOperation(target)) return named(await convertImage(file, source, target, task.options, task.signal));
+    const options = target === "rotate" ? { ...task.options, rotate: task.options.rotate || 90, maxKb: 0 } as const : task.options;
+    const blob = await convertImage(file, source, source, options, task.signal);
+    const { maxWidth, maxHeight, rotate, grayscale } = options;
     const changed = maxWidth || maxHeight || rotate || grayscale;
-    return named(changed || blob.size < file.size ? blob : file, source, "-small");
+    return named(changed || blob.size < file.size ? blob : file, source, target === "compress" ? "-small" : suffixes[target]);
   }
   if (kind === "data") return named(await (await import("./data")).convertData(file, source, target as Format));
   throw new ConvertError("failed");

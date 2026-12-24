@@ -24,7 +24,9 @@ export function parsePages(text: string, count: number): number[] {
 async function open(file: File) {
   const { PDFDocument, EncryptedPDFError } = await import("pdf-lib");
   try {
-    return await PDFDocument.load(await file.arrayBuffer(), { updateMetadata: false });
+    const doc = await PDFDocument.load(await file.arrayBuffer(), { updateMetadata: false });
+    if (!doc.getPageCount()) throw new Error("no pages"); // a broken file often only shows it here
+    return doc;
   } catch (error) {
     throw new ConvertError(error instanceof EncryptedPDFError || /encrypt/i.test(String(error)) ? "protected" : "damaged");
   }
@@ -157,7 +159,7 @@ export async function imagesToPdf(files: { file: File; format: Format }[], optio
 
 async function openViewer(file: File) {
   const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
-  pdfjs.GlobalWorkerOptions.workerSrc = "/engines/pdf/worker.mjs";
+  pdfjs.GlobalWorkerOptions.workerSrc = `/engines/pdf/worker.mjs?v=${process.env.ENGINES_VERSION}`;
   const loading = pdfjs.getDocument({
     data: new Uint8Array(await file.arrayBuffer()), cMapUrl: "/engines/pdf/cmaps/", cMapPacked: true,
     standardFontDataUrl: "/engines/pdf/standard_fonts/", wasmUrl: "/engines/pdf/wasm/",

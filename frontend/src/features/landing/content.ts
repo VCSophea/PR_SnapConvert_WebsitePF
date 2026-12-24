@@ -1,4 +1,4 @@
-import { formatName, info, needsServer, type Format, type Page } from "@/config/formats";
+import { info, needsServer, pairNames, type Format, type Page } from "@/config/formats";
 import type { Dictionary } from "@/i18n";
 import { fill } from "@/i18n/fill";
 
@@ -8,11 +8,17 @@ export function pageContent(t: Dictionary, page?: Page) {
     return { name: "", metaTitle: t.meta.title, description: t.meta.description, title: t.hero.title, accent: t.hero.accent, intro: t.hero.intro, howTitle: t.how.title, faqs: t.faq.items, facts: [] };
   }
   if (page.type !== "pair") {
-    const own = t.pages[page.id];
-    return { ...own, accent: "", howTitle: t.how.title, faqs: t.faq.items, facts: [] };
+    const { q, a, ...own } = t.pages[page.id];
+    const [free, uploaded, large, slow, phone] = t.faq.items;
+    const media = page.kind === "video" || page.kind === "audio";
+    return {
+      ...own, accent: "", facts: [],
+      howTitle: page.type === "tool" ? fill(t.how.tool, { name: own.name }) : t.how.title,
+      faqs: [{ q, a }, uploaded, large, media ? slow : phone, free],
+    };
   }
   const { from, to } = page;
-  const names = { from: formatName(from), to: formatName(to) };
+  const names = pairNames(page);
   const fact = (format: Format) => t.facts[format as keyof Dictionary["facts"]] ?? "";
   const say = (text: string) => fill(text, { ...names, about: fact(info(to).kind === "pdf" ? to : from) });
   const { pair } = t;

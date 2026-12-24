@@ -13,11 +13,16 @@ export function fieldsFor(format: Format, target: Target): Field[] {
     const picture: Field[] = ["size", "rotate", "grayscale"];
     if (target === "pdf") return ["combine", "pageSize", "quality", ...picture];
     if (target === "ico") return ["rotate", "grayscale"];
+    if (target === "rotate") return ["rotate"];
     const lossy = ["jpg", "webp", "avif", "compress"].includes(target);
-    const seeThrough = !["jpg", "bmp"].includes(format);
-    return [...(lossy ? (["quality"] as const) : []), ...picture, ...(seeThrough && (target === "jpg" || target === "bmp") ? (["background"] as const) : [])];
+    const seeThrough = !["jpg", "jfif", "bmp"].includes(format);
+    return [...(target === "compress" ? (["maxKb"] as const) : []), ...(lossy ? (["quality"] as const) : []), ...picture, ...(seeThrough && (target === "jpg" || target === "bmp") ? (["background"] as const) : [])];
   }
   if (kind === "video" || kind === "audio" || kind === "image") {
+    if (target === "trim") return ["start", "end"];
+    if (target === "mute") return [];
+    if (target === "rotate") return ["rotate"];
+    if (target === "compress" && kind === "audio") return ["level"];
     if (target === "gif") return ["height", "fps", "start", "end"];
     if (!isOperation(target) && info(target).kind === "audio") return [...(["wav", "aiff", "flac"].includes(target) ? [] : (["bitrate"] as const)), "start", "end"];
     return ["level", "height", "mute", "start", "end"];
@@ -61,7 +66,7 @@ export function OptionFields({ fields, target, options: o, onChange, t }: Props)
       <input type="checkbox" checked={o[key]} onChange={(e) => onChange({ [key]: e.target.checked })} className="size-5 accent-[var(--brand)]" /> {text}
     </label>
   );
-  const number = (key: "maxWidth" | "maxHeight" | "start" | "end", text: string, max: number, step = 1, hint = "") => (
+  const number = (key: "maxKb" | "maxWidth" | "maxHeight" | "start" | "end", text: string, max: number, step = 1, hint = "") => (
     <input type="number" inputMode="decimal" min={0} max={max} step={step} value={o[key] || ""} placeholder={hint} aria-label={text}
       onChange={(e) => onChange({ [key]: Math.min(max, Math.max(0, Number(e.target.value) || 0)) })} className="field" />
   );
@@ -69,6 +74,7 @@ export function OptionFields({ fields, target, options: o, onChange, t }: Props)
 
   const render: Partial<Record<Field, () => ReactNode>> = {
     quality: () => label(`${t.quality}: ${o.quality}%`, <input type="range" min={10} max={100} step={5} value={o.quality} onChange={(e) => onChange({ quality: Number(e.target.value) })} className="h-11 w-full accent-[var(--brand)]" />),
+    maxKb: () => label(t.maxKb, number("maxKb", t.maxKb, 100_000, 1, t.keepAny)),
     size: () => (
       <fieldset className="grid content-start gap-1.5 text-sm font-semibold">
         <legend className="mb-1.5">{t.size} (px)</legend>

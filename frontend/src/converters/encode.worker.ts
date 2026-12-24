@@ -71,12 +71,21 @@ function gif({ data, width, height }: Job) {
   return encoder.bytes().slice().buffer;
 }
 
+/** The package's own encode() also bundles a multi-core version whose two files load each other, which freezes the build. */
+async function avif({ data, width, height, quality }: Job) {
+  const [{ default: load }, { defaultOptions }] = await Promise.all([import("@jsquash/avif/codec/enc/avif_enc.js"), import("@jsquash/avif/meta.js")]);
+  const encoder = await load({ noInitialRun: true });
+  const out = encoder.encode(new Uint8Array(data), width, height, { ...defaultOptions, quality, speed: 8 });
+  if (!out) throw new Error("avif");
+  return out.slice().buffer as ArrayBuffer;
+}
+
 async function run(job: Job): Promise<ArrayBuffer> {
   if (job.type === "png8") return png8(job);
   if (job.type === "gif") return gif(job);
   const image = new ImageData(new Uint8ClampedArray(job.data), job.width, job.height);
   if (job.type === "webp") return (await import("@jsquash/webp/encode")).default(image, { quality: job.quality });
-  return (await import("@jsquash/avif/encode")).default(image, { quality: job.quality, speed: 8 });
+  return avif(job);
 }
 
 self.onmessage = async (e: MessageEvent<Job>) => {
