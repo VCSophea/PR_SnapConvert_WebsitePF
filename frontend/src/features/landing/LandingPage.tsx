@@ -8,7 +8,7 @@ import { PageShell } from "@/components/PageShell";
 import { Tilt } from "@/components/Tilt";
 import { adsLive, pageScripts } from "@/config/ads";
 import { compare } from "@/config/facts";
-import { aliases, formatName, hubOf, info, kinds, pairNames, pages, readable, type Format, type Kind, type Page } from "@/config/formats";
+import { aliases, hubOf, info, kinds, pairNames, pages, readable, type Format, type Kind, type Page } from "@/config/formats";
 import { getDictionary, type Dictionary } from "@/i18n";
 import { localePath, type Locale } from "@/i18n/config";
 import { fill } from "@/i18n/fill";

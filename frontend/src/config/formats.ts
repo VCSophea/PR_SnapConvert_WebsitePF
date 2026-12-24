@@ -69,12 +69,12 @@ export const formats = {
 } as const satisfies Record<string, FormatInfo>;
 
 export type Format = keyof typeof formats;
-export const allFormats = Object.keys(formats) as Format[];
+const allFormats = Object.keys(formats) as Format[];
 export const info = (format: Format): FormatInfo => formats[format];
 export const formatName = (format: Format) => info(format).name ?? format.toUpperCase();
 
 /** Work on a file that keeps its format. */
-export const operations = ["compress", "trim", "mute", "rotate", "merge", "split"] as const;
+const operations = ["compress", "trim", "mute", "rotate", "merge", "split"] as const;
 export type Operation = (typeof operations)[number];
 export type Target = Format | Operation;
 export const isOperation = (target: Target): target is Operation => (operations as readonly string[]).includes(target);
@@ -134,21 +134,20 @@ export const readable = (kind?: Kind) => allFormats.filter((f) => !info(f).write
 /** For the file picker. */
 export const acceptList = (list: readonly Format[]) => list.flatMap((f) => [f, ...(info(f).also ?? [])]).map((e) => `.${e}`).join(",");
 
-export const documentLimitMb = 25; // the API's MAX_UPLOAD_MB
+const documentLimitMb = 25; // the API's MAX_UPLOAD_MB
 const MB = 1024 * 1024;
 export const limitFor = (source: Format, target: Target) =>
   needsServer(source, target) ? documentLimitMb * MB : { image: 100, video: 1000, audio: 500, pdf: 200, document: documentLimitMb, data: 50 }[info(source).kind] * MB;
 
 // ─── Pages ───────────────────────────────────────────────────────────────────────────
 
-export type ToolId =
+type ToolId =
   | "compress-image" | "compress-jpg" | "compress-png" | "compress-to-kb" | "resize-image" | "rotate-image"
   | "compress-video" | "trim-video" | "mute-video" | "rotate-video" | "trim-audio" | "compress-audio"
   | "merge-pdf" | "split-pdf" | "compress-pdf" | "rotate-pdf";
-export type HubId = Kind;
 
 export type Page =
-  | { type: "hub"; slug: string; kind: Kind; id: HubId }
+  | { type: "hub"; slug: string; kind: Kind; id: Kind }
   | { type: "tool"; slug: string; kind: Kind; id: ToolId; from: Format[]; to: Target; maxKb?: number }
   | { type: "pair"; slug: string; kind: Kind; from: Format; to: Format; popular?: boolean };
 

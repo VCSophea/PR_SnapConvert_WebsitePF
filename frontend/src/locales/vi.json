@@ -57,13 +57,16 @@
     "files": "{count} file",
     "retry": "Thử lại",
     "skipped": "Không dùng được các file này ở đây: {names}",
-    "ready": "File của bạn đã sẵn sàng"
+    "ready": "File của bạn đã sẵn sàng",
+    "edit": "Chỉnh sửa"
   },
   "targets": {
     "compress": "Làm nhỏ lại",
+    "trim": "Cắt",
+    "mute": "Xóa âm thanh",
+    "rotate": "Xoay",
     "merge": "Gộp thành một PDF",
-    "split": "Tách trang",
-    "rotate": "Xoay trang"
+    "split": "Tách trang"
   },
   "options": {
     "quality": "Chất lượng",
@@ -91,7 +94,9 @@
     "pages": "Trang",
     "pagesHint": "Tất cả, hoặc ví dụ 1-3, 5",
     "separate": "Mỗi trang một file",
-    "dpi": "Độ nét"
+    "dpi": "Độ nét",
+    "maxKb": "Dung lượng tối đa (KB)",
+    "keepAny": "Bất kỳ"
   },
   "errors": {
     "damaged": "File này bị hỏng hoặc không đúng loại như tên của nó.",
@@ -105,7 +110,8 @@
     "limited": "Quá nhiều yêu cầu. Chờ một phút rồi thử lại.",
     "pages": "Kiểm tra số trang, ví dụ 1-3, 5.",
     "needTwo": "Thêm ít nhất hai PDF để gộp.",
-    "failed": "Không thể chuyển đổi file này. Kiểm tra tùy chọn rồi thử lại."
+    "failed": "Không thể chuyển đổi file này. Kiểm tra tùy chọn rồi thử lại.",
+    "times": "Kiểm tra điểm đầu và điểm cuối. Điểm đầu phải đứng trước và nằm trong thời lượng tệp."
   },
   "tools": {
     "kicker": "Tất cả công cụ",
@@ -113,7 +119,13 @@
     "text": "Chọn một công cụ, hoặc thả file ở phía trên.",
     "popular": "Phổ biến",
     "more": "Công cụ khác",
-    "name": "{from} sang {to}"
+    "name": "{from} sang {to}",
+    "search": "Tìm, ví dụ HEIC sang JPG hoặc cắt",
+    "none": "Không tìm thấy. Thả tệp của bạn ở trên để xem có thể chuyển thành gì.",
+    "all": "Xem tất cả {count}",
+    "edit": "Chỉnh sửa và thu nhỏ",
+    "convert": "Chuyển đổi",
+    "related": "Công cụ liên quan"
   },
   "how": {
     "kicker": "Ba bước",
@@ -132,7 +144,8 @@
         "title": "Tải xuống",
         "text": "Nhấn Chuyển đổi rồi lưu file, hoặc lấy tất cả trong một ZIP."
       }
-    ]
+    ],
+    "tool": "{name} trong ba bước"
   },
   "features": {
     "kicker": "Vì sao chọn SnapConvert",
@@ -202,91 +215,198 @@
       "metaTitle": "Chuyển đổi ảnh: JPG, PNG, WebP, HEIC, AVIF",
       "description": "Chuyển đổi ảnh giữa JPG, PNG, WebP, AVIF, HEIC, GIF, SVG, TIFF, BMP và ICO. Miễn phí, riêng tư, ngay trong trình duyệt.",
       "title": "Chuyển đổi ảnh",
-      "intro": "Đổi ảnh sang bất kỳ định dạng nào hoặc làm nhỏ lại. Mọi thứ diễn ra trên thiết bị của bạn."
+      "intro": "Đổi ảnh sang bất kỳ định dạng nào hoặc làm nhỏ lại. Mọi thứ diễn ra trên thiết bị của bạn.",
+      "q": "Nên chọn định dạng ảnh nào?",
+      "a": "JPG cho ảnh cần mở được ở mọi nơi, PNG cho logo và ảnh chụp màn hình, WebP hoặc AVIF cho tệp nhỏ nhất trên trang web."
     },
     "video": {
       "name": "Chuyển đổi video",
       "metaTitle": "Chuyển đổi video: MP4, MOV, WebM, MKV, GIF",
       "description": "Chuyển video sang MP4, MOV, WebM, MKV, AVI hoặc GIF. Cắt, đổi kích thước hoặc bỏ âm thanh. Miễn phí và riêng tư.",
       "title": "Chuyển đổi video",
-      "intro": "Tạo video phát được ở mọi nơi. Cắt, đổi độ phân giải hoặc biến thành GIF."
+      "intro": "Tạo video phát được ở mọi nơi. Cắt, đổi độ phân giải hoặc biến thành GIF.",
+      "q": "Định dạng video nào phát được ở mọi nơi?",
+      "a": "MP4. Nó phát được trên điện thoại, TV, máy tính và mạng xã hội. Nếu không chắc, hãy chọn MP4."
     },
     "audio": {
       "name": "Chuyển đổi âm thanh",
       "metaTitle": "Chuyển đổi âm thanh: MP3, WAV, M4A, FLAC, OGG",
       "description": "Chuyển nhạc và bản ghi âm sang MP3, WAV, M4A, OGG, FLAC và hơn nữa, hoặc tách âm thanh khỏi video. Miễn phí và riêng tư.",
       "title": "Chuyển đổi âm thanh",
-      "intro": "Chuyển đổi bài hát, tin nhắn thoại và bản ghi âm, hoặc lưu âm thanh của video."
+      "intro": "Chuyển đổi bài hát, tin nhắn thoại và bản ghi âm, hoặc lưu âm thanh của video.",
+      "q": "Chuyển MP3 sang WAV có hay hơn không?",
+      "a": "Không. Chi tiết mà MP3 đã bỏ không thể lấy lại. Chỉ chuyển sang WAV khi phần mềm yêu cầu."
     },
     "pdf": {
       "name": "Công cụ PDF",
       "metaTitle": "Công cụ PDF miễn phí: gộp, tách, nén, chuyển đổi",
       "description": "Gộp, tách, nén, xoay và chuyển đổi PDF trực tuyến miễn phí. Không cần đăng ký, không watermark.",
       "title": "Công cụ PDF",
-      "intro": "Gộp, tách, thu nhỏ, xoay hoặc chuyển đổi PDF. Không thêm watermark."
+      "intro": "Gộp, tách, thu nhỏ, xoay hoặc chuyển đổi PDF. Không thêm watermark.",
+      "q": "Công cụ PDF có cần tài khoản hay phần mềm không?",
+      "a": "Không. Chúng chạy trong trình duyệt của bạn. Chỉ PDF sang Word dùng máy chủ của chúng tôi, và tệp được xóa ngay sau đó."
     },
     "document": {
       "name": "Chuyển đổi tài liệu",
       "metaTitle": "Chuyển đổi tài liệu: Word, Excel, PowerPoint sang PDF",
       "description": "Chuyển Word, Excel, PowerPoint, OpenDocument và văn bản sang PDF và ngược lại. Miễn phí, file bị xóa ngay.",
       "title": "Chuyển đổi tài liệu",
-      "intro": "Biến file Word, Excel và PowerPoint thành PDF hoặc định dạng văn phòng khác."
+      "intro": "Biến file Word, Excel và PowerPoint thành PDF hoặc định dạng văn phòng khác.",
+      "q": "Tài liệu của tôi có giữ nguyên hình thức không?",
+      "a": "Phần lớn là có. Phông chữ hiếm được thay bằng phông tương tự, nên hãy xem lại trước khi gửi."
     },
     "data": {
       "name": "Chuyển đổi dữ liệu",
       "metaTitle": "Chuyển đổi dữ liệu: CSV, JSON, XML, YAML",
       "description": "Chuyển đổi giữa CSV, JSON, XML, YAML và TSV ngay trong trình duyệt. Miễn phí, riêng tư, dữ liệu không bị tải lên.",
       "title": "Chuyển đổi dữ liệu",
-      "intro": "Chuyển bảng và cấu hình giữa CSV, JSON, XML và YAML. Dữ liệu ở lại trên thiết bị."
+      "intro": "Chuyển bảng và cấu hình giữa CSV, JSON, XML và YAML. Dữ liệu ở lại trên thiết bị.",
+      "q": "JSON lồng nhau trong tệp CSV sẽ ra sao?",
+      "a": "Bảng không có cấp bậc, nên giá trị lồng nhau thành cột có tên ghép hoặc giữ dạng văn bản."
     },
     "compress-image": {
       "name": "Nén ảnh",
       "metaTitle": "Nén ảnh: làm nhỏ JPG và PNG",
       "description": "Làm nhỏ ảnh JPG, PNG, WebP và AVIF. Chọn chất lượng và xem tiết kiệm được bao nhiêu. Miễn phí và riêng tư.",
       "title": "Nén ảnh",
-      "intro": "Làm nhỏ ảnh cho email, biểu mẫu và trang web. Bạn chọn mức độ."
+      "intro": "Làm nhỏ ảnh cho email, biểu mẫu và trang web. Bạn chọn mức độ.",
+      "q": "Ảnh của tôi sẽ nhỏ đi bao nhiêu?",
+      "a": "Ảnh chụp thường giảm một nửa hoặc hơn ở chất lượng 80% và khó thấy khác biệt. Bạn có thể thử nhiều mức."
     },
     "resize-image": {
       "name": "Đổi kích thước ảnh",
       "metaTitle": "Đổi kích thước ảnh trực tuyến miễn phí",
       "description": "Đổi chiều rộng và chiều cao ảnh JPG, PNG, WebP và AVIF. Nhiều ảnh cùng lúc, miễn phí và riêng tư.",
       "title": "Đổi kích thước ảnh",
-      "intro": "Đặt chiều rộng hoặc chiều cao tối đa theo pixel. Tỷ lệ ảnh giữ nguyên."
+      "intro": "Đặt chiều rộng hoặc chiều cao tối đa theo pixel. Tỷ lệ ảnh giữ nguyên.",
+      "q": "Tôi có thể phóng to ảnh không?",
+      "a": "Không, chỉ thu nhỏ. Phóng to sẽ làm ảnh mờ, nên ảnh nhỏ giữ nguyên kích thước."
     },
     "compress-video": {
       "name": "Nén video",
       "metaTitle": "Nén video: làm nhỏ MP4 trực tuyến",
       "description": "Làm nhỏ video MP4, MOV, WebM, MKV và AVI để gửi tin nhắn và email. Miễn phí, riêng tư, không watermark.",
       "title": "Nén video",
-      "intro": "Làm video đủ nhỏ để gửi. Chọn độ phân giải thấp hơn để tiết kiệm thêm."
+      "intro": "Làm video đủ nhỏ để gửi. Chọn độ phân giải thấp hơn để tiết kiệm thêm.",
+      "q": "Làm sao để video đủ nhỏ để gửi?",
+      "a": "Chọn 720p hoặc 480p và \"File nhỏ nhất\". Bạn cũng có thể đặt điểm đầu và cuối để chỉ gửi phần quan trọng."
     },
     "merge-pdf": {
       "name": "Gộp PDF",
       "metaTitle": "Gộp PDF: ghép file PDF miễn phí",
       "description": "Ghép nhiều PDF thành một theo thứ tự bạn chọn. Miễn phí, không cần đăng ký, file ở lại trên thiết bị.",
       "title": "Gộp PDF",
-      "intro": "Thêm các PDF, sắp xếp thứ tự và lưu thành một file."
+      "intro": "Thêm các PDF, sắp xếp thứ tự và lưu thành một file.",
+      "q": "Có đổi được thứ tự các tệp không?",
+      "a": "Có. Dùng mũi tên cạnh mỗi tệp trước khi ghép."
     },
     "split-pdf": {
       "name": "Tách PDF",
       "metaTitle": "Tách PDF: lấy trang ra miễn phí",
       "description": "Lấy trang ra khỏi PDF, hoặc lưu mỗi trang thành một file. Miễn phí, không cần đăng ký, file ở lại trên thiết bị.",
       "title": "Tách PDF",
-      "intro": "Chỉ giữ các trang bạn cần, hoặc lưu mỗi trang thành một file."
+      "intro": "Chỉ giữ các trang bạn cần, hoặc lưu mỗi trang thành một file.",
+      "q": "Chọn trang như thế nào?",
+      "a": "Mở \"Tùy chọn\" và nhập, ví dụ 1-3, 5. Đánh dấu \"Mỗi trang một file\" để lưu riêng từng trang."
     },
     "compress-pdf": {
       "name": "Nén PDF",
       "metaTitle": "Nén PDF: giảm dung lượng PDF miễn phí",
       "description": "Làm nhỏ PDF cho email và biểu mẫu. Chữ vẫn nét và tìm kiếm được. Miễn phí và riêng tư.",
       "title": "Nén PDF",
-      "intro": "Thu nhỏ ảnh bên trong PDF. Chữ vẫn sắc nét."
+      "intro": "Thu nhỏ ảnh bên trong PDF. Chữ vẫn sắc nét.",
+      "q": "Vì sao PDF của tôi hầu như không nhỏ đi?",
+      "a": "Phần thu nhỏ được là hình ảnh bên trong. PDF chỉ có chữ vốn đã nhỏ."
     },
     "rotate-pdf": {
       "name": "Xoay PDF",
       "metaTitle": "Xoay trang PDF trực tuyến miễn phí",
       "description": "Xoay tất cả hoặc một số trang PDF rồi lưu. Miễn phí, không cần đăng ký, file ở lại trên thiết bị.",
       "title": "Xoay PDF",
-      "intro": "Xoay các trang nằm ngang về đúng chiều, tất cả hoặc chỉ vài trang."
+      "intro": "Xoay các trang nằm ngang về đúng chiều, tất cả hoặc chỉ vài trang.",
+      "q": "Có thể xoay chỉ một trang không?",
+      "a": "Có. Nhập số trang vào \"Trang\", các trang khác giữ nguyên."
+    },
+    "compress-jpg": {
+      "name": "Nén JPG",
+      "metaTitle": "Nén JPG: Giảm dung lượng ảnh JPEG",
+      "description": "Giảm dung lượng ảnh JPG và JPEG trực tuyến. Chọn chất lượng hoặc dung lượng tối đa theo KB. Nhiều ảnh cùng lúc, miễn phí và riêng tư.",
+      "title": "Nén JPG",
+      "intro": "Ảnh JPG nhẹ hơn cho email, biểu mẫu và trang web, với chất lượng bạn chọn.",
+      "q": "Chất lượng nào tốt nhất cho JPG?",
+      "a": "80 đến 85% trông gần như ảnh gốc. Dưới 60% bắt đầu thấy ô vuông và viền mờ."
+    },
+    "compress-png": {
+      "name": "Nén PNG",
+      "metaTitle": "Nén PNG: Nhẹ hơn, vẫn trong suốt",
+      "description": "Giảm dung lượng ảnh PNG trực tuyến và giữ nền trong suốt. Nhiều ảnh cùng lúc, miễn phí và riêng tư.",
+      "title": "Nén PNG",
+      "intro": "Logo và ảnh chụp màn hình nhẹ hơn. Nền trong suốt vẫn giữ nguyên.",
+      "q": "PNG nhỏ đi bằng cách nào?",
+      "a": "Nó dùng ít màu hơn. Logo và ảnh chụp màn hình trông như cũ. Với ảnh chụp, WebP hoặc JPG tiết kiệm hơn nhiều."
+    },
+    "compress-to-kb": {
+      "name": "Nén ảnh theo KB",
+      "metaTitle": "Nén ảnh xuống 100KB, 50KB hoặc 20KB",
+      "description": "Giảm ảnh xuống dưới 100 KB, 50 KB, 20 KB hoặc mức bạn nhập. Cho biểu mẫu, kỳ thi và ảnh visa. Miễn phí và riêng tư.",
+      "title": "Nén ảnh xuống 100 KB",
+      "intro": "Nhập dung lượng tối đa mà biểu mẫu chấp nhận. Bạn nhận được chất lượng tốt nhất vừa mức đó.",
+      "q": "Làm sao để còn 50 KB hoặc 20 KB?",
+      "a": "Mở \"Tùy chọn\" và nhập số vào \"Dung lượng tối đa (KB)\". Nếu chỉ giảm chất lượng chưa đủ, ảnh cũng được thu nhỏ một chút."
+    },
+    "rotate-image": {
+      "name": "Xoay ảnh",
+      "metaTitle": "Xoay ảnh trực tuyến miễn phí",
+      "description": "Xoay ảnh JPG, PNG, WebP và AVIF 90, 180 hoặc 270 độ. Nhiều ảnh cùng lúc, miễn phí và riêng tư.",
+      "title": "Xoay ảnh",
+      "intro": "Xoay thẳng ảnh bị nghiêng, một hoặc nhiều ảnh cùng lúc.",
+      "q": "Ảnh có giảm chất lượng không?",
+      "a": "PNG giữ nguyên hoàn toàn. JPG, WebP và AVIF được lưu lại ở chất lượng cao, khó thấy khác biệt."
+    },
+    "trim-video": {
+      "name": "Cắt video",
+      "metaTitle": "Cắt video trực tuyến: MP4, MOV miễn phí",
+      "description": "Cắt đầu và cuối video MP4, MOV, WebM, MKV và AVI. Miễn phí, không hình mờ và không tải tệp lên.",
+      "title": "Cắt video",
+      "intro": "Nhập điểm đầu và cuối theo giây, chỉ giữ phần bạn muốn.",
+      "q": "Làm sao bỏ phần giữa của video?",
+      "a": "Cắt hai lần: một lần cho phần đầu, một lần cho phần sau. Mỗi lần cắt giữ lại một đoạn."
+    },
+    "mute-video": {
+      "name": "Tắt tiếng video",
+      "metaTitle": "Xóa âm thanh khỏi video MP4 miễn phí",
+      "description": "Xóa âm thanh khỏi video MP4, MOV, WebM, MKV và AVI trực tuyến. Miễn phí, không hình mờ và không tải tệp lên.",
+      "title": "Tắt tiếng video",
+      "intro": "Bỏ âm thanh khỏi video trước khi chia sẻ.",
+      "q": "Hình ảnh có thay đổi không?",
+      "a": "Với hầu hết tệp MP4 và MOV, hình được sao chép nguyên vẹn nên chỉ mất vài giây."
+    },
+    "rotate-video": {
+      "name": "Xoay video",
+      "metaTitle": "Xoay video trực tuyến: MP4 miễn phí",
+      "description": "Xoay video MP4, MOV, WebM, MKV hoặc AVI bị nghiêng hoặc lộn ngược. Miễn phí, không hình mờ và không tải tệp lên.",
+      "title": "Xoay video",
+      "intro": "Sửa video quay ngang hoặc lộn ngược.",
+      "q": "Video xoay theo hướng nào?",
+      "a": "Theo chiều kim đồng hồ. 90° là một phần tư vòng, 180° cho video lộn ngược và 270° là một phần tư vòng sang trái."
+    },
+    "trim-audio": {
+      "name": "Cắt âm thanh",
+      "metaTitle": "Cắt MP3 và âm thanh trực tuyến miễn phí",
+      "description": "Cắt tệp MP3, M4A, WAV, OGG và FLAC trực tuyến. Đặt điểm đầu và cuối rồi lưu. Miễn phí và riêng tư.",
+      "title": "Cắt MP3",
+      "intro": "Cắt bài hát hoặc bản ghi còn đúng phần bạn cần.",
+      "q": "Làm nhạc chuông thế nào?",
+      "a": "Với iPhone, chọn định dạng M4R. Với Android, cắt MP3 rồi chọn nó trong cài đặt âm thanh."
+    },
+    "compress-audio": {
+      "name": "Nén âm thanh",
+      "metaTitle": "Nén MP3 và âm thanh trực tuyến miễn phí",
+      "description": "Giảm dung lượng tệp MP3, M4A, OGG, AAC và OPUS để gửi email và trò chuyện. Miễn phí, riêng tư, nhiều tệp cùng lúc.",
+      "title": "Nén âm thanh",
+      "intro": "Bản ghi và bài hát nhẹ hơn, dễ gửi hơn.",
+      "q": "Bản ghi có thể nhỏ đến mức nào?",
+      "a": "Giọng nói vẫn rõ với \"File nhỏ nhất\", khoảng nửa megabyte mỗi phút. Với nhạc, hãy dùng \"Cân bằng\"."
     }
   },
   "facts": {
@@ -321,7 +441,26 @@
     "xml": "XML là định dạng dữ liệu có cấu trúc dùng trong nhiều hệ thống cũ.",
     "yaml": "YAML là định dạng cấu hình dễ đọc.",
     "md": "Markdown là văn bản thuần với ký hiệu đơn giản cho tiêu đề và danh sách.",
-    "html": "HTML là ngôn ngữ của trang web."
+    "html": "HTML là ngôn ngữ của trang web.",
+    "jfif": "JFIF là ảnh JPG mang tên khác. Windows đôi khi lưu ảnh web theo cách này.",
+    "bmp": "BMP là định dạng ảnh Windows cũ không nén, nên tệp rất lớn.",
+    "wmv": "WMV là định dạng video Windows cũ mà điện thoại và máy Mac không tự phát được.",
+    "flv": "FLV là định dạng video Flash cũ. Ngày nay hầu như không trình phát nào hỗ trợ.",
+    "3gp": "3GP là định dạng video nhỏ, chất lượng thấp của điện thoại đời cũ.",
+    "mpg": "MPG là định dạng video của DVD và máy quay cũ.",
+    "ts": "TS được dùng cho máy ghi TV và máy quay, nhiều phần mềm không mở được.",
+    "aac": "AAC là âm thanh nén thô mà một số trình phát không nhận ra.",
+    "opus": "Opus là định dạng nhỏ của tin nhắn thoại trong ứng dụng trò chuyện.",
+    "wma": "WMA là định dạng âm thanh Windows cũ mà điện thoại thường không phát được.",
+    "amr": "AMR là định dạng ghi âm của điện thoại đời cũ.",
+    "aiff": "AIFF là âm thanh không nén của máy Mac, tệp lớn.",
+    "doc": "DOC là định dạng Word trước năm 2007. Phần mềm mới có thể hiển thị khác.",
+    "xls": "XLS là định dạng Excel trước năm 2007, chứa tối đa 65.536 hàng.",
+    "ppt": "PPT là định dạng PowerPoint trước năm 2007.",
+    "rtf": "RTF là văn bản định dạng đơn giản mà hầu hết trình soạn thảo mở được.",
+    "ods": "ODS là định dạng bảng tính của LibreOffice và OpenOffice.",
+    "odp": "ODP là định dạng trình chiếu của LibreOffice và OpenOffice.",
+    "tsv": "TSV là bảng đơn giản dùng dấu tab giữa các cột."
   },
   "footer": {
     "about": "Chuyển đổi ảnh, video, âm thanh, PDF và file Office, riêng tư và miễn phí.",
@@ -357,5 +496,20 @@
     "empty": "Hãy viết tin nhắn trước.",
     "failed": "Không gửi được tin nhắn. Hãy thử lại sau giây lát."
   },
-  "ad": "Quảng cáo"
+  "ad": "Quảng cáo",
+  "glance": {
+    "title": "{from} hay {to}?",
+    "size": "Dung lượng tệp",
+    "small": "Nhỏ",
+    "medium": "Vừa",
+    "large": "Lớn",
+    "opens": "Mở được trên",
+    "most": "Hầu hết thiết bị",
+    "some": "Chỉ một số ứng dụng",
+    "lossless": "Giữ trọn chất lượng",
+    "clear": "Vùng trong suốt",
+    "editable": "Dễ chỉnh sửa",
+    "yes": "Có",
+    "no": "Không"
+  }
 }

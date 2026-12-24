@@ -57,13 +57,16 @@
     "files": "{count} file",
     "retry": "Coba lagi",
     "skipped": "File ini tidak bisa dipakai di sini: {names}",
-    "ready": "File kamu sudah siap"
+    "ready": "File kamu sudah siap",
+    "edit": "Edit"
   },
   "targets": {
     "compress": "Perkecil",
+    "trim": "Potong",
+    "mute": "Hapus suara",
+    "rotate": "Putar",
     "merge": "Gabung jadi satu PDF",
-    "split": "Ambil halaman",
-    "rotate": "Putar halaman"
+    "split": "Ambil halaman"
   },
   "options": {
     "quality": "Kualitas",
@@ -91,7 +94,9 @@
     "pages": "Halaman",
     "pagesHint": "Semua, atau mis. 1-3, 5",
     "separate": "Satu file per halaman",
-    "dpi": "Ketajaman"
+    "dpi": "Ketajaman",
+    "maxKb": "Ukuran maksimal (KB)",
+    "keepAny": "Bebas"
   },
   "errors": {
     "damaged": "File ini rusak, atau jenisnya tidak sesuai namanya.",
@@ -105,7 +110,8 @@
     "limited": "Terlalu banyak permintaan. Tunggu satu menit, lalu coba lagi.",
     "pages": "Periksa nomor halaman, mis. 1-3, 5.",
     "needTwo": "Tambahkan minimal dua PDF untuk digabung.",
-    "failed": "File ini tidak bisa dikonversi. Periksa opsi lalu coba lagi."
+    "failed": "File ini tidak bisa dikonversi. Periksa opsi lalu coba lagi.",
+    "times": "Periksa awal dan akhir. Awal harus lebih dulu dan berada di dalam durasi file."
   },
   "tools": {
     "kicker": "Semua alat",
@@ -113,7 +119,13 @@
     "text": "Pilih alat, atau taruh file di atas.",
     "popular": "Populer",
     "more": "Konverter lainnya",
-    "name": "{from} ke {to}"
+    "name": "{from} ke {to}",
+    "search": "Cari, mis. HEIC ke JPG atau potong",
+    "none": "Tidak ditemukan. Letakkan file Anda di atas untuk melihat bisa diubah menjadi apa.",
+    "all": "Lihat semua {count}",
+    "edit": "Edit dan perkecil",
+    "convert": "Konversi",
+    "related": "Konverter terkait"
   },
   "how": {
     "kicker": "Tiga langkah",
@@ -132,7 +144,8 @@
         "title": "Unduh",
         "text": "Tekan Konversi lalu simpan filenya, atau ambil semuanya dalam satu ZIP."
       }
-    ]
+    ],
+    "tool": "{name} dalam tiga langkah"
   },
   "features": {
     "kicker": "Kenapa SnapConvert",
@@ -202,91 +215,198 @@
       "metaTitle": "Konverter Gambar: JPG, PNG, WebP, HEIC, AVIF",
       "description": "Ubah gambar antara JPG, PNG, WebP, AVIF, HEIC, GIF, SVG, TIFF, BMP, dan ICO. Gratis, privat, dan di browsermu.",
       "title": "Konverter Gambar",
-      "intro": "Ubah foto dan gambar ke format apa pun, atau perkecil. Semuanya terjadi di perangkatmu."
+      "intro": "Ubah foto dan gambar ke format apa pun, atau perkecil. Semuanya terjadi di perangkatmu.",
+      "q": "Format gambar mana yang sebaiknya dipilih?",
+      "a": "JPG untuk foto yang harus bisa dibuka di mana saja, PNG untuk logo dan tangkapan layar, WebP atau AVIF untuk file terkecil di situs web."
     },
     "video": {
       "name": "Konverter video",
       "metaTitle": "Konverter Video: MP4, MOV, WebM, MKV, GIF",
       "description": "Ubah video ke MP4, MOV, WebM, MKV, AVI, atau GIF. Potong, ubah ukuran, atau hapus suaranya. Gratis dan privat.",
       "title": "Konverter Video",
-      "intro": "Buat video yang bisa diputar di mana saja. Potong, ubah resolusi, atau jadikan GIF."
+      "intro": "Buat video yang bisa diputar di mana saja. Potong, ubah resolusi, atau jadikan GIF.",
+      "q": "Format video apa yang bisa diputar di mana saja?",
+      "a": "MP4. Bisa diputar di ponsel, TV, komputer, dan media sosial. Pilih ini kalau ragu."
     },
     "audio": {
       "name": "Konverter audio",
       "metaTitle": "Konverter Audio: MP3, WAV, M4A, FLAC, OGG",
       "description": "Ubah musik dan rekaman ke MP3, WAV, M4A, OGG, FLAC, dan lainnya, atau ambil suara dari video. Gratis dan privat.",
       "title": "Konverter Audio",
-      "intro": "Ubah lagu, pesan suara, dan rekaman, atau simpan suara dari video."
+      "intro": "Ubah lagu, pesan suara, dan rekaman, atau simpan suara dari video.",
+      "q": "Apakah MP3 yang diubah ke WAV terdengar lebih baik?",
+      "a": "Tidak. Detail yang dibuang MP3 tidak bisa kembali. Ubah ke WAV hanya jika sebuah program memintanya."
     },
     "pdf": {
       "name": "Alat PDF",
       "metaTitle": "Alat PDF Gratis: Gabung, Pisah, Kompres, Konversi",
       "description": "Gabung, pisah, kompres, putar, dan konversi PDF online gratis. Tanpa daftar, tanpa watermark.",
       "title": "Alat PDF",
-      "intro": "Gabung, pisah, perkecil, putar, atau konversi PDF. Tanpa tambahan watermark."
+      "intro": "Gabung, pisah, perkecil, putar, atau konversi PDF. Tanpa tambahan watermark.",
+      "q": "Apakah alat PDF perlu akun atau program?",
+      "a": "Tidak. Semuanya berjalan di browser Anda. Hanya PDF ke Word yang memakai server kami, dan file langsung dihapus."
     },
     "document": {
       "name": "Konverter dokumen",
       "metaTitle": "Konverter Dokumen: Word, Excel, PowerPoint ke PDF",
       "description": "Ubah Word, Excel, PowerPoint, OpenDocument, dan teks ke PDF dan sebaliknya. Gratis, file langsung dihapus.",
       "title": "Konverter Dokumen",
-      "intro": "Ubah file Word, Excel, dan PowerPoint menjadi PDF atau format office lain."
+      "intro": "Ubah file Word, Excel, dan PowerPoint menjadi PDF atau format office lain.",
+      "q": "Apakah dokumen saya akan terlihat sama?",
+      "a": "Biasanya ya. Font yang jarang dipakai diganti dengan yang mirip, jadi periksa hasilnya sebelum dikirim."
     },
     "data": {
       "name": "Konverter data",
       "metaTitle": "Konverter Data: CSV, JSON, XML, YAML",
       "description": "Ubah antara CSV, JSON, XML, YAML, dan TSV di browsermu. Gratis dan privat, data tidak diunggah.",
       "title": "Konverter Data",
-      "intro": "Pindahkan tabel dan pengaturan antara CSV, JSON, XML, dan YAML. Data tetap di perangkatmu."
+      "intro": "Pindahkan tabel dan pengaturan antara CSV, JSON, XML, dan YAML. Data tetap di perangkatmu.",
+      "q": "Bagaimana JSON bertingkat di dalam CSV?",
+      "a": "Tabel tidak punya tingkat, jadi nilai di dalamnya menjadi kolom dengan nama gabungan atau tetap sebagai teks."
     },
     "compress-image": {
       "name": "Kompres gambar",
       "metaTitle": "Kompres Gambar: Perkecil JPG dan PNG",
       "description": "Perkecil gambar JPG, PNG, WebP, dan AVIF. Pilih kualitas dan lihat penghematannya. Gratis dan privat.",
       "title": "Kompres Gambar",
-      "intro": "Perkecil foto untuk email, formulir, dan situs web. Kamu yang menentukan seberapa kecil."
+      "intro": "Perkecil foto untuk email, formulir, dan situs web. Kamu yang menentukan seberapa kecil.",
+      "q": "Seberapa kecil gambar saya nanti?",
+      "a": "Foto sering mengecil setengah atau lebih pada kualitas 80%, dan bedanya sulit terlihat. Anda bisa mencoba beberapa pengaturan."
     },
     "resize-image": {
       "name": "Ubah ukuran gambar",
       "metaTitle": "Ubah Ukuran Gambar Online Gratis",
       "description": "Ubah lebar dan tinggi gambar JPG, PNG, WebP, dan AVIF. Banyak foto sekaligus, gratis dan privat.",
       "title": "Ubah Ukuran Gambar",
-      "intro": "Atur lebar atau tinggi maksimal dalam piksel. Bentuk gambar tetap sama."
+      "intro": "Atur lebar atau tinggi maksimal dalam piksel. Bentuk gambar tetap sama.",
+      "q": "Bisakah gambar diperbesar?",
+      "a": "Tidak, hanya diperkecil. Memperbesar membuatnya buram, jadi gambar kecil tetap pada ukurannya."
     },
     "compress-video": {
       "name": "Kompres video",
       "metaTitle": "Kompres Video: Perkecil MP4 Online",
       "description": "Perkecil video MP4, MOV, WebM, MKV, dan AVI untuk chat dan email. Gratis, privat, tanpa watermark.",
       "title": "Kompres Video",
-      "intro": "Buat video cukup kecil untuk dikirim. Pilih resolusi lebih rendah agar lebih hemat."
+      "intro": "Buat video cukup kecil untuk dikirim. Pilih resolusi lebih rendah agar lebih hemat.",
+      "q": "Bagaimana agar video cukup kecil untuk dikirim?",
+      "a": "Pilih 720p atau 480p dan \"File terkecil\". Anda juga bisa mengatur awal dan akhir agar hanya bagian penting yang dikirim."
     },
     "merge-pdf": {
       "name": "Gabung PDF",
       "metaTitle": "Gabung PDF: Satukan File PDF Gratis",
       "description": "Gabungkan beberapa PDF menjadi satu sesuai urutan pilihanmu. Gratis, tanpa daftar, file tetap di perangkatmu.",
       "title": "Gabung PDF",
-      "intro": "Tambahkan PDF, atur urutannya, dan simpan sebagai satu file."
+      "intro": "Tambahkan PDF, atur urutannya, dan simpan sebagai satu file.",
+      "q": "Bisakah urutan file diubah?",
+      "a": "Bisa. Gunakan panah di samping setiap file sebelum digabung."
     },
     "split-pdf": {
       "name": "Pisah PDF",
       "metaTitle": "Pisah PDF: Ambil Halaman Gratis",
       "description": "Ambil halaman dari PDF, atau simpan tiap halaman sebagai file sendiri. Gratis, tanpa daftar, file tetap di perangkatmu.",
       "title": "Pisah PDF",
-      "intro": "Simpan hanya halaman yang kamu perlukan, atau tiap halaman sebagai file sendiri."
+      "intro": "Simpan hanya halaman yang kamu perlukan, atau tiap halaman sebagai file sendiri.",
+      "q": "Bagaimana cara memilih halaman?",
+      "a": "Buka \"Opsi\" lalu ketik, misalnya 1-3, 5. Centang \"Satu file per halaman\" untuk menyimpan tiap halaman terpisah."
     },
     "compress-pdf": {
       "name": "Kompres PDF",
       "metaTitle": "Kompres PDF: Perkecil Ukuran PDF Gratis",
       "description": "Perkecil PDF untuk email dan formulir. Teks tetap tajam dan bisa dicari. Gratis dan privat.",
       "title": "Kompres PDF",
-      "intro": "Memperkecil gambar di dalam PDF. Teksnya tetap tajam."
+      "intro": "Memperkecil gambar di dalam PDF. Teksnya tetap tajam.",
+      "q": "Mengapa PDF saya hampir tidak mengecil?",
+      "a": "Yang bisa diperkecil adalah gambar di dalamnya. PDF yang hanya berisi teks memang sudah kecil."
     },
     "rotate-pdf": {
       "name": "Putar PDF",
       "metaTitle": "Putar Halaman PDF Online Gratis",
       "description": "Putar semua atau beberapa halaman PDF lalu simpan. Gratis, tanpa daftar, file tetap di perangkatmu.",
       "title": "Putar PDF",
-      "intro": "Tegakkan halaman yang miring, semuanya atau sebagian."
+      "intro": "Tegakkan halaman yang miring, semuanya atau sebagian.",
+      "q": "Bisakah memutar satu halaman saja?",
+      "a": "Bisa. Ketik nomornya di \"Halaman\", halaman lain tetap sama."
+    },
+    "compress-jpg": {
+      "name": "Kompres JPG",
+      "metaTitle": "Kompres JPG: Perkecil Foto JPEG",
+      "description": "Perkecil foto JPG dan JPEG secara online. Pilih kualitas atau ukuran maksimal dalam KB. Banyak sekaligus, gratis dan privat.",
+      "title": "Kompres JPG",
+      "intro": "Foto JPG lebih kecil untuk email, formulir, dan situs web, dengan kualitas pilihan Anda.",
+      "q": "Kualitas berapa yang terbaik untuk JPG?",
+      "a": "80 sampai 85% terlihat hampir sama dengan aslinya. Di bawah 60% mulai terlihat kotak-kotak dan tepi buram."
+    },
+    "compress-png": {
+      "name": "Kompres PNG",
+      "metaTitle": "Kompres PNG: Lebih Kecil, Tetap Transparan",
+      "description": "Perkecil gambar PNG secara online dan pertahankan latar transparan. Banyak sekaligus, gratis dan privat.",
+      "title": "Kompres PNG",
+      "intro": "Logo dan tangkapan layar lebih kecil. Latar transparan tetap ada.",
+      "q": "Bagaimana PNG menjadi lebih kecil?",
+      "a": "Dengan memakai lebih sedikit warna. Logo dan tangkapan layar terlihat sama. Untuk foto, WebP atau JPG jauh lebih hemat."
+    },
+    "compress-to-kb": {
+      "name": "Kompres gambar ke KB",
+      "metaTitle": "Kompres Gambar ke 100KB, 50KB, atau 20KB",
+      "description": "Perkecil foto hingga di bawah 100 KB, 50 KB, 20 KB, atau ukuran yang Anda ketik. Untuk formulir, ujian, dan visa. Gratis dan privat.",
+      "title": "Kompres Gambar ke 100 KB",
+      "intro": "Ketik ukuran maksimal yang diterima formulir. Anda mendapat kualitas terbaik yang muat.",
+      "q": "Bagaimana mendapatkan 50 KB atau 20 KB?",
+      "a": "Buka \"Opsi\" lalu ketik angkanya di \"Ukuran maksimal (KB)\". Jika kualitas saja tidak cukup, ukuran gambar juga sedikit dikecilkan."
+    },
+    "rotate-image": {
+      "name": "Putar gambar",
+      "metaTitle": "Putar Gambar Online: Balik Foto Gratis",
+      "description": "Putar foto JPG, PNG, WebP, dan AVIF 90, 180, atau 270 derajat. Banyak sekaligus, gratis dan privat.",
+      "title": "Putar gambar",
+      "intro": "Tegakkan foto yang miring, satu atau banyak sekaligus.",
+      "q": "Apakah kualitas foto berkurang?",
+      "a": "PNG tetap persis sama. JPG, WebP, dan AVIF disimpan ulang dengan kualitas tinggi, dan bedanya sulit terlihat."
+    },
+    "trim-video": {
+      "name": "Potong video",
+      "metaTitle": "Potong Video Online: MP4 dan MOV Gratis",
+      "description": "Potong awal dan akhir video MP4, MOV, WebM, MKV, dan AVI. Gratis, tanpa watermark, dan tidak ada yang diunggah.",
+      "title": "Potong video",
+      "intro": "Ketik awal dan akhir dalam detik, lalu simpan hanya bagian yang Anda mau.",
+      "q": "Bagaimana membuang bagian tengah video?",
+      "a": "Potong dua kali: sekali untuk bagian pertama dan sekali untuk bagian kedua. Setiap potongan menyimpan satu bagian."
+    },
+    "mute-video": {
+      "name": "Bisukan video",
+      "metaTitle": "Hapus Suara Video MP4 Gratis",
+      "description": "Hapus suara dari video MP4, MOV, WebM, MKV, dan AVI secara online. Gratis, tanpa watermark, dan tidak ada yang diunggah.",
+      "title": "Bisukan video",
+      "intro": "Hilangkan suara video sebelum dibagikan.",
+      "q": "Apakah gambarnya berubah?",
+      "a": "Pada kebanyakan file MP4 dan MOV gambarnya disalin apa adanya, jadi hanya perlu beberapa detik."
+    },
+    "rotate-video": {
+      "name": "Putar video",
+      "metaTitle": "Putar Video Online: Rotasi MP4 Gratis",
+      "description": "Putar video MP4, MOV, WebM, MKV, atau AVI yang miring atau terbalik. Gratis, tanpa watermark, dan tidak ada yang diunggah.",
+      "title": "Putar video",
+      "intro": "Perbaiki video yang direkam miring atau terbalik.",
+      "q": "Ke arah mana video diputar?",
+      "a": "Searah jarum jam. 90° untuk seperempat putaran, 180° untuk video terbalik, dan 270° untuk seperempat putaran ke kiri."
+    },
+    "trim-audio": {
+      "name": "Potong audio",
+      "metaTitle": "Potong MP3 dan Audio Online Gratis",
+      "description": "Potong file MP3, M4A, WAV, OGG, dan FLAC secara online. Atur awal dan akhir, lalu simpan. Gratis dan privat.",
+      "title": "Potong MP3",
+      "intro": "Potong lagu atau rekaman menjadi bagian yang Anda perlukan.",
+      "q": "Bagaimana membuat nada dering?",
+      "a": "Untuk iPhone, pilih format M4R. Untuk Android, potong MP3 lalu pilih di pengaturan suara."
+    },
+    "compress-audio": {
+      "name": "Kompres audio",
+      "metaTitle": "Kompres MP3 dan Audio Online Gratis",
+      "description": "Perkecil file MP3, M4A, OGG, AAC, dan OPUS untuk email dan chat. Gratis, privat, dan banyak sekaligus.",
+      "title": "Kompres audio",
+      "intro": "Rekaman dan lagu lebih kecil, lebih mudah dikirim.",
+      "q": "Seberapa kecil rekaman bisa dibuat?",
+      "a": "Suara orang tetap jelas dengan \"File terkecil\", sekitar setengah megabita per menit. Untuk musik, gunakan \"Seimbang\"."
     }
   },
   "facts": {
@@ -321,7 +441,26 @@
     "xml": "XML adalah format data terstruktur yang dipakai banyak sistem lama.",
     "yaml": "YAML adalah format pengaturan yang mudah dibaca.",
     "md": "Markdown adalah teks polos dengan tanda sederhana untuk judul dan daftar.",
-    "html": "HTML adalah bahasa halaman web."
+    "html": "HTML adalah bahasa halaman web.",
+    "jfif": "JFIF adalah foto JPG dengan nama lain. Windows kadang menyimpan gambar web seperti ini.",
+    "bmp": "BMP adalah format gambar lama Windows tanpa kompresi, jadi ukurannya sangat besar.",
+    "wmv": "WMV adalah format video lama Windows yang tidak bisa langsung diputar di ponsel dan Mac.",
+    "flv": "FLV adalah format video Flash lama. Hampir tidak ada pemutar yang mendukungnya sekarang.",
+    "3gp": "3GP adalah format video kecil berkualitas rendah dari ponsel lama.",
+    "mpg": "MPG adalah format video DVD dan kamera lama.",
+    "ts": "TS dipakai perekam TV dan camcorder, dan banyak editor tidak bisa membukanya.",
+    "aac": "AAC adalah suara terkompresi mentah yang tidak dikenali beberapa pemutar.",
+    "opus": "Opus adalah format suara kecil untuk pesan suara di aplikasi chat.",
+    "wma": "WMA adalah format suara lama Windows yang sering tidak bisa diputar di ponsel.",
+    "amr": "AMR adalah format rekaman suara ponsel lama.",
+    "aiff": "AIFF adalah suara tanpa kompresi dari Mac dengan file besar.",
+    "doc": "DOC adalah format Word sebelum 2007. Program baru bisa menampilkannya berbeda.",
+    "xls": "XLS adalah format Excel sebelum 2007 dan memuat paling banyak 65.536 baris.",
+    "ppt": "PPT adalah format PowerPoint sebelum 2007.",
+    "rtf": "RTF adalah teks berformat sederhana yang bisa dibuka hampir semua pengolah kata.",
+    "ods": "ODS adalah format lembar kerja LibreOffice dan OpenOffice.",
+    "odp": "ODP adalah format presentasi LibreOffice dan OpenOffice.",
+    "tsv": "TSV adalah tabel sederhana dengan tab di antara kolom."
   },
   "footer": {
     "about": "Ubah gambar, video, audio, PDF, dan file Office secara privat dan gratis.",
@@ -357,5 +496,20 @@
     "empty": "Tulis pesan dulu.",
     "failed": "Pesan tidak dapat dikirim. Coba lagi sebentar lagi."
   },
-  "ad": "Iklan"
+  "ad": "Iklan",
+  "glance": {
+    "title": "{from} atau {to}?",
+    "size": "Ukuran file",
+    "small": "Kecil",
+    "medium": "Sedang",
+    "large": "Besar",
+    "opens": "Bisa dibuka di",
+    "most": "Hampir semua perangkat",
+    "some": "Hanya beberapa aplikasi",
+    "lossless": "Menjaga kualitas penuh",
+    "clear": "Bagian transparan",
+    "editable": "Mudah diedit",
+    "yes": "Ya",
+    "no": "Tidak"
+  }
 }

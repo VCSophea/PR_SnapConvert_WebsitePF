@@ -57,13 +57,16 @@
     "files": "{count} 个文件",
     "retry": "重试",
     "skipped": "这些文件无法在此使用：{names}",
-    "ready": "你的文件已准备好"
+    "ready": "你的文件已准备好",
+    "edit": "编辑"
   },
   "targets": {
     "compress": "缩小体积",
+    "trim": "剪裁",
+    "mute": "去除声音",
+    "rotate": "旋转",
     "merge": "合并为一个 PDF",
-    "split": "提取页面",
-    "rotate": "旋转页面"
+    "split": "提取页面"
   },
   "options": {
     "quality": "质量",
@@ -91,7 +94,9 @@
     "pages": "页码",
     "pagesHint": "全部，或如 1-3, 5",
     "separate": "每页一个文件",
-    "dpi": "清晰度"
+    "dpi": "清晰度",
+    "maxKb": "最大文件 (KB)",
+    "keepAny": "不限"
   },
   "errors": {
     "damaged": "文件已损坏，或者与扩展名不符。",
@@ -105,7 +110,8 @@
     "limited": "请求过多。请等一分钟再试。",
     "pages": "请检查页码，例如 1-3, 5。",
     "needTwo": "请至少添加两个 PDF 再合并。",
-    "failed": "无法转换此文件。请检查选项后重试。"
+    "failed": "无法转换此文件。请检查选项后重试。",
+    "times": "请检查开始和结束时间。开始必须早于结束，并且在文件时长之内。"
   },
   "tools": {
     "kicker": "全部工具",
@@ -113,7 +119,13 @@
     "text": "选择一个工具，或直接把文件拖到上方。",
     "popular": "热门",
     "more": "更多转换器",
-    "name": "{from} 转 {to}"
+    "name": "{from} 转 {to}",
+    "search": "搜索，例如 HEIC 转 JPG 或剪视频",
+    "none": "没有找到。把文件拖到上方，就能看到它可以转成什么。",
+    "all": "查看全部 {count} 个",
+    "edit": "编辑和压缩",
+    "convert": "转换",
+    "related": "相关转换"
   },
   "how": {
     "kicker": "三个步骤",
@@ -132,7 +144,8 @@
         "title": "下载",
         "text": "点击“转换”，然后保存文件，或把全部结果打包成一个 ZIP。"
       }
-    ]
+    ],
+    "tool": "{name}：只需三步"
   },
   "features": {
     "kicker": "为什么选择 SnapConvert",
@@ -202,91 +215,198 @@
       "metaTitle": "图片转换器：JPG、PNG、WebP、HEIC、AVIF",
       "description": "在 JPG、PNG、WebP、AVIF、HEIC、GIF、SVG、TIFF、BMP 和 ICO 之间转换图片。免费、私密，在浏览器中完成。",
       "title": "图片转换器",
-      "intro": "把照片和图片变成任何格式，或缩小体积。一切都在你的设备上完成。"
+      "intro": "把照片和图片变成任何格式，或缩小体积。一切都在你的设备上完成。",
+      "q": "该选哪种图片格式？",
+      "a": "需要到处都能打开的照片选 JPG，标志和截图选 PNG，网站上想要最小的文件选 WebP 或 AVIF。"
     },
     "video": {
       "name": "视频转换器",
       "metaTitle": "视频转换器：MP4、MOV、WebM、MKV、GIF",
       "description": "在线把视频转换为 MP4、MOV、WebM、MKV、AVI 或 GIF。可剪切、调整大小或去除声音。免费又私密。",
       "title": "视频转换器",
-      "intro": "制作到处都能播放的视频。可以剪切、改变分辨率或变成 GIF。"
+      "intro": "制作到处都能播放的视频。可以剪切、改变分辨率或变成 GIF。",
+      "q": "哪种视频格式到处都能播放？",
+      "a": "MP4。手机、电视、电脑和社交应用都能播放，不确定时就选它。"
     },
     "audio": {
       "name": "音频转换器",
       "metaTitle": "音频转换器：MP3、WAV、M4A、FLAC、OGG",
       "description": "把音乐和录音转换为 MP3、WAV、M4A、OGG、FLAC 等格式，或从视频中提取声音。免费又私密。",
       "title": "音频转换器",
-      "intro": "转换歌曲、语音消息和录音，或保存视频中的声音。"
+      "intro": "转换歌曲、语音消息和录音，或保存视频中的声音。",
+      "q": "把 MP3 转成 WAV 音质会变好吗？",
+      "a": "不会。MP3 去掉的细节无法恢复。只有软件要求 WAV 时才需要转换。"
     },
     "pdf": {
       "name": "PDF 工具",
       "metaTitle": "免费 PDF 工具：合并、拆分、压缩、转换",
       "description": "免费在线合并、拆分、压缩、旋转和转换 PDF 文件。无需注册，没有水印。",
       "title": "PDF 工具",
-      "intro": "合并、拆分、缩小、旋转或转换 PDF 文件，不会添加水印。"
+      "intro": "合并、拆分、缩小、旋转或转换 PDF 文件，不会添加水印。",
+      "q": "PDF 工具需要账号或软件吗？",
+      "a": "不需要，它们在浏览器中运行。只有 PDF 转 Word 会用到我们的服务器，文件随后立即删除。"
     },
     "document": {
       "name": "文档转换器",
       "metaTitle": "文档转换器：Word、Excel、PowerPoint 转 PDF",
       "description": "把 Word、Excel、PowerPoint、OpenDocument 和文本文件转换为 PDF，也可以转回来。免费，文件立即删除。",
       "title": "文档转换器",
-      "intro": "把 Word、Excel 和 PowerPoint 文件变成 PDF 或其他办公格式。"
+      "intro": "把 Word、Excel 和 PowerPoint 文件变成 PDF 或其他办公格式。",
+      "q": "文档看起来会一样吗？",
+      "a": "大多数情况下一样。少见的字体会换成相近的字体，发送前请先检查一遍。"
     },
     "data": {
       "name": "数据转换器",
       "metaTitle": "数据转换器：CSV、JSON、XML、YAML",
       "description": "在浏览器中转换 CSV、JSON、XML、YAML 和 TSV。免费又私密，数据不会上传。",
       "title": "数据转换器",
-      "intro": "在 CSV、JSON、XML 和 YAML 之间转换表格和设置。数据留在你的设备上。"
+      "intro": "在 CSV、JSON、XML 和 YAML 之间转换表格和设置。数据留在你的设备上。",
+      "q": "嵌套的 JSON 在 CSV 中会怎样？",
+      "a": "表格没有层级，所以嵌套的值会变成名称合并的列，或保留为文本。"
     },
     "compress-image": {
       "name": "压缩图片",
       "metaTitle": "压缩图片：缩小 JPG 和 PNG",
       "description": "在线缩小 JPG、PNG、WebP 和 AVIF 图片。选择质量，查看节省了多少。免费又私密。",
       "title": "压缩图片",
-      "intro": "为邮件、表单和网站缩小照片，缩小多少由你决定。"
+      "intro": "为邮件、表单和网站缩小照片，缩小多少由你决定。",
+      "q": "图片能缩小多少？",
+      "a": "质量设为 80% 时，照片通常能缩小一半以上，而且很难看出差别。您可以多试几种设置。"
     },
     "resize-image": {
       "name": "调整图片大小",
       "metaTitle": "在线调整图片大小：免费修改照片尺寸",
       "description": "在线修改 JPG、PNG、WebP 和 AVIF 图片的宽和高。可一次处理多张，免费又私密。",
       "title": "调整图片大小",
-      "intro": "设置最大宽度或高度（像素），图片比例保持不变。"
+      "intro": "设置最大宽度或高度（像素），图片比例保持不变。",
+      "q": "可以把图片放大吗？",
+      "a": "不可以，只能缩小。放大会变模糊，所以小图片会保持原来的尺寸。"
     },
     "compress-video": {
       "name": "压缩视频",
       "metaTitle": "压缩视频：在线缩小 MP4",
       "description": "缩小 MP4、MOV、WebM、MKV 和 AVI 视频，方便聊天和邮件发送。免费、私密，没有水印。",
       "title": "压缩视频",
-      "intro": "把视频缩小到可以发送。选择较低的分辨率可以更小。"
+      "intro": "把视频缩小到可以发送。选择较低的分辨率可以更小。",
+      "q": "怎样让视频小到可以发送？",
+      "a": "选择 720p 或 480p 以及“最小文件”。也可以设置开始和结束时间，只发送重要的部分。"
     },
     "merge-pdf": {
       "name": "合并 PDF",
       "metaTitle": "合并 PDF：免费合并多个 PDF",
       "description": "按你选择的顺序把多个 PDF 合并为一个。免费，无需注册，文件留在你的设备上。",
       "title": "合并 PDF",
-      "intro": "添加 PDF，排好顺序，保存为一个文件。"
+      "intro": "添加 PDF，排好顺序，保存为一个文件。",
+      "q": "可以改变文件的顺序吗？",
+      "a": "可以。合并前使用每个文件旁边的箭头。"
     },
     "split-pdf": {
       "name": "拆分 PDF",
       "metaTitle": "拆分 PDF：免费提取页面",
       "description": "从 PDF 中提取页面，或把每一页保存为单独的文件。免费，无需注册，文件留在你的设备上。",
       "title": "拆分 PDF",
-      "intro": "只保留需要的页面，或把每一页保存为单独的文件。"
+      "intro": "只保留需要的页面，或把每一页保存为单独的文件。",
+      "q": "怎样选择页面？",
+      "a": "打开“选项”并输入页码，例如 1-3, 5。勾选“每页一个文件”，每一页就会单独保存。"
     },
     "compress-pdf": {
       "name": "压缩 PDF",
       "metaTitle": "压缩 PDF：免费缩小 PDF 文件",
       "description": "为邮件和表单缩小 PDF。文字依然清晰，仍可搜索。免费又私密。",
       "title": "压缩 PDF",
-      "intro": "缩小 PDF 中的图片，文字保持清晰。"
+      "intro": "缩小 PDF 中的图片，文字保持清晰。",
+      "q": "为什么我的 PDF 几乎没有变小？",
+      "a": "能压缩的是里面的图片。只有文字的 PDF 本来就很小。"
     },
     "rotate-pdf": {
       "name": "旋转 PDF",
       "metaTitle": "免费在线旋转 PDF 页面",
       "description": "旋转 PDF 的全部或部分页面并保存。免费，无需注册，文件留在你的设备上。",
       "title": "旋转 PDF",
-      "intro": "把横放的页面转正，可以是全部，也可以只是几页。"
+      "intro": "把横放的页面转正，可以是全部，也可以只是几页。",
+      "q": "可以只旋转一页吗？",
+      "a": "可以。在“页码”中输入页码，其他页面保持不变。"
+    },
+    "compress-jpg": {
+      "name": "压缩 JPG",
+      "metaTitle": "压缩 JPG：把 JPEG 照片变小",
+      "description": "在线压缩 JPG 和 JPEG 照片。可选择质量或以 KB 为单位的最大大小。支持批量，免费且私密。",
+      "title": "压缩 JPG",
+      "intro": "让 JPG 照片更小，适合邮件、表单和网站，质量由您决定。",
+      "q": "JPG 用多少质量最好？",
+      "a": "80% 到 85% 看起来几乎和原图一样。低于 60% 会开始出现色块和模糊的边缘。"
+    },
+    "compress-png": {
+      "name": "压缩 PNG",
+      "metaTitle": "压缩 PNG：文件更小，仍然透明",
+      "description": "在线压缩 PNG 图片，并保留透明背景。支持批量，免费且私密。",
+      "title": "压缩 PNG",
+      "intro": "更小的标志和截图，透明背景不变。",
+      "q": "PNG 是怎样变小的？",
+      "a": "减少颜色数量。标志和截图看起来一样。照片用 WebP 或 JPG 能省得更多。"
+    },
+    "compress-to-kb": {
+      "name": "压缩图片到指定 KB",
+      "metaTitle": "图片压缩到 100KB、50KB 或 20KB",
+      "description": "把照片压缩到 100 KB、50 KB、20 KB 或您输入的任意大小以内。适合表单、考试报名和签证照片。免费且私密。",
+      "title": "图片压缩到 100 KB",
+      "intro": "输入表单允许的最大大小，就能得到符合要求的最佳质量。",
+      "q": "怎样压缩到 50 KB 或 20 KB？",
+      "a": "打开“选项”，在“最大文件 (KB)”中输入数字。如果只降低质量还不够，图片尺寸也会略微缩小。"
+    },
+    "rotate-image": {
+      "name": "旋转图片",
+      "metaTitle": "在线旋转图片：免费转正照片",
+      "description": "把 JPG、PNG、WebP 和 AVIF 照片旋转 90、180 或 270 度。支持批量，免费且私密。",
+      "title": "旋转图片",
+      "intro": "把横着的照片转正，一张或多张都可以。",
+      "q": "照片会损失质量吗？",
+      "a": "PNG 完全不变。JPG、WebP 和 AVIF 会以高质量重新保存，很难看出差别。"
+    },
+    "trim-video": {
+      "name": "剪辑视频",
+      "metaTitle": "在线剪视频：免费剪切 MP4 和 MOV",
+      "description": "剪掉 MP4、MOV、WebM、MKV 和 AVI 视频的开头和结尾。免费、无水印，文件不会上传。",
+      "title": "剪辑视频",
+      "intro": "输入开始和结束的秒数，只保留想要的部分。",
+      "q": "怎样剪掉视频的中间部分？",
+      "a": "剪两次：第一次保留前半段，第二次保留后半段。每次剪辑保留一段。"
+    },
+    "mute-video": {
+      "name": "视频静音",
+      "metaTitle": "视频静音：免费去除 MP4 声音",
+      "description": "在线去除 MP4、MOV、WebM、MKV 和 AVI 视频的声音。免费、无水印，文件不会上传。",
+      "title": "视频静音",
+      "intro": "分享视频之前去掉声音。",
+      "q": "画面会改变吗？",
+      "a": "大多数 MP4 和 MOV 文件的画面会原样复制，所以只需几秒钟。"
+    },
+    "rotate-video": {
+      "name": "旋转视频",
+      "metaTitle": "在线旋转视频：免费转正 MP4",
+      "description": "旋转横着或倒着的 MP4、MOV、WebM、MKV 或 AVI 视频。免费、无水印，文件不会上传。",
+      "title": "旋转视频",
+      "intro": "修正拍横了或拍倒了的视频。",
+      "q": "朝哪个方向旋转？",
+      "a": "顺时针。90° 是四分之一圈，180° 用于倒置的视频，270° 相当于向左转四分之一圈。"
+    },
+    "trim-audio": {
+      "name": "剪辑音频",
+      "metaTitle": "MP3 剪切：免费在线剪音频",
+      "description": "在线剪切 MP3、M4A、WAV、OGG 和 FLAC 文件。设置开始和结束后保存。免费且私密。",
+      "title": "MP3 剪切",
+      "intro": "把歌曲或录音剪到需要的部分。",
+      "q": "怎样制作铃声？",
+      "a": "iPhone 请选择 M4R 格式。安卓可以剪好 MP3，再到声音设置中选择它。"
+    },
+    "compress-audio": {
+      "name": "压缩音频",
+      "metaTitle": "在线压缩 MP3 和音频文件",
+      "description": "把 MP3、M4A、OGG、AAC 和 OPUS 文件变小，方便用邮件和聊天发送。免费、私密、支持批量。",
+      "title": "压缩音频",
+      "intro": "更小的录音和歌曲，更容易发送。",
+      "q": "录音能压到多小？",
+      "a": "选择“最小文件”时说话声仍然清楚，每分钟约半兆。音乐请用“均衡”。"
     }
   },
   "facts": {
@@ -321,7 +441,26 @@
     "xml": "XML 是许多较老系统使用的结构化数据格式。",
     "yaml": "YAML 是易于阅读的设置格式。",
     "md": "Markdown 是用简单符号表示标题和列表的纯文本。",
-    "html": "HTML 是网页的语言。"
+    "html": "HTML 是网页的语言。",
+    "jfif": "JFIF 是换了名字的 JPG 照片。Windows 有时会这样保存网页图片。",
+    "bmp": "BMP 是没有压缩的旧 Windows 图片格式，所以文件非常大。",
+    "wmv": "WMV 是旧的 Windows 视频格式，手机和 Mac 不能直接播放。",
+    "flv": "FLV 是旧的 Flash 视频格式，现在几乎没有播放器支持。",
+    "3gp": "3GP 是旧手机使用的低质量小视频格式。",
+    "mpg": "MPG 是 DVD 和旧摄像机的视频格式。",
+    "ts": "TS 用于电视录像和摄像机，很多编辑软件打不开。",
+    "aac": "AAC 是压缩后的原始音频，有些播放器不认识。",
+    "opus": "Opus 是聊天应用语音消息使用的小型音频格式。",
+    "wma": "WMA 是旧的 Windows 音频格式，手机常常不能播放。",
+    "amr": "AMR 是旧手机的录音格式。",
+    "aiff": "AIFF 是 Mac 的无压缩音频，文件很大。",
+    "doc": "DOC 是 2007 年以前的 Word 格式，新程序中显示可能不同。",
+    "xls": "XLS 是 2007 年以前的 Excel 格式，最多 65,536 行。",
+    "ppt": "PPT 是 2007 年以前的 PowerPoint 格式。",
+    "rtf": "RTF 是简单的带格式文本，几乎所有文字处理软件都能打开。",
+    "ods": "ODS 是 LibreOffice 和 OpenOffice 的表格格式。",
+    "odp": "ODP 是 LibreOffice 和 OpenOffice 的演示文稿格式。",
+    "tsv": "TSV 是用制表符分隔各列的简单表格。"
   },
   "footer": {
     "about": "私密、免费地转换图片、视频、音频、PDF 和 Office 文件。",
@@ -357,5 +496,20 @@
     "empty": "请先填写留言。",
     "failed": "留言发送失败，请稍后再试。"
   },
-  "ad": "广告"
+  "ad": "广告",
+  "glance": {
+    "title": "{from} 还是 {to}？",
+    "size": "文件大小",
+    "small": "小",
+    "medium": "中等",
+    "large": "大",
+    "opens": "可以打开的设备",
+    "most": "几乎所有设备",
+    "some": "仅部分应用",
+    "lossless": "保留完整质量",
+    "clear": "透明区域",
+    "editable": "容易编辑",
+    "yes": "是",
+    "no": "否"
+  }
 }

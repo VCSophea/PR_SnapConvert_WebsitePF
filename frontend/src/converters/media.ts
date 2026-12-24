@@ -88,7 +88,7 @@ const audioCodec = (target: Format, kbps: number): string[] => {
 
 const turns = { 0: "", 90: "transpose=1,", 180: "hflip,vflip,", 270: "transpose=2," };
 
-function videoArgs(source: Format, target: Format, found: Probe, { options: o }: Task, compress: boolean): string[] {
+function videoArgs(target: Format, found: Probe, { options: o }: Task, compress: boolean): string[] {
   const even = `${turns[o.rotate]}scale=trunc(iw/2)*2:trunc(ih/2)*2`;
   const scale = o.height ? `scale=-2:'min(ih,${o.height})',${even}` : even;
   if (target === "gif") {
@@ -144,7 +144,7 @@ export async function convertMedia(file: File, source: Format, wanted: Target, t
   if ((to && to <= o.start) || (found.duration && o.start >= found.duration)) throw new ConvertError("times");
   const cut = [...(o.start ? ["-ss", String(o.start)] : []), ...(to ? ["-to", String(to)] : [])];
   const length = Math.max(0.1, Math.min(to || Infinity, found.duration || Infinity) - o.start);
-  const args = toAudio ? ["-map", "0:a:0", "-vn", ...audioCodec(target, compress ? { high: 192, medium: 128, small: 64 }[o.level] : o.bitrate)] : videoArgs(source, target, found, { ...task, options: o }, compress);
+  const args = toAudio ? ["-map", "0:a:0", "-vn", ...audioCodec(target, compress ? { high: 192, medium: 128, small: 64 }[o.level] : o.bitrate)] : videoArgs(target, found, { ...task, options: o }, compress);
   // The engine has one real thread. Pretending to have more takes up to twice as long.
   const single = ["-threads", "1"];
   let log = "";

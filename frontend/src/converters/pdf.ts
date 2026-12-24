@@ -7,7 +7,7 @@ const PDF = "application/pdf";
 const pdfBlob = async (doc: PdfLibDocument) => new Blob([(await doc.save({ useObjectStreams: true })) as Uint8Array<ArrayBuffer>], { type: PDF });
 
 /** "1-3, 5" → [0, 1, 2, 4]. Empty means every page. */
-export function parsePages(text: string, count: number): number[] {
+function parsePages(text: string, count: number): number[] {
   if (!text.trim()) return Array.from({ length: count }, (_, i) => i);
   const wanted: number[] = [];
   for (const part of text.replace(/[–—]/g, "-").split(/[,،、;\s]+/).filter(Boolean)) {

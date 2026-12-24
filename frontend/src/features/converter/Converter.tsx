@@ -12,7 +12,7 @@ import { fieldsFor, OptionFields } from "./OptionFields";
 import { addFiles, cancel, change, changeAll, clearAll, joins, move, removeItem, save, saveAll, setPreset, start, useOptionsForAll, useQueue, type Item } from "./queue";
 import { Scene, type Flow } from "./Scene";
 
-export type ConverterTexts = Pick<Dictionary, "drop" | "queue" | "targets" | "options" | "errors" | "kinds">;
+type ConverterTexts = Pick<Dictionary, "drop" | "queue" | "targets" | "options" | "errors" | "kinds">;
 
 interface Props {
   lang: string;

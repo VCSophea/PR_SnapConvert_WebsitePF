@@ -19,7 +19,7 @@ export interface Item {
   joined: boolean;
 }
 
-export interface Preset {
+interface Preset {
   /** What the page is about. New files get this result when their format allows it. */
   from?: Format[];
   to?: Target;

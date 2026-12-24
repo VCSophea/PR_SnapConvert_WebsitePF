@@ -118,9 +118,6 @@ class Store:
         raw = await self._call("get", key)
         return json.loads(str(raw)) if raw else None
 
-    async def set_json(self, key: str, value: Any, ttl: int) -> None:
-        await self._call("set", key, json.dumps(value), ttl)
-
     async def incr(self, key: str, ttl: int, by: int = 1) -> int:
         """Increment a counter whose TTL starts at the first increment."""
         return await self._call("incr", key, ttl, by)

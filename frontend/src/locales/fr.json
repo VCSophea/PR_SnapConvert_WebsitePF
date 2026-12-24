@@ -57,13 +57,16 @@
     "files": "{count} fichiers",
     "retry": "Réessayer",
     "skipped": "Ces fichiers ne peuvent pas être utilisés ici : {names}",
-    "ready": "Vos fichiers sont prêts"
+    "ready": "Vos fichiers sont prêts",
+    "edit": "Modifier"
   },
   "targets": {
     "compress": "Réduire la taille",
+    "trim": "Couper",
+    "mute": "Retirer le son",
+    "rotate": "Pivoter",
     "merge": "Fusionner en un PDF",
-    "split": "Extraire des pages",
-    "rotate": "Faire pivoter"
+    "split": "Extraire des pages"
   },
   "options": {
     "quality": "Qualité",
@@ -91,7 +94,9 @@
     "pages": "Pages",
     "pagesHint": "Toutes, ou par ex. 1-3, 5",
     "separate": "Un fichier par page",
-    "dpi": "Netteté"
+    "dpi": "Netteté",
+    "maxKb": "Taille maximale (Ko)",
+    "keepAny": "Toutes tailles"
   },
   "errors": {
     "damaged": "Ce fichier est endommagé ou n'est pas du type indiqué par son nom.",
@@ -105,7 +110,8 @@
     "limited": "Trop de demandes. Attendez une minute, puis réessayez.",
     "pages": "Vérifiez les numéros de page, par ex. 1-3, 5.",
     "needTwo": "Ajoutez au moins deux PDF à fusionner.",
-    "failed": "Ce fichier n'a pas pu être converti. Vérifiez les options et réessayez."
+    "failed": "Ce fichier n'a pas pu être converti. Vérifiez les options et réessayez.",
+    "times": "Vérifiez le début et la fin. Le début doit être avant la fin et dans la durée du fichier."
   },
   "tools": {
     "kicker": "Tous les outils",
@@ -113,7 +119,13 @@
     "text": "Choisissez un outil ou déposez un fichier plus haut.",
     "popular": "Populaires",
     "more": "Autres convertisseurs",
-    "name": "{from} en {to}"
+    "name": "{from} en {to}",
+    "search": "Chercher, ex. HEIC en JPG ou couper",
+    "none": "Aucun résultat. Déposez votre fichier plus haut pour voir en quoi il peut être converti.",
+    "all": "Voir les {count}",
+    "edit": "Modifier et réduire",
+    "convert": "Convertir",
+    "related": "Convertisseurs similaires"
   },
   "how": {
     "kicker": "Trois étapes",
@@ -132,7 +144,8 @@
         "title": "Téléchargez",
         "text": "Appuyez sur Convertir et enregistrez le fichier, ou prenez tout dans un ZIP."
       }
-    ]
+    ],
+    "tool": "{name} en trois étapes"
   },
   "features": {
     "kicker": "Pourquoi SnapConvert",
@@ -202,91 +215,198 @@
       "metaTitle": "Convertisseur d'images : JPG, PNG, WebP, HEIC, AVIF",
       "description": "Convertissez des images entre JPG, PNG, WebP, AVIF, HEIC, GIF, SVG, TIFF, BMP et ICO. Gratuit, privé et dans votre navigateur.",
       "title": "Convertisseur d'images",
-      "intro": "Changez vos photos et images de format, ou réduisez-les. Tout se passe sur votre appareil."
+      "intro": "Changez vos photos et images de format, ou réduisez-les. Tout se passe sur votre appareil.",
+      "q": "Quel format d'image choisir ?",
+      "a": "JPG pour les photos à ouvrir partout, PNG pour les logos et captures d'écran, WebP ou AVIF pour les fichiers les plus légers sur un site."
     },
     "video": {
       "name": "Convertisseur vidéo",
       "metaTitle": "Convertisseur vidéo : MP4, MOV, WebM, MKV, GIF",
       "description": "Convertissez des vidéos en MP4, MOV, WebM, MKV, AVI ou GIF. Coupez, redimensionnez ou retirez le son. Gratuit et privé.",
       "title": "Convertisseur vidéo",
-      "intro": "Faites des vidéos lisibles partout. Coupez-les, changez la résolution ou faites-en un GIF."
+      "intro": "Faites des vidéos lisibles partout. Coupez-les, changez la résolution ou faites-en un GIF.",
+      "q": "Quel format vidéo fonctionne partout ?",
+      "a": "MP4. Il passe sur les téléphones, télés, ordinateurs et réseaux sociaux. Dans le doute, choisissez-le."
     },
     "audio": {
       "name": "Convertisseur audio",
       "metaTitle": "Convertisseur audio : MP3, WAV, M4A, FLAC, OGG",
       "description": "Convertissez musique et enregistrements en MP3, WAV, M4A, OGG, FLAC et plus, ou extrayez le son d'une vidéo. Gratuit et privé.",
       "title": "Convertisseur audio",
-      "intro": "Convertissez chansons, messages vocaux et enregistrements, ou gardez le son d'une vidéo."
+      "intro": "Convertissez chansons, messages vocaux et enregistrements, ou gardez le son d'une vidéo.",
+      "q": "Convertir un MP3 en WAV améliore-t-il le son ?",
+      "a": "Non. Les détails retirés par le MP3 ne reviennent pas. Convertissez en WAV seulement si un logiciel le demande."
     },
     "pdf": {
       "name": "Outils PDF",
       "metaTitle": "Outils PDF gratuits : fusionner, diviser, compresser",
       "description": "Fusionnez, divisez, compressez, pivotez et convertissez des PDF en ligne, gratuitement. Sans inscription ni filigrane.",
       "title": "Outils PDF",
-      "intro": "Fusionnez, divisez, réduisez, pivotez ou convertissez des PDF. Aucun filigrane n'est ajouté."
+      "intro": "Fusionnez, divisez, réduisez, pivotez ou convertissez des PDF. Aucun filigrane n'est ajouté.",
+      "q": "Les outils PDF demandent-ils un compte ou un logiciel ?",
+      "a": "Non. Ils fonctionnent dans votre navigateur. Seul PDF en Word utilise notre serveur, et le fichier est supprimé juste après."
     },
     "document": {
       "name": "Convertisseur de documents",
       "metaTitle": "Convertisseur de documents : Word, Excel, PowerPoint en PDF",
       "description": "Convertissez Word, Excel, PowerPoint, OpenDocument et texte en PDF et inversement. Gratuit, vos fichiers sont supprimés aussitôt.",
       "title": "Convertisseur de documents",
-      "intro": "Transformez vos fichiers Word, Excel et PowerPoint en PDF ou en un autre format de bureau."
+      "intro": "Transformez vos fichiers Word, Excel et PowerPoint en PDF ou en un autre format de bureau.",
+      "q": "Mon document aura-t-il le même aspect ?",
+      "a": "Le plus souvent, oui. Les polices rares sont remplacées par des polices proches, donc vérifiez avant d'envoyer."
     },
     "data": {
       "name": "Convertisseur de données",
       "metaTitle": "Convertisseur de données : CSV, JSON, XML, YAML",
       "description": "Convertissez entre CSV, JSON, XML, YAML et TSV dans votre navigateur. Gratuit et privé, vos données ne sont pas envoyées.",
       "title": "Convertisseur de données",
-      "intro": "Passez tableaux et réglages entre CSV, JSON, XML et YAML. Vos données restent sur votre appareil."
+      "intro": "Passez tableaux et réglages entre CSV, JSON, XML et YAML. Vos données restent sur votre appareil.",
+      "q": "Que devient un JSON imbriqué dans un CSV ?",
+      "a": "Un tableau n'a pas de niveaux : les valeurs imbriquées deviennent des colonnes au nom combiné, ou restent du texte."
     },
     "compress-image": {
       "name": "Compresser une image",
       "metaTitle": "Compresser une image : réduire JPG et PNG",
       "description": "Réduisez des images JPG, PNG, WebP et AVIF en ligne. Choisissez la qualité et voyez le gain. Gratuit et privé.",
       "title": "Compresser une image",
-      "intro": "Allégez vos photos pour e-mails, formulaires et sites web. Vous décidez de combien."
+      "intro": "Allégez vos photos pour e-mails, formulaires et sites web. Vous décidez de combien.",
+      "q": "De combien mon image va-t-elle réduire ?",
+      "a": "Une photo perd souvent la moitié de son poids ou plus à 80 % de qualité, et cela se voit à peine. Essayez plusieurs réglages."
     },
     "resize-image": {
       "name": "Redimensionner une image",
       "metaTitle": "Redimensionner une image en ligne, gratuit",
       "description": "Changez la largeur et la hauteur d'images JPG, PNG, WebP et AVIF. Plusieurs photos à la fois, gratuit et privé.",
       "title": "Redimensionner une image",
-      "intro": "Indiquez la largeur ou la hauteur maximale en pixels. Les proportions restent les mêmes."
+      "intro": "Indiquez la largeur ou la hauteur maximale en pixels. Les proportions restent les mêmes.",
+      "q": "Puis-je agrandir une image ?",
+      "a": "Non, seulement la réduire. L'agrandir la rendrait floue, donc les petites images gardent leur taille."
     },
     "compress-video": {
       "name": "Compresser une vidéo",
       "metaTitle": "Compresser une vidéo : réduire un MP4 en ligne",
       "description": "Réduisez des vidéos MP4, MOV, WebM, MKV et AVI pour les messages et e-mails. Gratuit, privé et sans filigrane.",
       "title": "Compresser une vidéo",
-      "intro": "Rendez une vidéo assez petite pour l'envoyer. Une résolution plus basse réduit encore plus."
+      "intro": "Rendez une vidéo assez petite pour l'envoyer. Une résolution plus basse réduit encore plus.",
+      "q": "Comment obtenir une vidéo assez légère à envoyer ?",
+      "a": "Choisissez 720p ou 480p et « Fichier le plus petit ». Vous pouvez aussi fixer un début et une fin pour n'envoyer que l'essentiel."
     },
     "merge-pdf": {
       "name": "Fusionner des PDF",
       "metaTitle": "Fusionner des PDF gratuitement",
       "description": "Réunissez plusieurs PDF en un seul, dans l'ordre voulu. Gratuit, sans inscription, et vos fichiers restent sur votre appareil.",
       "title": "Fusionner des PDF",
-      "intro": "Ajoutez vos PDF, mettez-les dans l'ordre et enregistrez un seul fichier."
+      "intro": "Ajoutez vos PDF, mettez-les dans l'ordre et enregistrez un seul fichier.",
+      "q": "Puis-je changer l'ordre des fichiers ?",
+      "a": "Oui. Utilisez les flèches à côté de chaque fichier avant de fusionner."
     },
     "split-pdf": {
       "name": "Diviser un PDF",
       "metaTitle": "Diviser un PDF : extraire des pages gratuitement",
       "description": "Extrayez des pages d'un PDF ou enregistrez chaque page à part. Gratuit, sans inscription, et vos fichiers restent sur votre appareil.",
       "title": "Diviser un PDF",
-      "intro": "Gardez seulement les pages utiles ou enregistrez chaque page à part."
+      "intro": "Gardez seulement les pages utiles ou enregistrez chaque page à part.",
+      "q": "Comment choisir les pages ?",
+      "a": "Ouvrez « Options » et tapez-les, par exemple 1-3, 5. Cochez « Un fichier par page » pour enregistrer chaque page à part."
     },
     "compress-pdf": {
       "name": "Compresser un PDF",
       "metaTitle": "Compresser un PDF : réduire sa taille gratuitement",
       "description": "Réduisez un PDF pour e-mails et formulaires. Le texte reste net et consultable. Gratuit et privé.",
       "title": "Compresser un PDF",
-      "intro": "Réduit les images du PDF. Le texte reste net."
+      "intro": "Réduit les images du PDF. Le texte reste net.",
+      "q": "Pourquoi mon PDF a-t-il à peine réduit ?",
+      "a": "Ce sont les images qui peuvent réduire. Un PDF avec seulement du texte est déjà léger."
     },
     "rotate-pdf": {
       "name": "Pivoter un PDF",
       "metaTitle": "Pivoter les pages d'un PDF gratuitement",
       "description": "Faites pivoter toutes les pages d'un PDF, ou certaines, puis enregistrez. Gratuit, sans inscription, et vos fichiers restent sur votre appareil.",
       "title": "Pivoter un PDF",
-      "intro": "Remettez les pages à l'endroit, toutes ou seulement certaines."
+      "intro": "Remettez les pages à l'endroit, toutes ou seulement certaines.",
+      "q": "Puis-je pivoter une seule page ?",
+      "a": "Oui. Tapez son numéro dans « Pages », les autres restent telles quelles."
+    },
+    "compress-jpg": {
+      "name": "Compresser JPG",
+      "metaTitle": "Compresser JPG : réduire des photos JPEG",
+      "description": "Réduisez vos photos JPG et JPEG en ligne. Choisissez la qualité ou la taille maximale en Ko. Plusieurs à la fois, gratuit et privé.",
+      "title": "Compresser JPG",
+      "intro": "Des photos JPG plus légères pour e-mails, formulaires et sites, avec la qualité de votre choix.",
+      "q": "Quelle qualité choisir pour un JPG ?",
+      "a": "Entre 80 et 85 %, l'image ressemble presque à l'original. Sous 60 %, des blocs et des bords flous apparaissent."
+    },
+    "compress-png": {
+      "name": "Compresser PNG",
+      "metaTitle": "Compresser PNG en gardant la transparence",
+      "description": "Réduisez vos images PNG en ligne et gardez le fond transparent. Plusieurs à la fois, gratuit et privé.",
+      "title": "Compresser PNG",
+      "intro": "Des logos et captures plus légers. Le fond transparent reste.",
+      "q": "Comment un PNG devient-il plus léger ?",
+      "a": "Il utilise moins de couleurs. Les logos et captures restent identiques. Pour les photos, WebP ou JPG économise bien plus."
+    },
+    "compress-to-kb": {
+      "name": "Compresser une image en Ko",
+      "metaTitle": "Compresser une image à 100 Ko, 50 Ko ou 20 Ko",
+      "description": "Réduisez une photo sous 100 Ko, 50 Ko, 20 Ko ou la taille voulue. Pour formulaires, examens et visas. Gratuit et privé.",
+      "title": "Compresser une image à 100 Ko",
+      "intro": "Tapez la taille maximale acceptée par le formulaire et obtenez la meilleure qualité possible.",
+      "q": "Comment obtenir 50 Ko ou 20 Ko ?",
+      "a": "Ouvrez « Options » et tapez le nombre dans « Taille maximale (Ko) ». Si la qualité ne suffit pas, l'image est aussi un peu réduite."
+    },
+    "rotate-image": {
+      "name": "Pivoter une image",
+      "metaTitle": "Pivoter une image en ligne gratuitement",
+      "description": "Pivotez des photos JPG, PNG, WebP et AVIF de 90, 180 ou 270 degrés. Plusieurs à la fois, gratuit et privé.",
+      "title": "Pivoter une image",
+      "intro": "Redressez des photos couchées, une seule ou plusieurs à la fois.",
+      "q": "La photo perd-elle en qualité ?",
+      "a": "Le PNG reste exact. JPG, WebP et AVIF sont réenregistrés en haute qualité, et cela se voit à peine."
+    },
+    "trim-video": {
+      "name": "Couper une vidéo",
+      "metaTitle": "Couper une vidéo en ligne : MP4 gratuit",
+      "description": "Coupez le début et la fin de vidéos MP4, MOV, WebM, MKV et AVI. Gratuit, sans filigrane et sans envoi de fichier.",
+      "title": "Couper une vidéo",
+      "intro": "Tapez un début et une fin en secondes et gardez seulement la partie voulue.",
+      "q": "Comment enlever le milieu d'une vidéo ?",
+      "a": "Coupez-la deux fois : une pour la première partie, une pour la seconde. Chaque coupe garde un morceau."
+    },
+    "mute-video": {
+      "name": "Couper le son d'une vidéo",
+      "metaTitle": "Retirer le son d'une vidéo MP4 gratuit",
+      "description": "Retirez le son de vidéos MP4, MOV, WebM, MKV et AVI en ligne. Gratuit, sans filigrane et sans envoi de fichier.",
+      "title": "Couper le son d'une vidéo",
+      "intro": "Retirez le son d'une vidéo avant de la partager.",
+      "q": "L'image change-t-elle ?",
+      "a": "Pour la plupart des MP4 et MOV, l'image est copiée telle quelle, donc cela prend quelques secondes."
+    },
+    "rotate-video": {
+      "name": "Pivoter une vidéo",
+      "metaTitle": "Pivoter une vidéo en ligne : MP4 gratuit",
+      "description": "Pivotez une vidéo MP4, MOV, WebM, MKV ou AVI couchée ou à l'envers. Gratuit, sans filigrane et sans envoi de fichier.",
+      "title": "Pivoter une vidéo",
+      "intro": "Corrigez les vidéos filmées de côté ou à l'envers.",
+      "q": "Dans quel sens tourne-t-elle ?",
+      "a": "Dans le sens des aiguilles d'une montre. 90° fait un quart de tour, 180° sert aux vidéos à l'envers et 270° fait un quart de tour à gauche."
+    },
+    "trim-audio": {
+      "name": "Couper un audio",
+      "metaTitle": "Couper un MP3 en ligne gratuitement",
+      "description": "Coupez des fichiers MP3, M4A, WAV, OGG et FLAC en ligne. Fixez le début et la fin, puis enregistrez. Gratuit et privé.",
+      "title": "Couper un MP3",
+      "intro": "Gardez seulement la partie utile d'une chanson ou d'un enregistrement.",
+      "q": "Comment faire une sonnerie ?",
+      "a": "Pour iPhone, choisissez le format M4R. Pour Android, coupez un MP3 et sélectionnez-le dans les réglages du son."
+    },
+    "compress-audio": {
+      "name": "Compresser un audio",
+      "metaTitle": "Compresser un MP3 en ligne gratuitement",
+      "description": "Réduisez des fichiers MP3, M4A, OGG, AAC et OPUS pour l'e-mail et les messageries. Gratuit, privé, plusieurs à la fois.",
+      "title": "Compresser un audio",
+      "intro": "Des enregistrements et chansons plus légers, faciles à envoyer.",
+      "q": "Jusqu'où réduire un enregistrement ?",
+      "a": "La voix reste claire avec « Fichier le plus petit », environ un demi-mégaoctet par minute. Pour la musique, utilisez « Équilibré »."
     }
   },
   "facts": {
@@ -321,7 +441,26 @@
     "xml": "Le XML est un format de données structurées utilisé par beaucoup d'anciens systèmes.",
     "yaml": "Le YAML est un format facile à lire pour les réglages.",
     "md": "Le Markdown est du texte brut avec des signes simples pour titres et listes.",
-    "html": "Le HTML est le langage des pages web."
+    "html": "Le HTML est le langage des pages web.",
+    "jfif": "JFIF est une photo JPG sous un autre nom. Windows enregistre parfois ainsi les images du web.",
+    "bmp": "BMP est un ancien format Windows sans compression, d'où des fichiers énormes.",
+    "wmv": "WMV est un ancien format vidéo Windows que les téléphones et les Mac ne lisent pas seuls.",
+    "flv": "FLV est l'ancien format vidéo Flash. Presque aucun lecteur ne le prend en charge aujourd'hui.",
+    "3gp": "3GP est un petit format vidéo de basse qualité d'anciens téléphones.",
+    "mpg": "MPG est le format vidéo des DVD et d'anciennes caméras.",
+    "ts": "TS sert aux enregistreurs TV et caméscopes, et beaucoup de logiciels ne l'ouvrent pas.",
+    "aac": "AAC est un son compressé brut que certains lecteurs ne reconnaissent pas.",
+    "opus": "Opus est le format léger des messages vocaux dans les messageries.",
+    "wma": "WMA est un ancien format audio Windows que les téléphones lisent rarement.",
+    "amr": "AMR est le format des enregistrements vocaux d'anciens téléphones.",
+    "aiff": "AIFF est un son non compressé des Mac, avec de gros fichiers.",
+    "doc": "DOC est le format Word d'avant 2007. Les logiciels récents peuvent l'afficher autrement.",
+    "xls": "XLS est le format Excel d'avant 2007, limité à 65 536 lignes.",
+    "ppt": "PPT est le format PowerPoint d'avant 2007.",
+    "rtf": "RTF est un texte à mise en forme simple que presque tous les traitements de texte ouvrent.",
+    "ods": "ODS est le format de tableur de LibreOffice et OpenOffice.",
+    "odp": "ODP est le format de présentation de LibreOffice et OpenOffice.",
+    "tsv": "TSV est un tableau simple avec des tabulations entre les colonnes."
   },
   "footer": {
     "about": "Convertissez images, vidéo, audio, PDF et fichiers Office, en privé et gratuitement.",
@@ -357,5 +496,20 @@
     "empty": "Écrivez d'abord un message.",
     "failed": "Votre message n'a pas pu être envoyé. Réessayez dans un instant."
   },
-  "ad": "Publicité"
+  "ad": "Publicité",
+  "glance": {
+    "title": "{from} ou {to} ?",
+    "size": "Taille du fichier",
+    "small": "Petite",
+    "medium": "Moyenne",
+    "large": "Grande",
+    "opens": "S'ouvre sur",
+    "most": "Presque tous les appareils",
+    "some": "Certaines applis seulement",
+    "lossless": "Garde toute la qualité",
+    "clear": "Zones transparentes",
+    "editable": "Facile à modifier",
+    "yes": "Oui",
+    "no": "Non"
+  }
 }
