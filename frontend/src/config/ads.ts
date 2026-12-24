@@ -41,14 +41,21 @@ export const adUnits: Record<AdSlot, AdUnit | null> = {
     phone: { key: "b10c5943235d8347d8b6532b05f47895", width: 320, height: 50 },
     desktop: { key: "25d4623b4363c813e6eeb84885975ff2", width: 728, height: 90 },
   },
-  middle: null, // below "How it works"
+  // Native Banner, below "How it works": 4 across on desktop. The box grows to fit it.
+  middle: {
+    type: "native",
+    src: "https://bauval.org/21/6fc958b4cabe18a78eb5e162c86f0bc2",
+    containerId: "container-6fc958b4cabe18a78eb5e162c86f0bc2",
+  },
   bottom: { type: "banner", phone: banner300x250, desktop: banner300x250 },
   // Beside the FAQ, from 1024px up
   sidebar: { type: "banner", desktop: { key: "0c5f4e68b43faa879b476d6a0c8d2266", width: 160, height: 600 } },
 };
 
-/** Loaded on the converter pages only, not on the legal pages. */
-export const pageScripts: string[] = [];
+/** Loaded on the converter pages only, not on the legal pages. Empty the list to turn them off. */
+export const pageScripts: string[] = [
+  "https://bauval.org/14/35f51780765ce09df83ea99dc9c9d32b", // Social Bar
+];
 
 export const adsLive = !/\/\/(localhost|127\.0\.0\.1)/.test(site.url);
 export const adsenseClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "";
