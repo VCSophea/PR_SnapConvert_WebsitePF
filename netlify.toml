@@ -8,7 +8,7 @@
 [build.environment]
   NODE_VERSION = "24"
   # No slash at the end. Must equal FRONTEND_ORIGINS on the API, or browsers block Office conversions.
-  NEXT_PUBLIC_SITE_URL = "https://snapconvert.example"
+  NEXT_PUBLIC_SITE_URL = "https://snapconvert.space"
   NEXT_PUBLIC_API_URL = "https://api.snapconvert.example"
   NEXT_PUBLIC_SHOW_AD_PLACEHOLDERS = "false"
 

@@ -10,6 +10,8 @@ class Settings(BaseSettings):
 
     # Comma-separated list of origins allowed to call the API from a browser.
     frontend_origins: str = "http://localhost:3000"
+    # The real website is always allowed, so a missing setting can't cut it off from its API.
+    home_origin: str = "https://snapconvert.space"
     # Empty = in-memory fallback (fine for local dev with a single worker).
     redis_url: str = ""
     # Starts every key. Projects that share one Redis each need their own.
@@ -46,13 +48,19 @@ class Settings(BaseSettings):
     site_name: str = "SnapConvert"
 
     @property
-    def origins(self) -> list[str]:
+    def listed_origins(self) -> list[str]:
         return [o.strip().rstrip("/") for o in self.frontend_origins.split(",") if o.strip()]
+
+    @property
+    def origins(self) -> list[str]:
+        return list(dict.fromkeys([*self.listed_origins, self.home_origin]))
 
     @property
     def is_live(self) -> bool:
         """False on a developer's computer, which must not send reports next to the real server's."""
-        return any(urlsplit(o).hostname not in ("localhost", "127.0.0.1") for o in self.origins)
+        return self.render or any(
+            urlsplit(o).hostname not in ("localhost", "127.0.0.1") for o in self.listed_origins
+        )
 
 
 settings = Settings()

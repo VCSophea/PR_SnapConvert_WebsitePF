@@ -97,7 +97,7 @@ cp .env.example .env && nano .env
 
 | Setting | Value |
 |---|---|
-| `SITE_URL` | `https://your-domain.com`, no slash at the end |
+| `SITE_URL` | `https://your-domain.com`, no slash at the end. For a new domain, also change `home` in `frontend/src/config/site.ts` and `home_origin` in `backend/src/core/config.py` |
 | `CONTACT_EMAIL` | a real address; it is shown on the contact and DMCA pages |
 | `SHOW_AD_PLACEHOLDERS` | `false` |
 | `TELEGRAM_…` | bot token, chat and topic for alerts |
@@ -140,8 +140,10 @@ If you put Cloudflare or another proxy in front of Caddy, set `trusted_proxies` 
 
 - Set `FRONTEND_ORIGINS` on the API to the website's address, with no slash at the end. Without it browsers block
   Office conversions.
-- Set `NEXT_PUBLIC_API_URL` and `NEXT_PUBLIC_SITE_URL` when building the website (`netlify.toml` for Netlify, the
-  environment page on Render). They are compiled into the pages, so build again after changing them.
+- Set `NEXT_PUBLIC_API_URL` when building the website (`netlify.toml` for Netlify, the environment page on Render).
+  It is compiled into the pages, so build again after changing it.
+- The site's own address is not a server setting. To move to another domain, change `home` in
+  `frontend/src/config/site.ts` and `home_origin` in `backend/src/core/config.py`.
 - LibreOffice needs memory: give the API 1 GB. With 512 MB, large documents can fail.
 
 ## API
