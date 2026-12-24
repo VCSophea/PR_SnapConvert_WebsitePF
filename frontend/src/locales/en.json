@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "title": "Free File Converter: Image, Video, Audio, PDF",
+    "description": "Convert images, videos, music, PDF and Office files online for free. Most files never leave your device. No sign-up, no watermark."
+  },
+  "kinds": {
+    "image": "Images",
+    "video": "Video",
+    "audio": "Audio",
+    "pdf": "PDF",
+    "document": "Documents",
+    "data": "Data"
+  },
+  "hero": {
+    "badge": "Free and private file converter",
+    "title": "Convert any file.",
+    "accent": "Beautifully simple.",
+    "intro": "Images, video, music, PDF and Office files. Drop them in, pick a format, done."
+  },
+  "trust": [
+    "Private by design",
+    "Free, no sign-up",
+    "No watermark"
+  ],
+  "drop": {
+    "title": "Drop your files here",
+    "release": "Let go to add them",
+    "text": "or choose them from your device. You can also paste.",
+    "choose": "Choose files",
+    "add": "Add files",
+    "local": "Files stay on your device. Nothing is uploaded.",
+    "server": "Office files are converted on our server and deleted right after.",
+    "limit": "Up to {size} per file"
+  },
+  "queue": {
+    "title": "Your files",
+    "to": "Convert to",
+    "allTo": "Convert all to",
+    "convert": "Convert",
+    "convertAll": "Convert {count} files",
+    "converting": "Converting",
+    "cancel": "Cancel",
+    "download": "Download",
+    "downloadAll": "Download all (ZIP)",
+    "clear": "Clear all",
+    "remove": "Remove",
+    "options": "Options",
+    "applyAll": "Use for all files",
+    "up": "Move up",
+    "down": "Move down",
+    "waiting": "Waiting",
+    "done": "Done",
+    "engine": "Loading the converter, first time only",
+    "smaller": "{percent}% smaller",
+    "same": "Already as small as it gets",
+    "combined": "All in one file",
+    "files": "{count} files",
+    "retry": "Try again",
+    "skipped": "These files can't be used here: {names}",
+    "ready": "Your files are ready"
+  },
+  "targets": {
+    "compress": "Make smaller",
+    "merge": "Merge into one PDF",
+    "split": "Take out pages",
+    "rotate": "Rotate pages"
+  },
+  "options": {
+    "quality": "Quality",
+    "size": "Largest size",
+    "width": "Width",
+    "height": "Height",
+    "keep": "Keep original",
+    "rotate": "Rotate",
+    "none": "None",
+    "grayscale": "Black and white",
+    "background": "Background",
+    "combine": "Put all pictures in one PDF",
+    "page": "Page size",
+    "fit": "Same as the picture",
+    "resolution": "Resolution",
+    "level": "Quality",
+    "high": "Best quality",
+    "medium": "Balanced",
+    "small": "Smallest file",
+    "mute": "Remove the sound",
+    "fps": "Frames per second",
+    "bitrate": "Sound quality",
+    "start": "Start (seconds)",
+    "end": "End (seconds)",
+    "pages": "Pages",
+    "pagesHint": "All, or e.g. 1-3, 5",
+    "separate": "One file per page",
+    "dpi": "Sharpness"
+  },
+  "errors": {
+    "damaged": "This file is damaged, or it isn't the type its name says.",
+    "noAudio": "This video has no sound.",
+    "memory": "This file is too big for your browser. Try a smaller size, or a computer.",
+    "protected": "This file has a password. Remove it first.",
+    "timeout": "This took too long. Try a smaller file.",
+    "network": "Can't connect. Check your internet and try again.",
+    "tooLarge": "This file is too large.",
+    "busy": "The server is busy. Try again in a moment.",
+    "limited": "Too many requests. Wait a minute, then try again.",
+    "pages": "Check the page numbers, e.g. 1-3, 5.",
+    "needTwo": "Add at least two PDFs to merge.",
+    "failed": "This file couldn't be converted. Check the options and try again."
+  },
+  "tools": {
+    "kicker": "All tools",
+    "title": "What do you want to convert?",
+    "text": "Pick a tool, or just drop a file above.",
+    "popular": "Popular",
+    "more": "More converters",
+    "name": "{from} to {to}"
+  },
+  "how": {
+    "kicker": "Three steps",
+    "title": "How it works",
+    "pair": "How to convert {from} to {to}",
+    "steps": [
+      {
+        "title": "Add your files",
+        "text": "Drop them in, paste them, or choose them from your phone or computer. Several at once is fine."
+      },
+      {
+        "title": "Pick the result",
+        "text": "Choose the format. Open Options to set the quality, size or pages."
+      },
+      {
+        "title": "Download",
+        "text": "Press Convert and save the file, or take everything as one ZIP."
+      }
+    ]
+  },
+  "features": {
+    "kicker": "Why SnapConvert",
+    "title": "Made to be quick and private",
+    "items": [
+      {
+        "title": "Your files stay yours",
+        "text": "Images, video, sound, PDF and data are converted by your own browser. They are never sent to us."
+      },
+      {
+        "title": "Many files at once",
+        "text": "Add a whole folder of photos, convert them together and get one ZIP."
+      },
+      {
+        "title": "Real control",
+        "text": "Set quality, size, resolution, sound quality, start and end, or page numbers."
+      },
+      {
+        "title": "Works everywhere",
+        "text": "Any modern browser on iPhone, Android, Mac, Windows or Linux. Nothing to install."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Good to know",
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Is SnapConvert free?",
+        "a": "Yes. There is no account, no watermark and no daily limit. Ads pay for the site."
+      },
+      {
+        "q": "Are my files uploaded?",
+        "a": "Images, video, audio, PDF tools and data files are converted in your browser and never leave your device. Only Office conversions, such as Word to PDF or PDF to Word, use our server. Those files are deleted right after the conversion."
+      },
+      {
+        "q": "How large can a file be?",
+        "a": "Up to 1 GB for video, 500 MB for audio, 200 MB for PDF, 100 MB for images and 25 MB for Office files. Very large videos also need a device with enough memory."
+      },
+      {
+        "q": "Why is the first video slower?",
+        "a": "Your browser first loads the video converter, about 10 MB. After that it is ready. Long videos take time, because your own device does the work."
+      },
+      {
+        "q": "Does it work on a phone?",
+        "a": "Yes. Choose files from your photos or files app and save the result the same way. A computer is faster for long videos."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "{from} to {to} Converter: Free Online",
+    "description": "Convert {from} to {to} online for free. Several files at once, no sign-up and no watermark. {about}",
+    "accent": "Free online converter",
+    "intro": "Turn {from} into {to} in seconds. Several files at once, no sign-up.",
+    "about": "{from} and {to} explained",
+    "howQ": "How do I convert {from} to {to}?",
+    "howA": "Add your {from} file above, check that {to} is selected, and press Convert. Then download the result.",
+    "whereQ": "Is my {from} file uploaded?",
+    "whereLocal": "No. Your own browser converts it, so the file never leaves your device.",
+    "whereServer": "Yes, this conversion needs a full office program, so it runs on our server. Your file is deleted right after the conversion, and nobody looks at it.",
+    "manyQ": "Can I convert several {from} files at once?",
+    "manyA": "Yes. Add as many as you like, convert them together, and download them one by one or as a ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Image converter",
+      "metaTitle": "Image Converter: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Convert images between JPG, PNG, WebP, AVIF, HEIC, GIF, SVG, TIFF, BMP and ICO. Free, private and in your browser.",
+      "title": "Image Converter",
+      "intro": "Change photos and pictures into any format, or make them smaller. Everything happens on your device."
+    },
+    "video": {
+      "name": "Video converter",
+      "metaTitle": "Video Converter: MP4, MOV, WebM, MKV, GIF",
+      "description": "Convert videos to MP4, MOV, WebM, MKV, AVI or GIF online. Trim, resize or remove the sound. Free and private.",
+      "title": "Video Converter",
+      "intro": "Make videos that play everywhere. Trim them, change the resolution or turn them into a GIF."
+    },
+    "audio": {
+      "name": "Audio converter",
+      "metaTitle": "Audio Converter: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Convert music and recordings to MP3, WAV, M4A, OGG, FLAC and more, or take the sound out of a video. Free and private.",
+      "title": "Audio Converter",
+      "intro": "Convert songs, voice messages and recordings, or save the sound of a video."
+    },
+    "pdf": {
+      "name": "PDF tools",
+      "metaTitle": "Free PDF Tools: Merge, Split, Compress, Convert",
+      "description": "Merge, split, compress, rotate and convert PDF files online for free. No sign-up and no watermark.",
+      "title": "PDF Tools",
+      "intro": "Merge, split, shrink, rotate or convert PDF files. No watermark is added."
+    },
+    "document": {
+      "name": "Document converter",
+      "metaTitle": "Document Converter: Word, Excel, PowerPoint to PDF",
+      "description": "Convert Word, Excel, PowerPoint, OpenDocument and text files to PDF and back. Free, and your files are deleted right away.",
+      "title": "Document Converter",
+      "intro": "Turn Word, Excel and PowerPoint files into PDF, or into another office format."
+    },
+    "data": {
+      "name": "Data converter",
+      "metaTitle": "Data Converter: CSV, JSON, XML, YAML",
+      "description": "Convert between CSV, JSON, XML, YAML and TSV in your browser. Free and private, your data is never uploaded.",
+      "title": "Data Converter",
+      "intro": "Move tables and settings between CSV, JSON, XML and YAML. Your data stays on your device."
+    },
+    "compress-image": {
+      "name": "Compress image",
+      "metaTitle": "Compress Image: Make JPG and PNG Smaller",
+      "description": "Make JPG, PNG, WebP and AVIF images smaller online. Choose the quality and see how much you save. Free and private.",
+      "title": "Compress Image",
+      "intro": "Make photos smaller for email, forms and websites. You choose how much."
+    },
+    "resize-image": {
+      "name": "Resize image",
+      "metaTitle": "Resize Image Online: Change Photo Size Free",
+      "description": "Change the width and height of JPG, PNG, WebP and AVIF images online. Many photos at once, free and private.",
+      "title": "Resize Image",
+      "intro": "Set the largest width or height in pixels. The shape of the picture stays the same."
+    },
+    "compress-video": {
+      "name": "Compress video",
+      "metaTitle": "Compress Video: Make MP4 Smaller Online",
+      "description": "Make MP4, MOV, WebM, MKV and AVI videos smaller for chat and email. Free, private and without a watermark.",
+      "title": "Compress Video",
+      "intro": "Make a video small enough to send. Pick a lower resolution to save even more."
+    },
+    "merge-pdf": {
+      "name": "Merge PDF",
+      "metaTitle": "Merge PDF: Combine PDF Files Free",
+      "description": "Combine several PDF files into one, in the order you choose. Free, no sign-up, and your files stay on your device.",
+      "title": "Merge PDF",
+      "intro": "Add your PDFs, put them in order and save them as one file."
+    },
+    "split-pdf": {
+      "name": "Split PDF",
+      "metaTitle": "Split PDF: Take Out Pages Free",
+      "description": "Take pages out of a PDF, or save every page as its own file. Free, no sign-up, and your files stay on your device.",
+      "title": "Split PDF",
+      "intro": "Keep only the pages you need, or save each page as its own file."
+    },
+    "compress-pdf": {
+      "name": "Compress PDF",
+      "metaTitle": "Compress PDF: Reduce PDF File Size Free",
+      "description": "Make a PDF smaller for email and forms. The text stays sharp and searchable. Free and private.",
+      "title": "Compress PDF",
+      "intro": "Shrinks the pictures inside the PDF. The text stays sharp."
+    },
+    "rotate-pdf": {
+      "name": "Rotate PDF",
+      "metaTitle": "Rotate PDF Pages Online Free",
+      "description": "Turn all pages of a PDF, or only some, and save it. Free, no sign-up, and your files stay on your device.",
+      "title": "Rotate PDF",
+      "intro": "Turn sideways pages the right way up, all of them or only some."
+    }
+  },
+  "facts": {
+    "jpg": "JPG is the photo format that opens on every phone, computer and website.",
+    "png": "PNG keeps every detail and see-through areas, so it suits logos and screenshots.",
+    "webp": "WebP makes web images smaller, but some older apps can't open it.",
+    "avif": "AVIF is a new format with very small files that many apps can't open yet.",
+    "heic": "HEIC is how iPhones save photos. Many Windows and Android apps can't open it.",
+    "gif": "GIF plays short, silent animations almost anywhere.",
+    "svg": "SVG is a drawing made of shapes, sharp at any size, that many apps can't open.",
+    "tiff": "TIFF is used for scans and printing, and its files are very large.",
+    "ico": "ICO is the format for website and Windows icons.",
+    "mp4": "MP4 plays on nearly every phone, TV, computer and social app.",
+    "mov": "MOV is what iPhones and Macs record, and some other devices can't play it.",
+    "mkv": "MKV is common for films, but many TVs, phones and editors don't open it.",
+    "webm": "WebM is a small video format made for websites.",
+    "avi": "AVI is an old Windows video format with large files.",
+    "mp3": "MP3 plays on every device and keeps files small.",
+    "wav": "WAV is uncompressed sound for editing, so its files are large.",
+    "m4a": "M4A is the sound format of iPhones and Apple Music.",
+    "ogg": "OGG is an open sound format used by games and chat apps.",
+    "flac": "FLAC keeps the full sound quality in a large file.",
+    "m4r": "M4R is the iPhone ringtone format, at most 30 seconds long.",
+    "pdf": "PDF looks the same on every device and is easy to print and share.",
+    "docx": "Word files are easy to edit, but can look different on another device.",
+    "xlsx": "Excel files hold tables, formulas and charts.",
+    "pptx": "PowerPoint files hold slides for presentations.",
+    "txt": "TXT is plain text without any formatting.",
+    "odt": "ODT is the document format of LibreOffice and OpenOffice.",
+    "csv": "CSV is a simple table that Excel, Google Sheets and databases can read.",
+    "json": "JSON is the data format that apps and websites exchange.",
+    "xml": "XML is a structured data format used by many older systems.",
+    "yaml": "YAML is an easy-to-read format for settings.",
+    "md": "Markdown is plain text with simple signs for headings and lists.",
+    "html": "HTML is the language of web pages."
+  },
+  "footer": {
+    "about": "Convert images, video, audio, PDF and Office files, privately and for free.",
+    "notice": "Only convert files you own or are allowed to use.",
+    "legal": "Legal and help",
+    "terms": "Terms of service",
+    "privacy": "Privacy policy",
+    "dmca": "DMCA",
+    "contact": "Contact"
+  },
+  "nav": {
+    "home": "Home",
+    "language": "Language",
+    "theme": "Switch between light and dark",
+    "skip": "Skip to content",
+    "close": "Close"
+  },
+  "feedback": {
+    "button": "Feedback",
+    "title": "Send us feedback",
+    "text": "Found a problem or have an idea? Tell us.",
+    "problem": "Problem",
+    "idea": "Idea",
+    "praise": "I like it",
+    "message": "Your message",
+    "placeholder": "What happened, or what would you like?",
+    "contact": "Email or Telegram (optional)",
+    "contactHint": "Only if you want a reply",
+    "send": "Send",
+    "sending": "Sending",
+    "sent": "Thank you!",
+    "sentText": "Your message was sent to our team.",
+    "empty": "Write a message first.",
+    "failed": "Your message couldn't be sent. Try again in a moment."
+  },
+  "ad": "Advertisement"
+}

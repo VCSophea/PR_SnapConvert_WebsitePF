@@ -1,0 +1,81 @@
+# Local:       docker compose up --build
+# Production:  docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+# Settings come from .env (copy .env.example).
+name: snapfetch
+
+# Without a limit, logs slowly fill the disk.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: 10m
+    max-file: "3"
+
+services:
+  redis:
+    image: redis:8-alpine
+    container_name: snapfetch-redis
+    # A cache, plus the usage totals: saved to disk so a restart doesn't lose today's numbers.
+    command: redis-server --save 300 1 --appendonly no --maxmemory 256mb --maxmemory-policy volatile-lru
+    restart: unless-stopped
+    logging: *logging
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  backend:
+    image: snapfetch-backend
+    container_name: snapfetch-backend
+    build:
+      context: ./backend
+      target: production
+      args:
+        REFRESH: ${BACKEND_REFRESH:-}
+    restart: unless-stopped
+    logging: *logging
+    init: true
+    environment:
+      REDIS_URL: ${REDIS_URL:-redis://redis:6379/0}
+      WEB_CONCURRENCY: ${WEB_CONCURRENCY:-2}
+      FRONTEND_ORIGINS: ${SITE_URL:-http://localhost:3000}
+      TRUSTED_PROXY_HOPS: 0
+      RATE_LIMIT_EXTRACT: ${RATE_LIMIT_EXTRACT:-15}
+      RATE_LIMIT_DOWNLOAD: ${RATE_LIMIT_DOWNLOAD:-90}
+      COOKIES_FILE: ${COOKIES_FILE:-}
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:-}
+      TELEGRAM_THREAD_ID: ${TELEGRAM_THREAD_ID:-}
+      NOTIFY_DOWNLOADS: ${NOTIFY_DOWNLOADS:-true}
+      NOTIFY_ERRORS: ${NOTIFY_ERRORS:-true}
+      SPAM_STRIKES: ${SPAM_STRIKES:-20}
+      USAGE_REPORT_HOUR: ${USAGE_REPORT_HOUR:-1}
+    volumes:
+      - ./secrets:/secrets:ro
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  frontend:
+    image: snapfetch-frontend
+    container_name: snapfetch-frontend
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:${BACKEND_PORT:-8000}
+        NEXT_PUBLIC_SITE_URL: ${SITE_URL:-http://localhost:3000}
+        NEXT_PUBLIC_CONTACT_EMAIL: ${CONTACT_EMAIL:-contact@example.com}
+        NEXT_PUBLIC_SHOW_AD_PLACEHOLDERS: ${SHOW_AD_PLACEHOLDERS:-false}
+        NEXT_PUBLIC_ADSENSE_CLIENT: ${ADSENSE_CLIENT:-}
+        NEXT_PUBLIC_GOOGLE_VERIFICATION: ${GOOGLE_VERIFICATION:-}
+    restart: unless-stopped
+    logging: *logging
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-3000}:3000"
+
+volumes:
+  redis_data:

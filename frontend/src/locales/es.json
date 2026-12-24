@@ -1,0 +1,464 @@
+{
+  "meta": {
+    "title": "Descargar videos de YouTube, TikTok, Facebook e Instagram",
+    "description": "Descarga gratis videos de TikTok sin marca de agua, Facebook, Instagram y YouTube. Pega el enlace y guárdalo en MP4, MP3 o foto. Sin registro."
+  },
+  "nav": {
+    "home": "Inicio",
+    "platforms": "Plataformas",
+    "language": "Idioma",
+    "theme": "Cambiar entre claro y oscuro",
+    "skip": "Ir al contenido",
+    "close": "Cerrar"
+  },
+  "hero": {
+    "badge": "Un solo descargador para todo",
+    "title": "Descarga de redes sociales",
+    "accent": "Videos y fotos al instante",
+    "intro": "Gratis, rápido y sin marca de agua. Funciona con {platforms}."
+  },
+  "form": {
+    "label": "Enlace de la publicación",
+    "placeholder": "Pega aquí el enlace…",
+    "placeholderFor": "Pega aquí tu enlace de {name}…",
+    "paste": "Pegar",
+    "clear": "Borrar",
+    "download": "Descargar",
+    "loading": "Buscando",
+    "supports": "Compatible con",
+    "note": "Gratis · Sin registro · No guardamos ningún archivo"
+  },
+  "errors": {
+    "empty": "Primero pega el enlace de una publicación.",
+    "clipboardEmpty": "El portapapeles está vacío. Copia primero el enlace de la publicación.",
+    "clipboardBlocked": "Tu navegador bloqueó el portapapeles. Mantén pulsado el cuadro para pegar.",
+    "unsupported": "Pega el enlace de una publicación de {anyPlatform}.",
+    "private": "Esta publicación es privada o requiere iniciar sesión, así que no se puede descargar.",
+    "notFound": "La publicación se eliminó, no está disponible en nuestra región o el enlace es incorrecto.",
+    "noMedia": "No hay ningún video ni foto para descargar en esta publicación.",
+    "limited": "Demasiadas solicitudes. Espera un minuto y vuelve a intentarlo.",
+    "retry": "Ahora no pudimos leer esta publicación. Inténtalo de nuevo en un momento.",
+    "blocked": "Este sitio está bloqueando nuestro servidor ahora mismo. Los demás siguen funcionando.",
+    "network": "No pudimos conectar con el servidor. Revisa tu conexión y vuelve a intentarlo."
+  },
+  "feedback": {
+    "button": "Comentarios",
+    "title": "Envíanos tus comentarios",
+    "text": "¿Has encontrado un problema o tienes una idea? Cuéntanoslo.",
+    "problem": "Problema",
+    "idea": "Idea",
+    "praise": "Me gusta",
+    "message": "Tu mensaje",
+    "placeholder": "¿Qué ha pasado o qué te gustaría?",
+    "contact": "Correo o Telegram (opcional)",
+    "contactHint": "Solo si quieres una respuesta",
+    "send": "Enviar",
+    "sending": "Enviando",
+    "sent": "¡Gracias!",
+    "sentText": "Tu mensaje se ha enviado a nuestro equipo.",
+    "empty": "Escribe primero un mensaje.",
+    "failed": "No se pudo enviar tu mensaje. Inténtalo de nuevo en un momento."
+  },
+  "result": {
+    "title": "Tu descarga está lista",
+    "another": "Descargar otro enlace",
+    "starting": "Iniciando",
+    "video": "Video",
+    "photo": "Foto",
+    "audio": "Audio",
+    "noWatermark": "Sin marca de agua",
+    "withWatermark": "Con marca de agua",
+    "noSound": "El original no tiene sonido",
+    "best": "Recomendado",
+    "more": "Más opciones",
+    "cover": "Imagen de portada",
+    "allFiles": "Todos los archivos",
+    "original": "Calidad original",
+    "withoutSound": "Sin sonido",
+    "copyCaption": "Copiar texto",
+    "copied": "Copiado"
+  },
+  "how": {
+    "kicker": "Fácil de usar",
+    "title": "Cómo funciona",
+    "titleFor": "Cómo descargar de {name}",
+    "text": "Del enlace al archivo en tres pasos.",
+    "copy": {
+      "title": "Copia el enlace",
+      "text": "Abre la publicación en su app, toca Compartir y luego Copiar enlace."
+    },
+    "paste": {
+      "title": "Pégalo aquí",
+      "text": "Toca Pegar y la búsqueda empieza sola. También sirven enlaces cortos como youtu.be, fb.watch y pin.it."
+    },
+    "save": {
+      "title": "Guarda el archivo",
+      "text": "Elige la calidad del video, una foto o el MP3. Se guarda en tu carpeta de Descargas."
+    }
+  },
+  "features": {
+    "kicker": "Pensado para el día a día",
+    "title": "¿Por qué SnapFetch?",
+    "text": "Lo que necesitas para guardar una publicación, sin distracciones.",
+    "items": [
+      {
+        "title": "Sin marca de agua",
+        "text": "Los videos de TikTok vienen del archivo original, sin el logo encima."
+      },
+      {
+        "title": "Gratis y sin cuenta",
+        "text": "Nada que instalar, sin registro y sin límite diario."
+      },
+      {
+        "title": "HD cuando existe",
+        "text": "Elige hasta 4K para más detalle, o un tamaño menor para ahorrar datos."
+      },
+      {
+        "title": "En todos tus dispositivos",
+        "text": "Cualquier navegador moderno en iPhone, Android, Mac o PC."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Conviene saber",
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿SnapFetch es gratis?",
+        "a": "Sí. No hay cuenta, ni app que instalar, ni límite diario. Los anuncios pagan los servidores. Hay un límite de solicitudes por minuto para que los bots no ralenticen el sitio."
+      },
+      {
+        "q": "¿Qué enlaces y formatos funcionan?",
+        "a": "Publicaciones públicas de {platforms}. Los videos se guardan en MP4, el sonido en MP3 y las fotos como imagen."
+      },
+      {
+        "q": "¿Guardan copias de los videos?",
+        "a": "No. Los archivos pasan de la plataforma a tu dispositivo a través de nuestro servidor mientras descargas, y no se guardan aquí."
+      },
+      {
+        "q": "¿Funciona en mi teléfono?",
+        "a": "Sí, en cualquier navegador moderno. En iPhone, Safari deja el archivo en la app Archivos, en Descargas. En Android va a la carpeta Descargas."
+      },
+      {
+        "q": "¿Es legal descargar estos videos?",
+        "a": "Descargar tus propias publicaciones, o las que tienes permiso de usar, no es problema. Casi todas las demás están protegidas por derechos de autor y por las condiciones de cada plataforma, así que pregunta al creador antes de reutilizar algo."
+      }
+    ]
+  },
+  "more": {
+    "title": "Más descargadores",
+    "link": "Descargador de {name}"
+  },
+  "footer": {
+    "about": "Guarda videos, fotos y sonidos públicos de las redes sociales que usas.",
+    "legal": "Legal y ayuda",
+    "terms": "Condiciones del servicio",
+    "privacy": "Política de privacidad",
+    "dmca": "DMCA",
+    "contact": "Contacto",
+    "notice": "No alojamos ningún contenido. Descarga solo publicaciones tuyas o que tengas permiso de usar. Sin relación con {anyPlatform}."
+  },
+  "ad": "Publicidad",
+  "platforms": {
+    "tiktok": {
+      "metaTitle": "Descargar videos de TikTok sin marca de agua",
+      "description": "Descarga videos de TikTok sin marca de agua en HD, guarda las fotos de un carrusel o solo el sonido en MP3. Gratis, sin app y sin registro.",
+      "title": "Descargar videos de TikTok",
+      "accent": "Sin marca de agua",
+      "intro": "Pega un enlace de TikTok para guardar el video limpio, las fotos de un carrusel o el sonido en MP3.",
+      "copy": "En TikTok, toca Compartir en el video y luego Copiar enlace. En la computadora, copia la barra de direcciones.",
+      "faqs": [
+        {
+          "q": "¿De verdad desaparece la marca de agua?",
+          "a": "Sí. Usamos el archivo original que reproduce TikTok, que no lleva logo. Si solo existe una copia con marca de agua, el botón lo indica antes de descargar."
+        },
+        {
+          "q": "¿Por qué la calidad más alta no se reproduce en mi computadora?",
+          "a": "TikTok suele guardar los tamaños más grandes en H.265, que algunos reproductores antiguos no abren. Los archivos marcados como H.265 funcionan en VLC, o puedes elegir la versión sin esa marca."
+        },
+        {
+          "q": "¿Puedo descargar carruseles de fotos de TikTok?",
+          "a": "Sí. Pega el enlace del carrusel y cada foto tendrá su propio botón de descarga."
+        },
+        {
+          "q": "¿Puedo guardar videos de una cuenta privada?",
+          "a": "No. Solo se pueden descargar publicaciones que cualquiera puede ver sin iniciar sesión."
+        }
+      ]
+    },
+    "facebook": {
+      "metaTitle": "Descargar videos de Facebook y Reels en HD",
+      "description": "Descarga videos y Reels públicos de Facebook en HD o SD, o guarda el audio en MP3. Funciona con enlaces fb.watch. Gratis y sin registro.",
+      "title": "Descargar videos de Facebook",
+      "accent": "Reels, videos y fotos",
+      "intro": "Pega el enlace de un video, Reel o publicación con fotos pública de Facebook y elige qué guardar.",
+      "copy": "Toca Compartir debajo del video o Reel y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Por qué dice que hay que iniciar sesión?",
+          "a": "El video se compartió con amigos o un grupo, no con todo el mundo. Solo se pueden descargar videos configurados como públicos."
+        },
+        {
+          "q": "¿Por qué tarda en empezar la descarga en HD?",
+          "a": "Facebook suele guardar la imagen HD y el sonido en dos archivos. Los unimos mientras descargas, por eso el navegador no puede mostrar el tamaño total."
+        },
+        {
+          "q": "¿Puedo descargar fotos de Facebook?",
+          "a": "Sí. Pega el enlace de una foto o publicación pública. Si tiene varias fotos, puedes guardarlas todas en un archivo ZIP."
+        }
+      ]
+    },
+    "instagram": {
+      "metaTitle": "Descargar de Instagram: Reels, videos y fotos",
+      "description": "Descarga Reels, videos, fotos y carruseles de Instagram en alta calidad. Gratis, en tu navegador y sin iniciar sesión en Instagram.",
+      "title": "Descargador de Instagram",
+      "accent": "Reels, videos y fotos",
+      "intro": "Pega el enlace de un Reel, publicación o carrusel público y guarda todas sus fotos y videos.",
+      "copy": "Toca el icono de compartir en la publicación o Reel y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Tengo que iniciar sesión en Instagram?",
+          "a": "No, y nunca pedimos tu contraseña. Si un sitio como este te pide tu cuenta de Instagram, ciérralo."
+        },
+        {
+          "q": "¿Puedo descargar Stories?",
+          "a": "A veces. Instagram limita quién puede ver las Stories, así que ni siquiera las públicas están siempre a nuestro alcance."
+        },
+        {
+          "q": "¿Puedo descargar de una cuenta privada?",
+          "a": "No, aunque sigas esa cuenta. Solo vemos lo que es público."
+        },
+        {
+          "q": "¿Se avisa al dueño de la cuenta?",
+          "a": "Instagram no avisa cuando una publicación pública se descarga así. Si piensas reutilizar su trabajo, pídele permiso antes."
+        }
+      ]
+    },
+    "pinterest": {
+      "metaTitle": "Descargar videos e imágenes de Pinterest",
+      "description": "Descarga videos de Pinterest en MP4 y pines como imagen a tamaño completo. Funciona con enlaces cortos pin.it. Gratis y sin registro.",
+      "title": "Descargador de Pinterest",
+      "accent": "Videos e imágenes",
+      "intro": "Pega un pin para guardar su video en MP4 o su imagen en el mayor tamaño que tenga Pinterest.",
+      "copy": "Abre el pin, toca el icono de compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Qué tamaño tienen las imágenes?",
+          "a": "Ofrecemos la imagen original siempre que Pinterest la conserve, no la vista previa pequeña del inicio."
+        },
+        {
+          "q": "¿Puedo descargar un tablero completo?",
+          "a": "No. Pega un pin a la vez."
+        },
+        {
+          "q": "¿Puedo usar las imágenes en mi trabajo?",
+          "a": "No sin permiso. Los pines suelen pertenecer al fotógrafo o diseñador que los creó, así que revisa el enlace de origen del pin."
+        }
+      ]
+    },
+    "youtube": {
+      "metaTitle": "Descargar videos de YouTube: MP4, Shorts y MP3",
+      "description": "Pega un video o Short de YouTube, elige la calidad de 144p a 4K o guarda solo el sonido en MP3. Gratis y sin registro.",
+      "title": "Descargar videos de YouTube",
+      "accent": "Videos, Shorts y MP3",
+      "intro": "Pega un video o Short de YouTube, elige la calidad de 144p a 4K o guarda solo el sonido en MP3.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Qué calidad debo elegir?",
+          "a": "1080p o menos funciona en casi cualquier teléfono y computadora. Los archivos 2K y 4K pesan mucho más y usan el formato VP9, así que los equipos antiguos pueden necesitar un reproductor como VLC."
+        },
+        {
+          "q": "¿Puedo descargar solo el sonido?",
+          "a": "Sí. Elige MP3, que funciona en todas partes, o M4A para conservar el sonido original sin convertirlo."
+        }
+      ]
+    },
+    "x": {
+      "metaTitle": "Descargar videos de Twitter (X): videos, GIF y fotos",
+      "description": "Pega el enlace de una publicación de X (Twitter) y guarda sus videos, GIF o fotos a tamaño completo. Gratis y sin registro.",
+      "title": "Descargar videos de X (Twitter)",
+      "accent": "Videos, GIF y fotos",
+      "intro": "Pega el enlace de una publicación de X (Twitter) y guarda sus videos, GIF o fotos a tamaño completo.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Por qué un GIF se guarda como MP4?",
+          "a": "X convierte cada GIF en un video corto sin sonido. Guardamos ese archivo original, más nítido y ligero que un GIF real."
+        }
+      ]
+    },
+    "threads": {
+      "metaTitle": "Descargador de Threads: Videos y fotos",
+      "description": "Pega el enlace de una publicación pública de Threads y guarda todos sus videos y fotos. Gratis y sin registro.",
+      "title": "Descargador de Threads",
+      "accent": "Videos y fotos",
+      "intro": "Pega el enlace de una publicación pública de Threads y guarda todos sus videos y fotos.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Puedo guardar todas las fotos a la vez?",
+          "a": "Sí. Si la publicación tiene varias fotos o videos, un solo botón los guarda juntos en un archivo ZIP."
+        }
+      ]
+    },
+    "linkedin": {
+      "metaTitle": "Descargador de LinkedIn: Videos y fotos",
+      "description": "Pega el enlace de una publicación pública de LinkedIn y guarda el video o las fotos, o el sonido en MP3. Gratis y sin registro.",
+      "title": "Descargador de LinkedIn",
+      "accent": "Videos y fotos",
+      "intro": "Pega el enlace de una publicación pública de LinkedIn y guarda el video o las fotos, o el sonido en MP3.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Por qué no se abren algunas publicaciones?",
+          "a": "LinkedIn muestra muchas publicaciones solo a miembros con sesión iniciada. Solo podemos descargar las que cualquiera puede ver."
+        }
+      ]
+    },
+    "twitch": {
+      "metaTitle": "Descargador de Twitch: Clips en HD",
+      "description": "Pega el enlace de un clip de Twitch y guárdalo hasta en 1080p, o conserva el sonido en MP3. Gratis y sin registro.",
+      "title": "Descargador de Twitch",
+      "accent": "Clips en HD",
+      "intro": "Pega el enlace de un clip de Twitch y guárdalo hasta en 1080p, o conserva el sonido en MP3.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Puedo descargar transmisiones completas?",
+          "a": "No, solo clips. Crea un clip del momento que quieras y pega aquí su enlace."
+        }
+      ]
+    },
+    "dailymotion": {
+      "metaTitle": "Descargador de Dailymotion: Videos en HD y MP3",
+      "description": "Pega un enlace de Dailymotion y guarda el video en la calidad que quieras, o en MP3. Gratis y sin registro.",
+      "title": "Descargador de Dailymotion",
+      "accent": "Videos en HD y MP3",
+      "intro": "Pega un enlace de Dailymotion y guarda el video en la calidad que quieras, o en MP3.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Por qué el navegador no muestra el tamaño total?",
+          "a": "Dailymotion envía los videos en partes pequeñas. Las unimos mientras descargas, así que el tamaño final solo se conoce al terminar."
+        }
+      ]
+    },
+    "snapchat": {
+      "metaTitle": "Descargador de Snapchat: Videos de Spotlight",
+      "description": "Pega el enlace de un video de Snapchat Spotlight y guárdalo, o conserva el sonido en MP3. Gratis y sin registro.",
+      "title": "Descargador de Snapchat",
+      "accent": "Videos de Spotlight",
+      "intro": "Pega el enlace de un video de Snapchat Spotlight y guárdalo, o conserva el sonido en MP3.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Puedo guardar Snaps o historias privadas?",
+          "a": "No, solo videos públicos de Spotlight. Los Snaps entre amigos son privados y no podemos verlos."
+        }
+      ]
+    },
+    "reddit": {
+      "metaTitle": "Descargador de Reddit: Videos, GIF y galerías",
+      "description": "Pega el enlace de una publicación de Reddit y guarda su video con sonido o todas sus fotos. Gratis y sin registro.",
+      "title": "Descargador de Reddit",
+      "accent": "Videos, GIF y galerías",
+      "intro": "Pega el enlace de una publicación de Reddit y guarda su video con sonido o todas sus fotos.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿El video conserva el sonido?",
+          "a": "Sí. Reddit guarda la imagen y el sonido en archivos separados, y los unimos mientras descargas."
+        }
+      ]
+    },
+    "vimeo": {
+      "metaTitle": "Descargador de Vimeo: Videos en HD y MP3",
+      "description": "Pega un enlace de Vimeo y guarda el video en la calidad que quieras, o en MP3. Gratis y sin registro.",
+      "title": "Descargador de Vimeo",
+      "accent": "Videos en HD y MP3",
+      "intro": "Pega un enlace de Vimeo y guarda el video en la calidad que quieras, o en MP3.",
+      "copy": "Abre la publicación en su app, toca Compartir y luego Copiar enlace.",
+      "faqs": [
+        {
+          "q": "¿Por qué algunos videos aparecen como privados?",
+          "a": "El dueño puede poner una contraseña o limitar dónde se reproduce el video. Esos videos no se pueden descargar aquí."
+        }
+      ]
+    }
+  },
+  "tools": {
+    "youtube-mp3": {
+      "name": "YouTube a MP3",
+      "metaTitle": "Convertidor de YouTube a MP3 gratis (YT a MP3)",
+      "description": "Convierte un video o Short de YouTube a MP3 en línea. Pega el enlace y guarda el sonido en MP3 o M4A. Gratis, sin app y sin registro.",
+      "title": "YouTube a MP3",
+      "accent": "Convertidor gratis",
+      "intro": "Pega un enlace de YouTube y guarda solo el sonido en MP3, o en M4A con su calidad original.",
+      "faqs": [
+        {
+          "q": "¿Qué significa YTMP3?",
+          "a": "Es la abreviatura de YouTube a MP3: guardar el sonido de un video como archivo MP3. Pega el enlace aquí y elige MP3. No tenemos relación con otros sitios que usan ese nombre."
+        },
+        {
+          "q": "¿Elijo MP3 o M4A?",
+          "a": "MP3 se reproduce en cualquier teléfono, computadora o auto. M4A conserva el sonido original sin convertirlo."
+        }
+      ]
+    },
+    "youtube-shorts": {
+      "name": "Descargar YouTube Shorts",
+      "metaTitle": "Descargar YouTube Shorts en HD",
+      "description": "Descarga YouTube Shorts en MP4 HD o guarda solo el sonido en MP3. Pega el enlace del Short. Gratis, sin app y sin registro.",
+      "title": "Descargar YouTube Shorts",
+      "accent": "En calidad HD",
+      "intro": "Pega el enlace de un Short de YouTube y guarda el video vertical en MP4, o solo su sonido en MP3.",
+      "faqs": [
+        {
+          "q": "¿Cómo copio el enlace de un Short?",
+          "a": "Abre el Short en la app de YouTube, toca Compartir y luego Copiar enlace. En una computadora, copia la barra de direcciones."
+        },
+        {
+          "q": "¿El Short guardado tiene sonido?",
+          "a": "Sí. YouTube suele guardar imagen y sonido por separado, y los unimos mientras descargas."
+        }
+      ]
+    },
+    "tiktok-mp3": {
+      "name": "TikTok a MP3",
+      "metaTitle": "TikTok a MP3: descargar sonidos de TikTok",
+      "description": "Guarda el sonido de un video de TikTok en MP3. Pega el enlace y descarga la música o la voz. Gratis, sin app y sin registro.",
+      "title": "TikTok a MP3",
+      "accent": "Descargar sonidos",
+      "intro": "Pega un enlace de TikTok y guarda solo la música o la voz como archivo MP3.",
+      "faqs": [
+        {
+          "q": "¿Puedo sacar la música de un carrusel de fotos?",
+          "a": "Sí. Pega el enlace del carrusel y elige MP3 en la parte de audio."
+        },
+        {
+          "q": "¿Puedo usar el MP3 en mis videos?",
+          "a": "Solo si tienes permiso. Las canciones y voces suelen tener dueño, así que pide permiso o elige música que puedas usar."
+        }
+      ]
+    },
+    "instagram-reels": {
+      "name": "Descargar Reels de Instagram",
+      "metaTitle": "Descargar Reels de Instagram en HD",
+      "description": "Descarga Reels públicos de Instagram en MP4 HD o guarda el sonido en MP3. Pega el enlace. Gratis, sin iniciar sesión en Instagram.",
+      "title": "Descargar Reels de Instagram",
+      "accent": "En calidad HD",
+      "intro": "Pega el enlace de un Reel público y guarda el video en MP4, o solo su sonido en MP3.",
+      "faqs": [
+        {
+          "q": "¿Cómo copio el enlace de un Reel?",
+          "a": "Abre el Reel, toca el icono de compartir y luego Copiar enlace. En una computadora, copia la barra de direcciones."
+        },
+        {
+          "q": "¿Puedo guardar solo el sonido de un Reel?",
+          "a": "Sí. Elige MP3 en la parte de audio."
+        }
+      ]
+    }
+  }
+}

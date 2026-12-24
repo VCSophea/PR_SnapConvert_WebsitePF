@@ -1,0 +1,464 @@
+{
+  "meta": {
+    "title": "YouTube、TikTok、Facebook 和 Instagram 视频下载器",
+    "description": "免费下载无水印 TikTok 视频，以及 Facebook、Instagram 和 YouTube 内容。粘贴链接即可保存为 MP4、MP3 或图片，无需注册。"
+  },
+  "nav": {
+    "home": "首页",
+    "platforms": "平台",
+    "language": "语言",
+    "theme": "切换浅色和深色模式",
+    "skip": "跳到正文",
+    "close": "关闭"
+  },
+  "hero": {
+    "badge": "一站式媒体下载工具",
+    "title": "下载社交媒体内容",
+    "accent": "视频和图片，即刻保存",
+    "intro": "免费、快速、无水印。支持 {platforms}。"
+  },
+  "form": {
+    "label": "帖子链接",
+    "placeholder": "在此粘贴帖子链接…",
+    "placeholderFor": "在此粘贴 {name} 链接…",
+    "paste": "粘贴",
+    "clear": "清除",
+    "download": "下载",
+    "loading": "正在获取",
+    "supports": "支持",
+    "note": "免费 · 无需注册 · 我们不保存任何文件"
+  },
+  "errors": {
+    "empty": "请先粘贴帖子链接。",
+    "clipboardEmpty": "剪贴板是空的，请先复制帖子链接。",
+    "clipboardBlocked": "浏览器阻止了读取剪贴板，请长按输入框进行粘贴。",
+    "unsupported": "请粘贴 {anyPlatform} 的单个帖子链接。",
+    "private": "该帖子是私密的或需要登录，因此无法下载。",
+    "notFound": "该帖子已删除、在我们所在地区不可用，或链接有误。",
+    "noMedia": "该帖子中没有可下载的视频或图片。",
+    "limited": "请求过于频繁，请等待一分钟后重试。",
+    "retry": "暂时无法读取该帖子，请稍后重试。",
+    "blocked": "该网站目前屏蔽了我们的服务器。其他网站仍可正常使用。",
+    "network": "无法连接服务器，请检查网络后重试。"
+  },
+  "feedback": {
+    "button": "反馈",
+    "title": "给我们反馈",
+    "text": "遇到问题或有好想法？告诉我们。",
+    "problem": "问题",
+    "idea": "想法",
+    "praise": "我喜欢",
+    "message": "你的留言",
+    "placeholder": "发生了什么，或者你想要什么？",
+    "contact": "邮箱或 Telegram（选填）",
+    "contactHint": "需要回复时再填写",
+    "send": "发送",
+    "sending": "正在发送",
+    "sent": "谢谢！",
+    "sentText": "你的留言已发送给我们的团队。",
+    "empty": "请先填写留言。",
+    "failed": "留言发送失败，请稍后再试。"
+  },
+  "result": {
+    "title": "文件已准备好",
+    "another": "下载其他链接",
+    "starting": "正在开始",
+    "video": "视频",
+    "photo": "图片",
+    "audio": "音频",
+    "noWatermark": "无水印",
+    "withWatermark": "有水印",
+    "noSound": "原视频无声音",
+    "best": "推荐",
+    "more": "更多选项",
+    "cover": "封面图",
+    "allFiles": "全部文件",
+    "original": "原始音质",
+    "withoutSound": "无声音",
+    "copyCaption": "复制文案",
+    "copied": "已复制"
+  },
+  "how": {
+    "kicker": "简单易用",
+    "title": "使用方法",
+    "titleFor": "如何从 {name} 下载",
+    "text": "从链接到文件，只需三步。",
+    "copy": {
+      "title": "复制链接",
+      "text": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。"
+    },
+    "paste": {
+      "title": "粘贴到这里",
+      "text": "点击“粘贴”，系统会自动开始查找。youtu.be、fb.watch 和 pin.it 等短链接同样可用。"
+    },
+    "save": {
+      "title": "保存文件",
+      "text": "选择视频画质、图片或 MP3，文件会保存到“下载”文件夹。"
+    }
+  },
+  "features": {
+    "kicker": "为日常使用而设计",
+    "title": "为什么选择 SnapFetch？",
+    "text": "保存帖子所需的功能都有，没有多余的干扰。",
+    "items": [
+      {
+        "title": "无水印",
+        "text": "TikTok 视频取自原始文件，画面上没有标志。"
+      },
+      {
+        "title": "免费，无需账号",
+        "text": "不用安装，不用注册，也没有每日次数限制。"
+      },
+      {
+        "title": "有高清就给高清",
+        "text": "最高可选 4K，也可以选较小的文件节省流量。"
+      },
+      {
+        "title": "所有设备可用",
+        "text": "iPhone、Android、Mac 或 PC 上的任意现代浏览器都能使用。"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "使用须知",
+    "title": "常见问题",
+    "items": [
+      {
+        "q": "SnapFetch 是免费的吗？",
+        "a": "是的。无需账号、无需安装应用，也没有每日次数限制。服务器费用由广告承担。我们设有每分钟的请求上限，以防机器人拖慢网站。"
+      },
+      {
+        "q": "支持哪些链接和格式？",
+        "a": "支持 {platforms} 的公开帖子。视频保存为 MP4，声音保存为 MP3，图片保存为图像文件。"
+      },
+      {
+        "q": "你们会保留视频副本吗？",
+        "a": "不会。下载时，文件从平台经由我们的服务器直接传到您的设备，不会保存在这里。"
+      },
+      {
+        "q": "手机上能用吗？",
+        "a": "可以，任意现代浏览器均可。在 iPhone 上，Safari 会把文件存到“文件”应用的“下载”中；在 Android 上，文件会进入“下载”文件夹。"
+      },
+      {
+        "q": "下载这些视频合法吗？",
+        "a": "下载自己的帖子或已获授权的帖子没有问题。其他大多数帖子受版权和平台条款保护，再次使用前请先征得创作者同意。"
+      }
+    ]
+  },
+  "more": {
+    "title": "更多下载工具",
+    "link": "{name} 下载器"
+  },
+  "footer": {
+    "about": "保存常用社交平台上的公开视频、图片和声音。",
+    "legal": "法律与帮助",
+    "terms": "服务条款",
+    "privacy": "隐私政策",
+    "dmca": "DMCA",
+    "contact": "联系我们",
+    "notice": "我们不托管任何媒体文件。请只下载您拥有或已获授权的内容。本站与 {anyPlatform} 没有关联。"
+  },
+  "ad": "广告",
+  "platforms": {
+    "tiktok": {
+      "metaTitle": "TikTok 下载器：保存无水印视频",
+      "description": "下载高清无水印 TikTok 视频，保存图集照片，或只提取声音为 MP3。免费，无需安装应用，也无需注册。",
+      "title": "TikTok 视频下载器",
+      "accent": "无水印保存",
+      "intro": "粘贴 TikTok 链接，保存无水印视频、图集中的照片，或将声音存为 MP3。",
+      "copy": "在 TikTok 中点击视频上的“分享”，再选择“复制链接”。在电脑上请复制地址栏中的网址。",
+      "faqs": [
+        {
+          "q": "水印真的没有了吗？",
+          "a": "是的。我们使用 TikTok 播放的原始视频文件，上面没有标志。如果只有带水印的版本，下载前按钮上会注明。"
+        },
+        {
+          "q": "为什么最高画质在我的电脑上无法播放？",
+          "a": "TikTok 常用 H.265 存储最大尺寸的视频，一些旧播放器无法打开。标有 H.265 的文件可用 VLC 播放，您也可以选择没有该标记的版本。"
+        },
+        {
+          "q": "可以下载 TikTok 图集吗？",
+          "a": "可以。粘贴图集链接后，每张照片都有单独的下载按钮。"
+        },
+        {
+          "q": "可以保存私密账号的视频吗？",
+          "a": "不可以。只能下载无需登录、任何人都能查看的帖子。"
+        }
+      ]
+    },
+    "facebook": {
+      "metaTitle": "Facebook 视频下载器：高清保存 Reels 和视频",
+      "description": "下载 Facebook 公开视频和 Reels，可选高清或标清，也可将声音存为 MP3。支持 fb.watch 链接，免费且无需注册。",
+      "title": "Facebook 视频下载器",
+      "accent": "保存 Reels、视频和照片",
+      "intro": "粘贴 Facebook 公开视频、Reel 或照片帖子的链接，然后选择要保存的内容。",
+      "copy": "点击视频或 Reel 下方的“分享”，再选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "为什么提示需要登录？",
+          "a": "该视频只分享给了好友或小组，并非对所有人公开。只有设为“公开”的视频才能下载。"
+        },
+        {
+          "q": "为什么高清下载开始得较慢？",
+          "a": "Facebook 通常将高清画面和声音存为两个文件。我们会在您下载时将它们合并，因此浏览器无法显示总大小。"
+        },
+        {
+          "q": "可以下载 Facebook 照片吗？",
+          "a": "可以。粘贴公开照片或帖子的链接即可。如果有多张照片，可以打包成一个 ZIP 文件保存。"
+        }
+      ]
+    },
+    "instagram": {
+      "metaTitle": "Instagram 下载器：保存 Reels、视频和照片",
+      "description": "高质量下载 Instagram Reels、视频、照片和多图帖子。免费，在浏览器中即可使用，无需登录 Instagram。",
+      "title": "Instagram 下载器",
+      "accent": "Reels、视频和照片",
+      "intro": "粘贴公开 Reel、帖子或多图帖子的链接，保存其中的每张照片和每个视频。",
+      "copy": "点击帖子或 Reel 上的分享图标，再选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "需要登录 Instagram 吗？",
+          "a": "不需要，我们也绝不会索要您的密码。如果类似网站要求您登录 Instagram，请关闭它。"
+        },
+        {
+          "q": "可以下载快拍（Stories）吗？",
+          "a": "有时可以。Instagram 限制了快拍的可见范围，因此即使是公开的快拍，我们也不一定能获取。"
+        },
+        {
+          "q": "可以从私密账号下载吗？",
+          "a": "不可以，即使您已关注该账号。我们只能看到公开内容。"
+        },
+        {
+          "q": "账号主人会收到通知吗？",
+          "a": "以这种方式下载公开帖子时，Instagram 不会通知对方。如果您打算再次使用其作品，请先征得同意。"
+        }
+      ]
+    },
+    "pinterest": {
+      "metaTitle": "Pinterest 下载器：保存视频和图片",
+      "description": "将 Pinterest 视频保存为 MP4，并下载原尺寸图片。支持 pin.it 短链接，免费且无需注册。",
+      "title": "Pinterest 下载器",
+      "accent": "视频和图片",
+      "intro": "粘贴 Pin 链接，将视频保存为 MP4，或保存 Pinterest 提供的最大尺寸图片。",
+      "copy": "打开 Pin，点击分享图标，再选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "图片是什么尺寸？",
+          "a": "只要 Pinterest 仍保留原图，我们就提供原图，而不是信息流中的小预览图。"
+        },
+        {
+          "q": "可以下载整个图板吗？",
+          "a": "不可以，请一次粘贴一个 Pin。"
+        },
+        {
+          "q": "可以在自己的作品中使用这些图片吗？",
+          "a": "未经许可不可以。Pin 通常属于拍摄或设计它的人，请查看 Pin 上的来源链接。"
+        }
+      ]
+    },
+    "youtube": {
+      "metaTitle": "YouTube 视频下载器：MP4、Shorts 和 MP3",
+      "description": "粘贴 YouTube 视频或 Shorts 链接，选择 144p 到 4K 的清晰度，或只保存 MP3 声音。 免费，无需注册。",
+      "title": "YouTube 视频下载器",
+      "accent": "视频、Shorts 和 MP3",
+      "intro": "粘贴 YouTube 视频或 Shorts 链接，选择 144p 到 4K 的清晰度，或只保存 MP3 声音。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "应该选哪个清晰度？",
+          "a": "1080p 及以下几乎能在所有手机和电脑上播放。2K 和 4K 文件大得多，并使用 VP9 格式，旧设备可能需要 VLC 等播放器。"
+        },
+        {
+          "q": "可以只下载声音吗？",
+          "a": "可以。选择通用的 MP3，或选择 M4A 保留未经转换的原始声音。"
+        }
+      ]
+    },
+    "x": {
+      "metaTitle": "Twitter (X) 视频下载器：视频、GIF 和图片",
+      "description": "粘贴 X（Twitter）帖子链接，保存其中的视频、GIF 或原尺寸图片。 免费，无需注册。",
+      "title": "X (Twitter) 视频下载器",
+      "accent": "视频、GIF 和图片",
+      "intro": "粘贴 X（Twitter）帖子链接，保存其中的视频、GIF 或原尺寸图片。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "为什么 GIF 保存为 MP4？",
+          "a": "X 会把所有 GIF 转成无声短视频。我们保存的就是这个原始文件，比真正的 GIF 更清晰、更小。"
+        }
+      ]
+    },
+    "threads": {
+      "metaTitle": "Threads 下载器: 视频和图片",
+      "description": "粘贴公开的 Threads 帖子链接，保存其中的所有视频和图片。 免费，无需注册。",
+      "title": "Threads 下载器",
+      "accent": "视频和图片",
+      "intro": "粘贴公开的 Threads 帖子链接，保存其中的所有视频和图片。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "可以一次保存所有图片吗？",
+          "a": "可以。帖子包含多张图片或多个视频时，点一个按钮即可打包成 ZIP 文件保存。"
+        }
+      ]
+    },
+    "linkedin": {
+      "metaTitle": "LinkedIn 下载器: 视频和图片",
+      "description": "粘贴公开的 LinkedIn 帖子链接，保存视频、照片或 MP3 声音。 免费，无需注册。",
+      "title": "LinkedIn 下载器",
+      "accent": "视频和图片",
+      "intro": "粘贴公开的 LinkedIn 帖子链接，保存视频、照片或 MP3 声音。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "为什么有些帖子打不开？",
+          "a": "LinkedIn 的许多帖子只对已登录会员显示。我们只能下载任何人都能查看的帖子。"
+        }
+      ]
+    },
+    "twitch": {
+      "metaTitle": "Twitch 下载器: 高清剪辑",
+      "description": "粘贴 Twitch 剪辑链接，最高以 1080p 保存，或只保存 MP3 声音。 免费，无需注册。",
+      "title": "Twitch 下载器",
+      "accent": "高清剪辑",
+      "intro": "粘贴 Twitch 剪辑链接，最高以 1080p 保存，或只保存 MP3 声音。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "可以下载完整直播吗？",
+          "a": "不可以，仅支持剪辑。请先把想要的片段做成剪辑，再把链接粘贴到这里。"
+        }
+      ]
+    },
+    "dailymotion": {
+      "metaTitle": "Dailymotion 下载器: 高清视频和 MP3",
+      "description": "粘贴 Dailymotion 链接，按所需清晰度保存视频，或保存为 MP3。 免费，无需注册。",
+      "title": "Dailymotion 下载器",
+      "accent": "高清视频和 MP3",
+      "intro": "粘贴 Dailymotion 链接，按所需清晰度保存视频，或保存为 MP3。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "为什么浏览器不显示总大小？",
+          "a": "Dailymotion 以小片段传送视频。我们在您下载时将其合并，因此下载结束时才知道最终大小。"
+        }
+      ]
+    },
+    "snapchat": {
+      "metaTitle": "Snapchat 下载器: Spotlight 视频",
+      "description": "粘贴 Snapchat Spotlight 视频链接即可保存，也可以只保存 MP3 声音。 免费，无需注册。",
+      "title": "Snapchat 下载器",
+      "accent": "Spotlight 视频",
+      "intro": "粘贴 Snapchat Spotlight 视频链接即可保存，也可以只保存 MP3 声音。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "可以保存私密 Snap 或快拍吗？",
+          "a": "不可以，仅支持公开的 Spotlight 视频。好友之间发送的 Snap 是私密的，我们无法看到。"
+        }
+      ]
+    },
+    "reddit": {
+      "metaTitle": "Reddit 下载器: 视频、GIF 和图集",
+      "description": "粘贴 Reddit 帖子链接，保存带声音的视频或全部图片。 免费，无需注册。",
+      "title": "Reddit 下载器",
+      "accent": "视频、GIF 和图集",
+      "intro": "粘贴 Reddit 帖子链接，保存带声音的视频或全部图片。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "视频会保留声音吗？",
+          "a": "会。Reddit 将画面和声音分开存储，我们会在您下载时将它们合并。"
+        }
+      ]
+    },
+    "vimeo": {
+      "metaTitle": "Vimeo 下载器: 高清视频和 MP3",
+      "description": "粘贴 Vimeo 链接，按所需清晰度保存视频，或保存为 MP3。 免费，无需注册。",
+      "title": "Vimeo 下载器",
+      "accent": "高清视频和 MP3",
+      "intro": "粘贴 Vimeo 链接，按所需清晰度保存视频，或保存为 MP3。",
+      "copy": "在应用中打开帖子，点击“分享”，然后选择“复制链接”。",
+      "faqs": [
+        {
+          "q": "为什么有些视频显示为私密？",
+          "a": "作者可以为视频设置密码或限制播放网站。这类视频无法在这里下载。"
+        }
+      ]
+    }
+  },
+  "tools": {
+    "youtube-mp3": {
+      "name": "YouTube 转 MP3",
+      "metaTitle": "YouTube 转 MP3：免费在线转换器 (YT to MP3)",
+      "description": "在线将 YouTube 视频或 Shorts 转换为 MP3。粘贴链接，将声音保存为 MP3 或 M4A。免费，无需安装应用或注册。",
+      "title": "YouTube 转 MP3",
+      "accent": "免费在线转换",
+      "intro": "粘贴 YouTube 链接，只保存声音，可选 MP3 或原始音质的 M4A。",
+      "faqs": [
+        {
+          "q": "YTMP3 是什么意思？",
+          "a": "它是 YouTube to MP3 的缩写，指把视频的声音保存为 MP3 文件。在这里粘贴链接并选择 MP3 即可。我们与其他使用该名称的网站无关。"
+        },
+        {
+          "q": "应该选 MP3 还是 M4A？",
+          "a": "MP3 可在所有手机、电脑和车载音响上播放。M4A 保留未经转换的原始声音。"
+        }
+      ]
+    },
+    "youtube-shorts": {
+      "name": "YouTube Shorts 下载器",
+      "metaTitle": "YouTube Shorts 下载器：保存高清短视频",
+      "description": "将 YouTube Shorts 下载为高清 MP4，或只保存 MP3 声音。粘贴链接即可。免费，无需安装应用或注册。",
+      "title": "YouTube Shorts 下载器",
+      "accent": "保存高清短视频",
+      "intro": "粘贴 YouTube Shorts 链接，将竖屏视频保存为 MP4，或只将声音存为 MP3。",
+      "faqs": [
+        {
+          "q": "如何复制 Shorts 的链接？",
+          "a": "在 YouTube 应用中打开 Shorts，点按“分享”，再点按“复制链接”。在电脑上复制地址栏即可。"
+        },
+        {
+          "q": "保存的 Shorts 有声音吗？",
+          "a": "有。YouTube 通常将画面和声音分开存储，我们会在下载时将它们合并。"
+        }
+      ]
+    },
+    "tiktok-mp3": {
+      "name": "TikTok 转 MP3",
+      "metaTitle": "TikTok 转 MP3：免费下载 TikTok 声音",
+      "description": "将 TikTok 视频的声音保存为 MP3。粘贴链接，下载音乐或人声。免费，无需安装应用或注册。",
+      "title": "TikTok 转 MP3",
+      "accent": "下载 TikTok 声音",
+      "intro": "粘贴 TikTok 链接，只将音乐或人声保存为 MP3 文件。",
+      "faqs": [
+        {
+          "q": "可以保存图集里的音乐吗？",
+          "a": "可以。粘贴图集链接，然后在音频部分选择 MP3。"
+        },
+        {
+          "q": "我可以在自己的视频中使用 MP3 吗？",
+          "a": "需要先获得许可。歌曲和声音通常有版权，请先征得同意，或选择您有权使用的音乐。"
+        }
+      ]
+    },
+    "instagram-reels": {
+      "name": "Instagram Reels 下载器",
+      "metaTitle": "Instagram Reels 下载器：保存高清 Reels",
+      "description": "将公开的 Instagram Reels 下载为高清 MP4，或将声音存为 MP3。粘贴链接即可。免费，无需登录 Instagram。",
+      "title": "Instagram Reels 下载器",
+      "accent": "保存高清 Reels",
+      "intro": "粘贴公开 Reel 的链接，将视频保存为 MP4，或只将声音存为 MP3。",
+      "faqs": [
+        {
+          "q": "如何复制 Reel 的链接？",
+          "a": "打开 Reel，点按分享图标，再点按“复制链接”。在电脑上复制地址栏即可。"
+        },
+        {
+          "q": "可以只保存 Reel 的声音吗？",
+          "a": "可以。在音频部分选择 MP3。"
+        }
+      ]
+    }
+  }
+}

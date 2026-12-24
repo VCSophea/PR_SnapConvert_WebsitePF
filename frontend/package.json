@@ -1,0 +1,41 @@
+{
+  "name": "snapconvert-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "engines": "node scripts/copy-engines.mjs",
+    "dev": "npm run engines && next dev",
+    "build": "npm run check:locales && npm run engines && next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "check:locales": "node scripts/check-locales.mjs"
+  },
+  "dependencies": {
+    "@ffmpeg/core": "0.13.0",
+    "@jsquash/avif": "2.1.1",
+    "@jsquash/webp": "1.5.0",
+    "fast-xml-parser": "5.12.2",
+    "fflate": "0.8.4",
+    "gifenc": "1.0.3",
+    "heic-to": "1.6.7",
+    "lucide-react": "1.94.0",
+    "marked": "18.4.4",
+    "next": "16.5.3",
+    "papaparse": "5.7.2",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "utif2": "4.1.0",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^24",
+    "@types/papaparse": "5.5.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2"
+  }
+}

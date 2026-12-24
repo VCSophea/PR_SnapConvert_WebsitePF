@@ -1,0 +1,41 @@
+# Adds Caddy, which gets and renews the HTTPS certificate and serves the site and
+# the API from one domain. Only Caddy is reachable from the internet.
+services:
+  backend:
+    environment:
+      TRUSTED_PROXY_HOPS: 1
+    ports: !reset []
+
+  frontend:
+    build:
+      args:
+        NEXT_PUBLIC_API_URL: ""
+    ports: !reset []
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: snapfetch-caddy
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+    environment:
+      SITE_URL: ${SITE_URL:?Set SITE_URL in .env, e.g. https://example.com}
+      WWW_URL: ${WWW_URL:-http://www.invalid}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - frontend
+      - backend
+
+volumes:
+  caddy_data:
+  caddy_config:

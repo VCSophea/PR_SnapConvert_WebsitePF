@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&family=Noto+Sans+Khmer:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&family=Noto+Sans+Thai:wght@400;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: var(--ui-sans, 'DM Sans', system-ui, sans-serif);
+  --font-display: var(--ui-sans, 'Space Grotesk', system-ui, sans-serif);
+  --color-base: var(--base);
+  --color-panel: var(--panel);
+  --color-field: var(--field);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-signal: var(--signal);
+  --color-on-accent: var(--base);
+}
+
+@keyframes hover-file {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    background: #0b0f19;
+  }
+  [data-theme] {
+    --base: #0b0f19;
+    --panel: #101624;
+    --field: #151d2e;
+    --line: #253046;
+    --ink: #f4f6ff;
+    --muted: #a4aec4;
+    --signal: #6366f1;
+    --accent-ink: #eef2ff;
+    color-scheme: dark;
+  }
+  [data-theme='light'] {
+    --base: #f8fafc;
+    --panel: #fff;
+    --field: #edf1f9;
+    --line: #ccd5e4;
+    --ink: #0f172a;
+    --muted: #475569;
+    --accent-ink: #111827;
+    color-scheme: light;
+  }
+  [data-category] { --accent: color-mix(in srgb, var(--signal) 57%, var(--accent-ink)); }
+  [data-category='Image Tools'] { --signal: #06b6d4; }
+  [data-category='PDF Tools'] { --signal: #f43f5e; }
+  [data-category='Media'] { --signal: #8b5cf6; }
+  [data-category='Documents'] { --signal: #10b981; }
+  [lang='ar'] { --ui-sans: 'Noto Sans Arabic', sans-serif; }
+  [lang='hi'] { --ui-sans: 'Noto Sans Devanagari', sans-serif; }
+  [lang='ja'] { --ui-sans: 'Noto Sans JP', sans-serif; }
+  [lang='km'] { --ui-sans: 'Noto Sans Khmer', sans-serif; }
+  [lang='zh-Hans'] { --ui-sans: 'Noto Sans SC', sans-serif; }
+  [lang='th'] { --ui-sans: 'Noto Sans Thai', sans-serif; }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

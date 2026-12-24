@@ -1,0 +1,550 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), var(--font-khmer), var(--font-thai), var(--font-arabic), var(--font-hindi),
+    ui-sans-serif, system-ui, "PingFang SC", "Microsoft YaHei", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-hover: var(--hover);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-on-brand: var(--on-brand);
+  --color-soft: var(--soft);
+  --color-danger: var(--danger);
+}
+
+:root {
+  color-scheme: light;
+  --page: #f8fafc;
+  --surface: #ffffff;
+  --hover: #eef2f7;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --accent: #4338ca;
+  --soft: #eef2ff;
+  --danger: #b91c1c;
+  --brand: #4f46e5;
+  --brand-hover: #4338ca;
+  --on-brand: #ffffff;
+  --glow: #e4e7ff;
+  --glow-2: #e4e7ff;
+  --grid: #cbd5e155;
+  --tight: -0.045em;
+  --heading-leading: 1.12;
+}
+.dark {
+  color-scheme: dark;
+  --page: #0b0f19;
+  --surface: #101624;
+  --hover: #1b2437;
+  --ink: #f1f5f9;
+  --muted: #cbd5e1;
+  --line: #253046;
+  --accent: #a5b4fc;
+  --soft: #1e1b4b;
+  --danger: #fca5a5;
+  --glow: #222450;
+  --glow-2: #222450;
+  --grid: #818cf82b;
+}
+/* The page takes on the colour of the kind of file it is about, or of the files in the list. */
+body:has([data-page="image"]) {
+  --brand: #0e7490;
+  --brand-hover: #155e75;
+  --accent: #0e7490;
+  --soft: #e6fafd;
+  --glow: #c5f2fb;
+  --glow-2: #d9e4ff;
+}
+.dark body:has([data-page="image"]) {
+  --brand: #0e7f9e;
+  --brand-hover: #0e7490;
+  --accent: #67e8f9;
+  --soft: #0c2f3a;
+  --glow: #0b4252;
+  --glow-2: #1d2453;
+}
+body:has([data-page="video"]) {
+  --brand: #6d28d9;
+  --brand-hover: #5b21b6;
+  --accent: #6d28d9;
+  --soft: #f1ebfe;
+  --glow: #e0d3ff;
+  --glow-2: #f6dcff;
+}
+.dark body:has([data-page="video"]) {
+  --brand: #7c3aed;
+  --brand-hover: #6d28d9;
+  --accent: #c4b5fd;
+  --soft: #271a4f;
+  --glow: #321b6b;
+  --glow-2: #42194f;
+}
+body:has([data-page="audio"]) {
+  --brand: #be185d;
+  --brand-hover: #9d174d;
+  --accent: #be185d;
+  --soft: #fdebf4;
+  --glow: #ffd9ea;
+  --glow-2: #ecdcff;
+}
+.dark body:has([data-page="audio"]) {
+  --brand: #c9236a;
+  --brand-hover: #be185d;
+  --accent: #f9a8d4;
+  --soft: #3c1230;
+  --glow: #55143a;
+  --glow-2: #331a5c;
+}
+body:has([data-page="pdf"]) {
+  --brand: #be123c;
+  --brand-hover: #9f1239;
+  --accent: #be123c;
+  --soft: #ffecef;
+  --glow: #ffd7dd;
+  --glow-2: #ffe6d6;
+}
+.dark body:has([data-page="pdf"]) {
+  --brand: #d01c48;
+  --brand-hover: #be123c;
+  --accent: #fda4af;
+  --soft: #3d111d;
+  --glow: #571425;
+  --glow-2: #47230f;
+}
+body:has([data-page="document"]) {
+  --brand: #047857;
+  --brand-hover: #065f46;
+  --accent: #047857;
+  --soft: #e4f8f0;
+  --glow: #c5f3df;
+  --glow-2: #cfeefb;
+}
+.dark body:has([data-page="document"]) {
+  --brand: #04805d;
+  --brand-hover: #047857;
+  --accent: #6ee7b7;
+  --soft: #0b3126;
+  --glow: #0a4636;
+  --glow-2: #0c3a4a;
+}
+body:has([data-page="data"]) {
+  --brand: #b45309;
+  --brand-hover: #92400e;
+  --accent: #a34708;
+  --soft: #fdf3e0;
+  --glow: #fdeac0;
+  --glow-2: #ffe0cc;
+}
+.dark body:has([data-page="data"]) {
+  --brand: #b45309;
+  --brand-hover: #92400e;
+  --accent: #fcd34d;
+  --soft: #37240a;
+  --glow: #4d340b;
+  --glow-2: #4a200e;
+}
+body:has([data-kind="image"]) {
+  --brand: #0e7490;
+  --brand-hover: #155e75;
+  --accent: #0e7490;
+  --soft: #e6fafd;
+  --glow: #c5f2fb;
+  --glow-2: #d9e4ff;
+}
+.dark body:has([data-kind="image"]) {
+  --brand: #0e7f9e;
+  --brand-hover: #0e7490;
+  --accent: #67e8f9;
+  --soft: #0c2f3a;
+  --glow: #0b4252;
+  --glow-2: #1d2453;
+}
+body:has([data-kind="video"]) {
+  --brand: #6d28d9;
+  --brand-hover: #5b21b6;
+  --accent: #6d28d9;
+  --soft: #f1ebfe;
+  --glow: #e0d3ff;
+  --glow-2: #f6dcff;
+}
+.dark body:has([data-kind="video"]) {
+  --brand: #7c3aed;
+  --brand-hover: #6d28d9;
+  --accent: #c4b5fd;
+  --soft: #271a4f;
+  --glow: #321b6b;
+  --glow-2: #42194f;
+}
+body:has([data-kind="audio"]) {
+  --brand: #be185d;
+  --brand-hover: #9d174d;
+  --accent: #be185d;
+  --soft: #fdebf4;
+  --glow: #ffd9ea;
+  --glow-2: #ecdcff;
+}
+.dark body:has([data-kind="audio"]) {
+  --brand: #c9236a;
+  --brand-hover: #be185d;
+  --accent: #f9a8d4;
+  --soft: #3c1230;
+  --glow: #55143a;
+  --glow-2: #331a5c;
+}
+body:has([data-kind="pdf"]) {
+  --brand: #be123c;
+  --brand-hover: #9f1239;
+  --accent: #be123c;
+  --soft: #ffecef;
+  --glow: #ffd7dd;
+  --glow-2: #ffe6d6;
+}
+.dark body:has([data-kind="pdf"]) {
+  --brand: #d01c48;
+  --brand-hover: #be123c;
+  --accent: #fda4af;
+  --soft: #3d111d;
+  --glow: #571425;
+  --glow-2: #47230f;
+}
+body:has([data-kind="document"]) {
+  --brand: #047857;
+  --brand-hover: #065f46;
+  --accent: #047857;
+  --soft: #e4f8f0;
+  --glow: #c5f3df;
+  --glow-2: #cfeefb;
+}
+.dark body:has([data-kind="document"]) {
+  --brand: #04805d;
+  --brand-hover: #047857;
+  --accent: #6ee7b7;
+  --soft: #0b3126;
+  --glow: #0a4636;
+  --glow-2: #0c3a4a;
+}
+body:has([data-kind="data"]) {
+  --brand: #b45309;
+  --brand-hover: #92400e;
+  --accent: #a34708;
+  --soft: #fdf3e0;
+  --glow: #fdeac0;
+  --glow-2: #ffe0cc;
+}
+.dark body:has([data-kind="data"]) {
+  --brand: #b45309;
+  --brand-hover: #92400e;
+  --accent: #fcd34d;
+  --soft: #37240a;
+  --glow: #4d340b;
+  --glow-2: #4a200e;
+}
+
+/* Tight tracking breaks joined scripts apart, and stacked vowels need taller lines. */
+:root:is(:lang(km), :lang(th), :lang(hi), :lang(ar)) {
+  --tight: 0;
+  --heading-leading: 1.4;
+}
+:root:is(:lang(zh), :lang(ja)) {
+  --tight: 0;
+  --heading-leading: 1.25;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1080px] px-5 sm:px-8;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-surface;
+  }
+  .btn {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl px-4 text-sm font-semibold transition-colors;
+  }
+  .btn-primary {
+    @apply bg-brand text-on-brand hover:bg-brand-hover;
+  }
+  .btn-outline {
+    @apply border border-line bg-surface hover:bg-hover;
+  }
+  .heading {
+    @apply font-extrabold text-balance;
+    letter-spacing: var(--tight);
+    line-height: var(--heading-leading);
+  }
+  .kicker {
+    @apply text-sm font-bold text-accent;
+  }
+  :root:is(:lang(en), :lang(vi), :lang(id), :lang(es), :lang(pt), :lang(fr)) .kicker {
+    @apply tracking-wider uppercase;
+  }
+  .hero-bg {
+    background:
+      radial-gradient(ellipse 70% 90% at 30% 0, var(--glow), transparent 75%),
+      radial-gradient(ellipse 70% 90% at 70% 0, var(--glow-2), transparent 75%);
+  }
+  .hero-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(to right, var(--grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+    background-size: 32px 32px;
+    mask-image: radial-gradient(ellipse at top, black, transparent 76%);
+  }
+  /* One colour for each kind of file, everywhere on the site. */
+  .k-image {
+    --k: #0891b2;
+    --k2: #22d3ee;
+  }
+  .k-video {
+    --k: #6d28d9;
+    --k2: #a78bfa;
+  }
+  .k-audio {
+    --k: #be185d;
+    --k2: #f472b6;
+  }
+  .k-pdf {
+    --k: #be123c;
+    --k2: #fb7185;
+  }
+  .k-document {
+    --k: #047857;
+    --k2: #34d399;
+  }
+  .k-data {
+    --k: #b45309;
+    --k2: #fbbf24;
+  }
+  .k-solid {
+    @apply text-white;
+    background: linear-gradient(135deg, color-mix(in oklab, var(--k2) 55%, var(--k)), var(--k));
+  }
+  .result-in {
+    animation: result-in 0.35s ease-out;
+  }
+  @keyframes result-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+  }
+  .scroll-row {
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+  @media (width < 64rem) {
+    .scroll-row {
+      mask-image: linear-gradient(to right, transparent, black 20px calc(100% - 20px), transparent);
+    }
+  }
+
+  /* ── Depth ── */
+  .glass {
+    @apply rounded-3xl border border-line bg-surface/85 backdrop-blur-xl;
+    box-shadow: 0 1px 0 #ffffff14 inset, 0 30px 80px -40px color-mix(in oklab, var(--brand) 55%, transparent);
+  }
+  .btn-glow {
+    box-shadow: 0 10px 28px -10px color-mix(in oklab, var(--brand) 85%, transparent), 0 1px 0 #ffffff40 inset;
+  }
+  .stage {
+    --s: 104px;
+    position: relative;
+    width: calc(var(--s) * 2.9);
+    height: calc(var(--s) * 1.85);
+    perspective: 900px;
+    pointer-events: none;
+    user-select: none;
+  }
+  .stage * {
+    transform-style: preserve-3d;
+  }
+  .stage-tilt {
+    position: absolute;
+    inset: 0;
+    transform: rotateX(calc(var(--ty, 0) * -14deg)) rotateY(calc(var(--tx, 0) * 18deg));
+    transition: transform 0.25s ease-out;
+  }
+  .cube,
+  .ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: var(--s);
+    height: var(--s);
+    margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2);
+  }
+  .cube {
+    animation: cube 16s linear infinite;
+  }
+  .ring {
+    animation: ring 22s linear infinite;
+  }
+  @keyframes cube {
+    from {
+      transform: rotateX(-24deg) rotateY(28deg);
+    }
+    to {
+      transform: rotateX(-24deg) rotateY(388deg);
+    }
+  }
+  @keyframes ring {
+    from {
+      transform: rotateX(-12deg) rotateY(360deg);
+    }
+    to {
+      transform: rotateX(-12deg) rotateY(0deg);
+    }
+  }
+  @keyframes face {
+    from {
+      transform: rotateY(calc(-360deg - var(--a)));
+    }
+    to {
+      transform: rotateY(calc(0deg - var(--a)));
+    }
+  }
+  .cube-face {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    border: 1px solid #ffffff59;
+    background: linear-gradient(145deg, var(--k2), var(--k));
+    box-shadow: 0 0 24px #ffffff30 inset;
+    color: #fff;
+    font-weight: 800;
+    font-size: calc(var(--s) * 0.235);
+    letter-spacing: -0.03em;
+    text-shadow: 0 1px 6px #0005;
+  }
+  .spoke {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: rotateY(var(--a)) translateZ(calc(var(--s) * 1.12)) translateY(var(--y));
+  }
+  /* Turns against the ring, so every card keeps facing the visitor. */
+  .chip {
+    animation: face 22s linear infinite;
+    display: grid;
+    place-items: center;
+    width: calc(var(--s) * 0.5);
+    height: calc(var(--s) * 0.5);
+    margin: calc(var(--s) * -0.25);
+    border-radius: 13px;
+    border: 1px solid #ffffff4d;
+    background: linear-gradient(145deg, var(--k2), var(--k));
+    color: #fff;
+    box-shadow: 0 12px 24px -10px #0008;
+  }
+  .stage::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -2px;
+    width: var(--s);
+    height: 16px;
+    translate: -50%;
+    border-radius: 50%;
+    background: color-mix(in oklab, var(--brand) 60%, transparent);
+    filter: blur(14px);
+    opacity: 0.6;
+  }
+  .tilt {
+    transform: perspective(700px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    transition: transform 0.2s ease-out, border-color 0.2s, box-shadow 0.2s;
+  }
+  @media (hover: hover) {
+    .tilt:hover {
+      border-color: var(--k, var(--brand));
+      box-shadow: 0 18px 40px -22px var(--k, var(--brand));
+    }
+  }
+  .bar {
+    background: linear-gradient(90deg, var(--brand), var(--accent), var(--brand));
+    background-size: 200% 100%;
+    animation: bar 1.4s linear infinite;
+  }
+  @keyframes bar {
+    to {
+      background-position: -200% 0;
+    }
+  }
+  .field {
+    @apply min-h-11 w-full rounded-xl border border-line bg-page px-3 text-base font-medium outline-none focus:border-brand focus:ring-2 focus:ring-brand/30 sm:text-sm;
+  }
+
+  .prose-legal h1 {
+    @apply text-4xl font-extrabold tracking-tight;
+  }
+  .prose-legal h2 {
+    @apply mt-10 text-xl font-bold tracking-tight;
+  }
+  .prose-legal :is(p, ul) {
+    @apply mt-3 leading-relaxed text-muted;
+  }
+  .prose-legal ul {
+    @apply list-disc space-y-1 pl-5;
+  }
+  .prose-legal a {
+    @apply font-medium text-accent underline underline-offset-2;
+  }
+}
+
+/* Adsterra stacks its four ads in one very tall column on phones. Show them two by two there, and
+   four across on wider screens, whatever "Widget layout" is chosen in Adsterra. */
+.native-ad [class$="__stand"] {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.native-ad [class$="__bn-container"] {
+  width: auto !important;
+  max-width: none !important;
+  padding: 6px !important;
+}
+.native-ad [class$="__title"] {
+  font-size: 13px !important;
+  line-height: 1.35 !important;
+}
+@media (min-width: 768px) {
+  .native-ad [class$="__stand"] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

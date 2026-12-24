@@ -1,0 +1,19 @@
+{$SITE_URL} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+
+	handle /api/* {
+		request_body {
+			max_size 16KB
+		}
+		reverse_proxy backend:8000
+	}
+	handle {
+		reverse_proxy frontend:3000
+	}
+}
+
+# One address only, so Google doesn't see two copies of the site. Set WWW_URL in .env to use it.
+{$WWW_URL} {
+	redir {$SITE_URL}{uri} permanent
+}
