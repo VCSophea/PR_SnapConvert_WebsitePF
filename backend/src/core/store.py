@@ -14,6 +14,7 @@ import redis.asyncio as redis
 from redis.exceptions import RedisError
 
 log = logging.getLogger("store")
+MAX_CONNECTIONS = 10  # per worker, so that several projects fit in one small Redis
 RETRY_AFTER = 5  # seconds to stay on memory after a Redis failure
 
 
@@ -62,32 +63,35 @@ class MemoryStore:
 
 
 class RedisStore:
-    def __init__(self, url: str) -> None:
-        self.client = redis.from_url(
-            url, decode_responses=True, socket_timeout=2, socket_connect_timeout=2
-        )
+    def __init__(self, url: str, prefix: str) -> None:
+        # Every key starts with the project's name, because other projects may use the same Redis.
+        self.prefix = f"{prefix}:"
+        self.client = redis.Redis.from_pool(redis.BlockingConnectionPool.from_url(
+            url, max_connections=MAX_CONNECTIONS, timeout=2,
+            decode_responses=True, socket_timeout=2, socket_connect_timeout=2,
+        ))
 
     async def get(self, key: str) -> str | None:
-        return await self.client.get(key)
+        return await self.client.get(self.prefix + key)
 
     async def set(self, key: str, value: str, ttl: int) -> None:
-        await self.client.set(key, value, ex=ttl)
+        await self.client.set(self.prefix + key, value, ex=ttl)
 
     async def incr(self, key: str, ttl: int, by: int = 1) -> int:
         # SET NX + INCR in one transaction, so a key can never be left without a TTL.
         async with self.client.pipeline(transaction=True) as pipe:
-            pipe.set(key, 0, ex=ttl, nx=True)
-            pipe.incrby(key, by)
+            pipe.set(self.prefix + key, 0, ex=ttl, nx=True)
+            pipe.incrby(self.prefix + key, by)
             return (await pipe.execute())[1]
 
     async def add(self, key: str, ttl: int) -> bool:
-        return bool(await self.client.set(key, "1", ex=ttl, nx=True))
+        return bool(await self.client.set(self.prefix + key, "1", ex=ttl, nx=True))
 
 
 class Store:
-    def __init__(self, redis_url: str = "", on_state: Callable[[bool], None] | None = None) -> None:
+    def __init__(self, redis_url: str = "", prefix: str = "", on_state: Callable[[bool], None] | None = None) -> None:
         self.memory = MemoryStore()
-        self.redis = RedisStore(redis_url) if redis_url else None
+        self.redis = RedisStore(redis_url, prefix) if redis_url else None
         self.on_state = on_state
         self.healthy = True
         self._retry_at = 0.0

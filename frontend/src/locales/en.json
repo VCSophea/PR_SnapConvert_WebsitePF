@@ -134,15 +134,15 @@
     "steps": [
       {
         "title": "Add your files",
-        "text": "Drop them in, paste them, or choose them from your phone or computer. Several at once is fine."
+        "text": "Drop, paste or choose them. Several at once is fine."
       },
       {
         "title": "Pick the result",
-        "text": "Choose the format. Open Options to set the quality, size or pages."
+        "text": "Choose a format. Set quality or size in Options."
       },
       {
         "title": "Download",
-        "text": "Press Convert and save the file, or take everything as one ZIP."
+        "text": "Press Convert, then save. Many files come as one ZIP."
       }
     ],
     "tool": "{name} in three steps"
@@ -153,19 +153,19 @@
     "items": [
       {
         "title": "Your files stay yours",
-        "text": "Images, video, sound, PDF and data are converted by your own browser. They are never sent to us."
+        "text": "Your browser does the work. Images, video, sound, PDF and data are never sent to us."
       },
       {
         "title": "Many files at once",
-        "text": "Add a whole folder of photos, convert them together and get one ZIP."
+        "text": "Add a whole folder and get one ZIP."
       },
       {
         "title": "Real control",
-        "text": "Set quality, size, resolution, sound quality, start and end, or page numbers."
+        "text": "Quality, size, sound, start and end: you decide."
       },
       {
         "title": "Works everywhere",
-        "text": "Any modern browser on iPhone, Android, Mac, Windows or Linux. Nothing to install."
+        "text": "iPhone, Android, Mac, Windows or Linux. Nothing to install."
       }
     ]
   },
@@ -202,12 +202,12 @@
     "intro": "Turn {from} into {to} in seconds. Several files at once, no sign-up.",
     "about": "{from} and {to} explained",
     "howQ": "How do I convert {from} to {to}?",
-    "howA": "Add your {from} file above, check that {to} is selected, and press Convert. Then download the result.",
+    "howA": "Add your {from} file above, choose {to} and press Convert. Then download it.",
     "whereQ": "Is my {from} file uploaded?",
     "whereLocal": "No. Your own browser converts it, so the file never leaves your device.",
-    "whereServer": "Yes, this conversion needs a full office program, so it runs on our server. Your file is deleted right after the conversion, and nobody looks at it.",
+    "whereServer": "Yes. This one needs our server. Your file is deleted right after, and nobody looks at it.",
     "manyQ": "Can I convert several {from} files at once?",
-    "manyA": "Yes. Add as many as you like, convert them together, and download them one by one or as a ZIP."
+    "manyA": "Yes, as many as you like. Save them one by one or as a ZIP."
   },
   "pages": {
     "image": {

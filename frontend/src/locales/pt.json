@@ -134,15 +134,15 @@
     "steps": [
       {
         "title": "Adicione os arquivos",
-        "text": "Solte, cole ou escolha no celular ou computador. Pode adicionar vários de uma vez."
+        "text": "Solte, cole ou escolha. Pode ser vários de uma vez."
       },
       {
         "title": "Escolha o resultado",
-        "text": "Escolha o formato. Abra Opções para ajustar qualidade, tamanho ou páginas."
+        "text": "Escolha o formato. Ajuste qualidade ou tamanho em Opções."
       },
       {
         "title": "Baixe",
-        "text": "Toque em Converter e salve o arquivo, ou leve tudo em um ZIP."
+        "text": "Toque em Converter e salve. Vários arquivos vêm em um ZIP."
       }
     ],
     "tool": "{name} em três passos"
@@ -153,19 +153,19 @@
     "items": [
       {
         "title": "Os arquivos são seus",
-        "text": "Imagens, vídeo, som, PDF e dados são convertidos pelo seu próprio navegador. Eles nunca são enviados para nós."
+        "text": "Seu navegador faz tudo. Imagens, vídeo, som, PDF e dados nunca chegam até nós."
       },
       {
         "title": "Vários de uma vez",
-        "text": "Adicione uma pasta inteira de fotos, converta tudo junto e receba um ZIP."
+        "text": "Adicione a pasta inteira e receba um ZIP."
       },
       {
         "title": "Controle de verdade",
-        "text": "Ajuste qualidade, tamanho, resolução, som, início e fim, ou números de página."
+        "text": "Qualidade, tamanho, som, início e fim: você decide."
       },
       {
         "title": "Funciona em todo lugar",
-        "text": "Qualquer navegador moderno no iPhone, Android, Mac, Windows ou Linux. Nada para instalar."
+        "text": "iPhone, Android, Mac, Windows ou Linux. Nada para instalar."
       }
     ]
   },
@@ -202,12 +202,12 @@
     "intro": "Transforme {from} em {to} em segundos. Vários arquivos de uma vez, sem cadastro.",
     "about": "O que são {from} e {to}",
     "howQ": "Como converter {from} para {to}?",
-    "howA": "Adicione o arquivo {from} acima, confira se {to} está selecionado e toque em Converter. Depois baixe o resultado.",
+    "howA": "Adicione o arquivo {from} acima, escolha {to} e toque em Converter. Depois é só baixar.",
     "whereQ": "Meu arquivo {from} é enviado?",
     "whereLocal": "Não. O seu próprio navegador converte, então o arquivo não sai do seu dispositivo.",
-    "whereServer": "Sim. Esta conversão precisa de um programa de escritório completo, por isso roda no nosso servidor. O arquivo é apagado logo após a conversão e ninguém olha para ele.",
+    "whereServer": "Sim. Esta conversão usa nosso servidor. O arquivo é apagado logo depois e ninguém olha.",
     "manyQ": "Posso converter vários arquivos {from} de uma vez?",
-    "manyA": "Sim. Adicione quantos quiser, converta juntos e baixe um por um ou em um ZIP."
+    "manyA": "Sim, quantos quiser. Salve um por um ou em um ZIP."
   },
   "pages": {
     "image": {

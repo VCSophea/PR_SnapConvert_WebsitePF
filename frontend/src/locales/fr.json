@@ -134,15 +134,15 @@
     "steps": [
       {
         "title": "Ajoutez vos fichiers",
-        "text": "Déposez-les, collez-les ou choisissez-les sur votre téléphone ou ordinateur. Plusieurs à la fois, c'est possible."
+        "text": "Déposez, collez ou choisissez. Plusieurs à la fois, sans souci."
       },
       {
         "title": "Choisissez le résultat",
-        "text": "Choisissez le format. Ouvrez Options pour régler la qualité, la taille ou les pages."
+        "text": "Choisissez un format. Réglez qualité ou taille dans Options."
       },
       {
         "title": "Téléchargez",
-        "text": "Appuyez sur Convertir et enregistrez le fichier, ou prenez tout dans un ZIP."
+        "text": "Appuyez sur Convertir, puis enregistrez. Plusieurs fichiers tiennent dans un ZIP."
       }
     ],
     "tool": "{name} en trois étapes"
@@ -153,19 +153,19 @@
     "items": [
       {
         "title": "Vos fichiers restent à vous",
-        "text": "Images, vidéo, son, PDF et données sont convertis par votre propre navigateur. Ils ne nous sont jamais envoyés."
+        "text": "Votre navigateur fait tout. Images, vidéo, son, PDF et données ne nous sont jamais envoyés."
       },
       {
         "title": "Plusieurs fichiers à la fois",
-        "text": "Ajoutez tout un dossier de photos, convertissez-les ensemble et recevez un ZIP."
+        "text": "Ajoutez tout un dossier, recevez un seul ZIP."
       },
       {
         "title": "De vrais réglages",
-        "text": "Réglez la qualité, la taille, la résolution, le son, le début et la fin, ou les numéros de page."
+        "text": "Qualité, taille, son, début et fin : c'est vous qui décidez."
       },
       {
         "title": "Fonctionne partout",
-        "text": "Tout navigateur récent sur iPhone, Android, Mac, Windows ou Linux. Rien à installer."
+        "text": "iPhone, Android, Mac, Windows ou Linux. Rien à installer."
       }
     ]
   },
@@ -202,12 +202,12 @@
     "intro": "Transformez {from} en {to} en quelques secondes. Plusieurs fichiers à la fois, sans inscription.",
     "about": "{from} et {to} en bref",
     "howQ": "Comment convertir {from} en {to} ?",
-    "howA": "Ajoutez votre fichier {from} plus haut, vérifiez que {to} est sélectionné et appuyez sur Convertir. Téléchargez ensuite le résultat.",
+    "howA": "Ajoutez votre fichier {from} plus haut, choisissez {to} et appuyez sur Convertir. Puis téléchargez-le.",
     "whereQ": "Mon fichier {from} est-il envoyé ?",
     "whereLocal": "Non. C'est votre navigateur qui le convertit : le fichier ne quitte pas votre appareil.",
-    "whereServer": "Oui. Cette conversion demande un logiciel de bureau complet, elle se fait donc sur notre serveur. Votre fichier est supprimé juste après et personne ne le consulte.",
+    "whereServer": "Oui. Cette conversion passe par notre serveur. Votre fichier est supprimé juste après et personne ne le consulte.",
     "manyQ": "Puis-je convertir plusieurs fichiers {from} à la fois ?",
-    "manyA": "Oui. Ajoutez-en autant que vous voulez, convertissez-les ensemble et téléchargez-les un par un ou dans un ZIP."
+    "manyA": "Oui, autant que vous voulez. Enregistrez-les un par un ou dans un ZIP."
   },
   "pages": {
     "image": {

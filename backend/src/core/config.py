@@ -12,6 +12,8 @@ class Settings(BaseSettings):
     frontend_origins: str = "http://localhost:3000"
     # Empty = in-memory fallback (fine for local dev with a single worker).
     redis_url: str = ""
+    # Starts every key. Projects that share one Redis each need their own.
+    redis_prefix: str = "snapconvert"
     # How many reverse proxies sit in front of the API. 0 = ignore X-Forwarded-For,
     # because without a trusted proxy any client can forge it.
     trusted_proxy_hops: int = 0

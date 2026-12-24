@@ -31,7 +31,7 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         else:
             app.state.notifier.alert("redis:down", "Redis is unreachable. Running on the in-memory fallback.")
 
-    app.state.store = Store(settings.redis_url, on_store_state)
+    app.state.store = Store(settings.redis_url, settings.redis_prefix, on_store_state)
     app.state.notifier = Notifier(settings, app.state.store)
     app.state.usage = Usage(settings, app.state.store, app.state.notifier)
     reports = asyncio.create_task(app.state.usage.run()) if app.state.notifier.enabled and settings.is_live else None
@@ -44,7 +44,8 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     await app.state.store.close()
 
 
-app = FastAPI(title=f"{settings.site_name} API", version="1.0.0", lifespan=lifespan)
+app = FastAPI(title=f"{settings.site_name} API", version="1.0.0", lifespan=lifespan,
+              openapi_url=None if settings.is_live else "/openapi.json")  # no public /docs on the real server
 app.add_middleware(Guard)  # inside CORS, so the website can read its answers
 app.add_middleware(
     CORSMiddleware,

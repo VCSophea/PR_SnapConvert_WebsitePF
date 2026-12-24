@@ -217,7 +217,7 @@ class Usage:
 async def _main() -> None:
     logging.basicConfig()
     logging.getLogger("httpx").setLevel(logging.WARNING)
-    store = Store(settings.redis_url)
+    store = Store(settings.redis_url, settings.redis_prefix)
     notifier = Notifier(settings, store)
     text = await Usage(settings, store, notifier).report(monday(now()), "This Week So Far") or "No usage yet this week."
     await store.close()

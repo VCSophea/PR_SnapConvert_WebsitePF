@@ -134,15 +134,15 @@
     "steps": [
       {
         "title": "Thêm file",
-        "text": "Thả vào, dán, hoặc chọn từ điện thoại hay máy tính. Có thể thêm nhiều file cùng lúc."
+        "text": "Thả vào, dán hoặc chọn file. Nhiều file một lúc cũng được."
       },
       {
         "title": "Chọn kết quả",
-        "text": "Chọn định dạng. Mở Tùy chọn để đặt chất lượng, kích thước hoặc trang."
+        "text": "Chọn định dạng. Chỉnh chất lượng, kích thước trong Tùy chọn."
       },
       {
         "title": "Tải xuống",
-        "text": "Nhấn Chuyển đổi rồi lưu file, hoặc lấy tất cả trong một ZIP."
+        "text": "Nhấn Chuyển đổi rồi lưu. Nhiều file sẽ gộp thành một ZIP."
       }
     ],
     "tool": "{name} trong ba bước"
@@ -153,19 +153,19 @@
     "items": [
       {
         "title": "File vẫn là của bạn",
-        "text": "Ảnh, video, âm thanh, PDF và dữ liệu được chính trình duyệt của bạn chuyển đổi. Chúng không bao giờ được gửi cho chúng tôi."
+        "text": "Trình duyệt của bạn tự làm. Ảnh, video, âm thanh, PDF và dữ liệu không bao giờ gửi cho chúng tôi."
       },
       {
         "title": "Nhiều file cùng lúc",
-        "text": "Thêm cả thư mục ảnh, chuyển đổi cùng nhau và nhận một file ZIP."
+        "text": "Thêm cả thư mục, nhận một file ZIP."
       },
       {
         "title": "Tùy chỉnh thật sự",
-        "text": "Đặt chất lượng, kích thước, độ phân giải, chất lượng âm thanh, điểm đầu và cuối, hoặc số trang."
+        "text": "Chất lượng, kích thước, âm thanh, điểm đầu và cuối: tùy bạn."
       },
       {
         "title": "Dùng được mọi nơi",
-        "text": "Mọi trình duyệt hiện đại trên iPhone, Android, Mac, Windows hay Linux. Không cần cài đặt."
+        "text": "iPhone, Android, Mac, Windows hay Linux. Không cần cài đặt."
       }
     ]
   },
@@ -202,12 +202,12 @@
     "intro": "Biến {from} thành {to} trong vài giây. Nhiều file cùng lúc, không cần đăng ký.",
     "about": "Tìm hiểu {from} và {to}",
     "howQ": "Làm sao để chuyển {from} sang {to}?",
-    "howA": "Thêm file {from} ở trên, kiểm tra đã chọn {to}, rồi nhấn Chuyển đổi. Sau đó tải kết quả xuống.",
+    "howA": "Thêm file {from} ở trên, chọn {to} rồi nhấn Chuyển đổi. Sau đó tải xuống.",
     "whereQ": "File {from} của tôi có bị tải lên không?",
     "whereLocal": "Không. Chính trình duyệt của bạn chuyển đổi, nên file không rời khỏi thiết bị.",
-    "whereServer": "Có. Việc chuyển đổi này cần phần mềm văn phòng đầy đủ nên chạy trên máy chủ của chúng tôi. File bị xóa ngay sau khi chuyển đổi và không ai xem nó.",
+    "whereServer": "Có. Việc này chạy trên máy chủ của chúng tôi. File bị xóa ngay sau đó và không ai xem.",
     "manyQ": "Có thể chuyển nhiều file {from} cùng lúc không?",
-    "manyA": "Có. Thêm bao nhiêu tùy thích, chuyển đổi cùng nhau, rồi tải từng file hoặc một ZIP."
+    "manyA": "Có, bao nhiêu cũng được. Lưu từng file hoặc một ZIP."
   },
   "pages": {
     "image": {

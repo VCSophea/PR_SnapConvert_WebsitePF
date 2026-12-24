@@ -183,6 +183,9 @@ docker compose exec backend python -m src.core.notifier
 
 Without Redis (`REDIS_URL` empty) the totals are lost whenever the API restarts.
 
+Several projects can share one Redis: give them the same `REDIS_URL`. Every key starts with `REDIS_PREFIX`
+(`snapconvert` here), so a new project only needs a name of its own.
+
 ## Ads
 
 Ad units belong to one website, so `frontend/src/config/ads.ts` starts empty. Create units for this domain, paste

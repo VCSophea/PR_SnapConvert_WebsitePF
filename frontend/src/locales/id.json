@@ -134,15 +134,15 @@
     "steps": [
       {
         "title": "Tambahkan file",
-        "text": "Taruh, tempel, atau pilih dari ponsel atau komputer. Boleh beberapa sekaligus."
+        "text": "Taruh, tempel, atau pilih. Boleh banyak sekaligus."
       },
       {
         "title": "Pilih hasil",
-        "text": "Pilih formatnya. Buka Opsi untuk mengatur kualitas, ukuran, atau halaman."
+        "text": "Pilih format. Atur kualitas atau ukuran di Opsi."
       },
       {
         "title": "Unduh",
-        "text": "Tekan Konversi lalu simpan filenya, atau ambil semuanya dalam satu ZIP."
+        "text": "Tekan Konversi, lalu simpan. File banyak jadi satu ZIP."
       }
     ],
     "tool": "{name} dalam tiga langkah"
@@ -153,19 +153,19 @@
     "items": [
       {
         "title": "File tetap milikmu",
-        "text": "Gambar, video, suara, PDF, dan data dikonversi oleh browsermu sendiri. Tidak pernah dikirim ke kami."
+        "text": "Browsermu yang bekerja. Gambar, video, suara, PDF, dan data tidak pernah dikirim ke kami."
       },
       {
         "title": "Banyak file sekaligus",
-        "text": "Tambahkan satu folder foto, konversi bersama, dan dapatkan satu ZIP."
+        "text": "Masukkan satu folder, dapat satu ZIP."
       },
       {
         "title": "Kendali penuh",
-        "text": "Atur kualitas, ukuran, resolusi, kualitas suara, awal dan akhir, atau nomor halaman."
+        "text": "Kualitas, ukuran, suara, awal dan akhir: kamu yang atur."
       },
       {
         "title": "Jalan di mana saja",
-        "text": "Browser modern apa pun di iPhone, Android, Mac, Windows, atau Linux. Tanpa instalasi."
+        "text": "iPhone, Android, Mac, Windows, atau Linux. Tanpa instal."
       }
     ]
   },
@@ -202,12 +202,12 @@
     "intro": "Ubah {from} menjadi {to} dalam hitungan detik. Beberapa file sekaligus, tanpa daftar.",
     "about": "Mengenal {from} dan {to}",
     "howQ": "Bagaimana cara mengubah {from} ke {to}?",
-    "howA": "Tambahkan file {from} di atas, pastikan {to} terpilih, lalu tekan Konversi. Setelah itu unduh hasilnya.",
+    "howA": "Tambahkan file {from} di atas, pilih {to}, lalu tekan Konversi. Setelah itu tinggal unduh.",
     "whereQ": "Apakah file {from} saya diunggah?",
     "whereLocal": "Tidak. Browsermu sendiri yang mengonversi, jadi file tidak meninggalkan perangkatmu.",
-    "whereServer": "Ya, konversi ini butuh program office lengkap, jadi berjalan di server kami. File langsung dihapus setelah dikonversi, dan tidak ada yang melihatnya.",
+    "whereServer": "Ya, konversi ini memakai server kami. File langsung dihapus setelahnya, dan tidak ada yang melihatnya.",
     "manyQ": "Bisakah mengubah beberapa file {from} sekaligus?",
-    "manyA": "Bisa. Tambahkan sebanyak yang kamu mau, konversi bersama, lalu unduh satu per satu atau sebagai ZIP."
+    "manyA": "Bisa, sebanyak yang kamu mau. Simpan satu per satu atau sebagai ZIP."
   },
   "pages": {
     "image": {
