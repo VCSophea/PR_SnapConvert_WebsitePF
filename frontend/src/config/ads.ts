@@ -31,12 +31,20 @@ export type AdUnit =
   | { type: "native"; src: string; containerId: string }
   | { type: "adsense"; slotId: string };
 
-/** Ad units belong to one website: make new ones for this site's address in Adsterra. */
+const banner300x250: Banner = { key: "ad4647af20ca458253fe8e6c85fd787b", width: 300, height: 250 };
+
+/** These units belong to snapconvert.space. Another address needs its own from Adsterra. */
 export const adUnits: Record<AdSlot, AdUnit | null> = {
-  top: null, // under the converter
+  // Under the converter
+  top: {
+    type: "banner",
+    phone: { key: "b10c5943235d8347d8b6532b05f47895", width: 320, height: 50 },
+    desktop: { key: "25d4623b4363c813e6eeb84885975ff2", width: 728, height: 90 },
+  },
   middle: null, // below "How it works"
-  bottom: null,
-  sidebar: null, // beside the FAQ, from 1024px up
+  bottom: { type: "banner", phone: banner300x250, desktop: banner300x250 },
+  // Beside the FAQ, from 1024px up
+  sidebar: { type: "banner", desktop: { key: "0c5f4e68b43faa879b476d6a0c8d2266", width: 160, height: 600 } },
 };
 
 /** Loaded on the converter pages only, not on the legal pages. */

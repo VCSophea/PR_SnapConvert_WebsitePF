@@ -188,8 +188,8 @@ Several projects can share one Redis: give them the same `REDIS_URL`. Every key 
 
 ## Ads
 
-Ad units belong to one website, so `frontend/src/config/ads.ts` starts empty. Create units for this domain, paste
-their codes there and rebuild. Real ads never load on localhost.
+Ad units belong to one website: the ones in `frontend/src/config/ads.ts` are for snapconvert.space. To add or change
+one, paste its code there and rebuild. Real ads never load on localhost.
 
 ## Languages
 
