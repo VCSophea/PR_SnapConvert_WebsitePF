@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "title": "Convertor de fișiere gratuit: imagini, video, PDF",
+    "description": "Convertește gratuit online imagini, videoclipuri, muzică, PDF și fișiere Office. Majoritatea fișierelor nu părăsesc dispozitivul tău. Fără cont."
+  },
+  "kinds": {
+    "image": "Imagini",
+    "video": "Video",
+    "audio": "Audio",
+    "pdf": "PDF",
+    "document": "Documente",
+    "data": "Date"
+  },
+  "hero": {
+    "badge": "Convertor de fișiere gratuit și privat",
+    "title": "Convertește orice fișier.",
+    "accent": "Simplu și frumos.",
+    "intro": "Imagini, video, muzică, PDF și fișiere Office. Adaugă-le, alege un format, gata."
+  },
+  "trust": [
+    "Privat din start",
+    "Gratuit, fără cont",
+    "Fără watermark"
+  ],
+  "drop": {
+    "title": "Trage fișierele aici",
+    "release": "Eliberează pentru a le adăuga",
+    "text": "sau alege-le de pe dispozitiv. Le poți și lipi.",
+    "choose": "Alege fișiere",
+    "add": "Adaugă fișiere",
+    "local": "Fișierele rămân pe dispozitivul tău. Nimic nu se încarcă.",
+    "server": "Fișierele Office sunt convertite pe serverul nostru și șterse imediat după.",
+    "limit": "Până la {size} per fișier"
+  },
+  "queue": {
+    "title": "Fișierele tale",
+    "to": "Convertește în",
+    "allTo": "Convertește tot în",
+    "convert": "Convertește",
+    "convertAll": "Convertește {count} fișiere",
+    "converting": "Se convertește",
+    "cancel": "Anulează",
+    "download": "Descarcă",
+    "downloadAll": "Descarcă tot (ZIP)",
+    "clear": "Șterge tot",
+    "remove": "Elimină",
+    "options": "Opțiuni",
+    "applyAll": "Folosește pentru toate fișierele",
+    "up": "Mută în sus",
+    "down": "Mută în jos",
+    "waiting": "În așteptare",
+    "done": "Gata",
+    "engine": "Se încarcă convertorul, doar prima dată",
+    "smaller": "Cu {percent}% mai mic",
+    "same": "Este deja la minimum",
+    "combined": "Totul într-un fișier",
+    "files": "{count} fișiere",
+    "retry": "Încearcă din nou",
+    "skipped": "Aceste fișiere nu pot fi folosite aici: {names}",
+    "ready": "Fișierele tale sunt gata",
+    "edit": "Editează"
+  },
+  "targets": {
+    "compress": "Micșorează",
+    "trim": "Taie",
+    "mute": "Elimină sunetul",
+    "rotate": "Rotește",
+    "merge": "Unește într-un PDF",
+    "split": "Extrage pagini"
+  },
+  "options": {
+    "quality": "Calitate",
+    "size": "Dimensiune maximă",
+    "width": "Lățime",
+    "height": "Înălțime",
+    "keep": "Păstrează originalul",
+    "rotate": "Rotește",
+    "none": "Fără",
+    "grayscale": "Alb-negru",
+    "background": "Fundal",
+    "combine": "Pune toate imaginile într-un PDF",
+    "page": "Format pagină",
+    "fit": "La fel ca imaginea",
+    "resolution": "Rezoluție",
+    "level": "Calitate",
+    "high": "Cea mai bună calitate",
+    "medium": "Echilibrat",
+    "small": "Cel mai mic fișier",
+    "mute": "Elimină sunetul",
+    "fps": "Cadre pe secundă",
+    "bitrate": "Calitatea sunetului",
+    "start": "Început (secunde)",
+    "end": "Sfârșit (secunde)",
+    "pages": "Pagini",
+    "pagesHint": "Toate sau, de ex., 1-3, 5",
+    "separate": "Un fișier per pagină",
+    "dpi": "Claritate",
+    "maxKb": "Fișier maxim (KB)",
+    "keepAny": "Orice mărime"
+  },
+  "errors": {
+    "damaged": "Fișierul este deteriorat sau nu are tipul indicat de nume.",
+    "noAudio": "Acest videoclip nu are sunet.",
+    "memory": "Fișierul este prea mare pentru browser. Încearcă o dimensiune mai mică sau un computer.",
+    "protected": "Fișierul are parolă. Elimin-o mai întâi.",
+    "timeout": "A durat prea mult. Încearcă un fișier mai mic.",
+    "network": "Fără conexiune. Verifică internetul și încearcă din nou.",
+    "tooLarge": "Fișierul este prea mare.",
+    "busy": "Serverul este ocupat. Încearcă din nou imediat.",
+    "limited": "Prea multe cereri. Așteaptă un minut și încearcă din nou.",
+    "pages": "Verifică numerele paginilor, de ex. 1-3, 5.",
+    "needTwo": "Adaugă cel puțin două PDF-uri.",
+    "failed": "Fișierul nu a putut fi convertit. Verifică opțiunile și încearcă din nou.",
+    "times": "Verifică începutul și sfârșitul. Începutul trebuie să fie primul și în interiorul fișierului."
+  },
+  "tools": {
+    "kicker": "Toate instrumentele",
+    "title": "Ce vrei să convertești?",
+    "text": "Alege un instrument sau trage un fișier mai sus.",
+    "popular": "Populare",
+    "more": "Alte convertoare",
+    "name": "{from} în {to}",
+    "search": "Caută, de ex. HEIC în JPG sau taie",
+    "none": "Nimic găsit. Trage fișierul mai sus ca să vezi în ce se poate transforma.",
+    "all": "Vezi toate cele {count}",
+    "edit": "Editează și micșorează",
+    "convert": "Convertește",
+    "related": "Convertoare similare"
+  },
+  "how": {
+    "kicker": "Trei pași",
+    "title": "Cum funcționează",
+    "pair": "Cum convertești {from} în {to}",
+    "steps": [
+      {
+        "title": "Adaugă fișierele",
+        "text": "Trage-le, lipește-le sau alege-le. Merg și mai multe odată."
+      },
+      {
+        "title": "Alege rezultatul",
+        "text": "Alege un format. Setează calitatea sau mărimea în Opțiuni."
+      },
+      {
+        "title": "Descarcă",
+        "text": "Apasă Convertește, apoi salvează. Mai multe fișiere vin într-un ZIP."
+      }
+    ],
+    "tool": "{name} în trei pași"
+  },
+  "features": {
+    "kicker": "De ce SnapConvert",
+    "title": "Rapid și privat",
+    "items": [
+      {
+        "title": "Fișierele tale rămân ale tale",
+        "text": "Browserul tău face treaba. Imaginile, video, sunetul, PDF-urile și datele nu ne sunt trimise niciodată."
+      },
+      {
+        "title": "Multe fișiere odată",
+        "text": "Adaugă un folder întreg și primești un ZIP."
+      },
+      {
+        "title": "Control real",
+        "text": "Calitate, mărime, sunet, început și sfârșit: tu decizi."
+      },
+      {
+        "title": "Merge oriunde",
+        "text": "iPhone, Android, Mac, Windows sau Linux. Nimic de instalat."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Bine de știut",
+    "title": "Întrebări frecvente",
+    "items": [
+      {
+        "q": "SnapConvert este gratuit?",
+        "a": "Da. Fără cont, fără watermark și fără limită zilnică. Reclamele plătesc site-ul."
+      },
+      {
+        "q": "Fișierele mele sunt încărcate?",
+        "a": "Imaginile, video, audio, instrumentele PDF și datele se convertesc în browser și nu părăsesc dispozitivul. Doar conversiile Office, ca Word în PDF sau PDF în Word, folosesc serverul nostru. Acele fișiere sunt șterse imediat după."
+      },
+      {
+        "q": "Cât de mare poate fi un fișier?",
+        "a": "Până la 1 GB pentru video, 500 MB pentru audio, 200 MB pentru PDF, 100 MB pentru imagini și 25 MB pentru fișiere Office. Videoclipurile foarte mari cer și un dispozitiv cu memorie suficientă."
+      },
+      {
+        "q": "De ce este primul videoclip mai lent?",
+        "a": "Browserul încarcă mai întâi convertorul video, cam 10 MB. Apoi este gata. Videoclipurile lungi durează, pentru că lucrează propriul tău dispozitiv."
+      },
+      {
+        "q": "Merge pe telefon?",
+        "a": "Da. Alege fișiere din aplicația de poze sau fișiere și salvează rezultatul la fel. Pentru videoclipuri lungi, un computer este mai rapid."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "Convertor {from} în {to}: gratuit online",
+    "description": "Convertește {from} în {to} online gratuit. Mai multe fișiere odată, fără cont și fără watermark. {about}",
+    "accent": "Convertor online gratuit",
+    "intro": "Transformă {from} în {to} în câteva secunde. Mai multe fișiere odată, fără cont.",
+    "about": "{from} și {to} pe scurt",
+    "howQ": "Cum convertesc {from} în {to}?",
+    "howA": "Adaugă fișierul {from} mai sus, alege {to} și apasă Convertește. Apoi descarcă-l.",
+    "whereQ": "Fișierul meu {from} este încărcat?",
+    "whereLocal": "Nu. Îl convertește browserul tău, deci fișierul nu părăsește dispozitivul.",
+    "whereServer": "Da. Aici este nevoie de serverul nostru. Fișierul este șters imediat după și nimeni nu se uită la el.",
+    "manyQ": "Pot converti mai multe fișiere {from} odată?",
+    "manyA": "Da, oricâte. Salvează-le pe rând sau ca ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Convertor de imagini",
+      "metaTitle": "Convertor de imagini: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Convertește poze și imagini în orice format sau fă-le mai mici. Totul se întâmplă pe dispozitivul tău. Gratuit, privat, fără cont.",
+      "title": "Convertor de imagini",
+      "intro": "Convertește poze și imagini în orice format sau fă-le mai mici. Totul se întâmplă pe dispozitivul tău.",
+      "q": "Ce format de imagine să aleg?",
+      "a": "JPG pentru poze care trebuie să se deschidă oriunde, PNG pentru logouri și capturi de ecran, WebP sau AVIF pentru cele mai mici fișiere pe un site."
+    },
+    "video": {
+      "name": "Convertor video",
+      "metaTitle": "Convertor video: MP4, MOV, WebM, MKV, GIF",
+      "description": "Videoclipuri care merg oriunde. Taie-le, schimbă rezoluția sau fă-le GIF. Gratuit, privat, fără cont.",
+      "title": "Convertor video",
+      "intro": "Videoclipuri care merg oriunde. Taie-le, schimbă rezoluția sau fă-le GIF.",
+      "q": "Ce format video merge oriunde?",
+      "a": "MP4. Merge pe telefoane, televizoare, computere și aplicații sociale, deci alege-l dacă nu ești sigur."
+    },
+    "audio": {
+      "name": "Convertor audio",
+      "metaTitle": "Convertor audio: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Convertește melodii, mesaje vocale și înregistrări sau salvează sunetul unui videoclip. Gratuit, privat, fără cont.",
+      "title": "Convertor audio",
+      "intro": "Convertește melodii, mesaje vocale și înregistrări sau salvează sunetul unui videoclip.",
+      "q": "Sună mai bine un MP3 convertit în WAV?",
+      "a": "Nu. Ce a eliminat MP3 nu mai revine. Alege WAV doar când un program îl cere."
+    },
+    "pdf": {
+      "name": "Instrumente PDF",
+      "metaTitle": "Instrumente PDF: gratuit online",
+      "description": "Unește, împarte, micșorează, rotește sau convertește PDF-uri. Fără watermark. Gratuit, privat, fără cont.",
+      "title": "Instrumente PDF",
+      "intro": "Unește, împarte, micșorează, rotește sau convertește PDF-uri. Fără watermark.",
+      "q": "Am nevoie de cont sau de un program?",
+      "a": "Nu. Totul rulează în browser. Doar PDF în Word folosește serverul nostru, iar fișierul este șters imediat."
+    },
+    "document": {
+      "name": "Convertor de documente",
+      "metaTitle": "Convertor de documente: Word, Excel, PowerPoint, PDF",
+      "description": "Transformă fișiere Word, Excel și PowerPoint în PDF sau în alt format Office. Gratuit, privat, fără cont.",
+      "title": "Convertor de documente",
+      "intro": "Transformă fișiere Word, Excel și PowerPoint în PDF sau în alt format Office.",
+      "q": "Documentul va arăta la fel?",
+      "a": "De obicei, da. Fonturile neobișnuite sunt înlocuite cu unele similare, deci verifică rezultatul înainte de a-l trimite."
+    },
+    "data": {
+      "name": "Convertor de date",
+      "metaTitle": "Convertor de date: CSV, JSON, XML, YAML",
+      "description": "Mută tabele și setări între CSV, JSON, XML și YAML. Datele rămân pe dispozitivul tău. Gratuit, privat, fără cont.",
+      "title": "Convertor de date",
+      "intro": "Mută tabele și setări între CSV, JSON, XML și YAML. Datele rămân pe dispozitivul tău.",
+      "q": "Ce se întâmplă cu JSON imbricat într-un CSV?",
+      "a": "Un tabel nu are niveluri, deci valorile imbricate devin coloane cu nume combinat sau rămân text."
+    },
+    "compress-image": {
+      "name": "Comprimă imagini",
+      "metaTitle": "Comprimă imagini: gratuit online",
+      "description": "Micșorează pozele pentru e-mail, formulare și site-uri. Tu alegi cât. Gratuit, privat, fără cont.",
+      "title": "Comprimă imagini",
+      "intro": "Micșorează pozele pentru e-mail, formulare și site-uri. Tu alegi cât.",
+      "q": "Cu cât se micșorează poza?",
+      "a": "La calitate 80%, pozele scad adesea la jumătate sau mai mult, iar diferența abia se vede. Poți încerca mai multe setări."
+    },
+    "resize-image": {
+      "name": "Redimensionează imagini",
+      "metaTitle": "Redimensionează imagini: gratuit online",
+      "description": "Setează lățimea sau înălțimea maximă în pixeli. Forma imaginii rămâne aceeași. Gratuit, privat, fără cont.",
+      "title": "Redimensionează imagini",
+      "intro": "Setează lățimea sau înălțimea maximă în pixeli. Forma imaginii rămâne aceeași.",
+      "q": "Pot mări o imagine?",
+      "a": "Nu, doar micșora. Mărită ar fi neclară, deci imaginile mici își păstrează dimensiunea."
+    },
+    "compress-video": {
+      "name": "Comprimă video",
+      "metaTitle": "Comprimă video: gratuit online",
+      "description": "Fă un videoclip destul de mic pentru a fi trimis. O rezoluție mai mică economisește și mai mult. Gratuit, privat, fără cont.",
+      "title": "Comprimă video",
+      "intro": "Fă un videoclip destul de mic pentru a fi trimis. O rezoluție mai mică economisește și mai mult.",
+      "q": "Cum obțin un videoclip destul de mic pentru trimis?",
+      "a": "Alege 720p sau 480p și \"Cel mai mic fișier\". Poți seta și începutul și sfârșitul, ca să trimiți doar partea importantă."
+    },
+    "merge-pdf": {
+      "name": "Unește PDF",
+      "metaTitle": "Unește PDF: gratuit online",
+      "description": "Adaugă PDF-urile, pune-le în ordine și salvează-le într-un singur fișier. Gratuit, privat, fără cont.",
+      "title": "Unește PDF",
+      "intro": "Adaugă PDF-urile, pune-le în ordine și salvează-le într-un singur fișier.",
+      "q": "Pot schimba ordinea fișierelor?",
+      "a": "Da. Folosește săgețile de lângă fiecare fișier înainte de unire."
+    },
+    "split-pdf": {
+      "name": "Împarte PDF",
+      "metaTitle": "Împarte PDF: gratuit online",
+      "description": "Păstrează doar paginile necesare sau salvează fiecare pagină ca fișier separat. Gratuit, privat, fără cont.",
+      "title": "Împarte PDF",
+      "intro": "Păstrează doar paginile necesare sau salvează fiecare pagină ca fișier separat.",
+      "q": "Cum aleg paginile?",
+      "a": "Deschide Opțiuni și scrie-le, de exemplu 1-3, 5. Bifează \"Un fișier per pagină\" ca să primești fiecare pagină separat."
+    },
+    "compress-pdf": {
+      "name": "Comprimă PDF",
+      "metaTitle": "Comprimă PDF: gratuit online",
+      "description": "Micșorează imaginile din PDF. Textul rămâne clar. Gratuit, privat, fără cont.",
+      "title": "Comprimă PDF",
+      "intro": "Micșorează imaginile din PDF. Textul rămâne clar.",
+      "q": "De ce s-a micșorat puțin PDF-ul meu?",
+      "a": "Doar imaginile din el se pot micșora. Un PDF numai cu text este deja mic."
+    },
+    "rotate-pdf": {
+      "name": "Rotește PDF",
+      "metaTitle": "Rotește PDF: gratuit online",
+      "description": "Îndreaptă paginile întoarse, pe toate sau doar câteva. Gratuit, privat, fără cont.",
+      "title": "Rotește PDF",
+      "intro": "Îndreaptă paginile întoarse, pe toate sau doar câteva.",
+      "q": "Pot roti o singură pagină?",
+      "a": "Da. Scrie numărul ei la Pagini și lasă restul așa cum sunt."
+    },
+    "compress-jpg": {
+      "name": "Comprimă JPG",
+      "metaTitle": "Comprimă JPG: gratuit online",
+      "description": "Poze JPG mai mici pentru e-mail, formulare și site-uri, la calitatea aleasă de tine. Gratuit, privat, fără cont.",
+      "title": "Comprimă JPG",
+      "intro": "Poze JPG mai mici pentru e-mail, formulare și site-uri, la calitatea aleasă de tine.",
+      "q": "Care este cea mai bună calitate pentru JPG?",
+      "a": "80-85% arată aproape ca originalul. Sub 60% apar pătrățele și margini neclare."
+    },
+    "compress-png": {
+      "name": "Comprimă PNG",
+      "metaTitle": "Comprimă PNG: gratuit online",
+      "description": "Logouri și capturi de ecran mai mici. Fundalul transparent rămâne. Gratuit, privat, fără cont.",
+      "title": "Comprimă PNG",
+      "intro": "Logouri și capturi de ecran mai mici. Fundalul transparent rămâne.",
+      "q": "Cum se micșorează un PNG?",
+      "a": "Folosește mai puține culori. Logourile și capturile arată la fel. Pentru poze, WebP sau JPG economisesc mult mai mult."
+    },
+    "compress-to-kb": {
+      "name": "Comprimă poza la KB",
+      "metaTitle": "Comprimă poza la 100 KB, 50 KB, 20 KB",
+      "description": "Scrie mărimea maximă acceptată de formular. Primești cea mai bună calitate care încape. Gratuit, privat, fără cont.",
+      "title": "Comprimă poza la 100 KB",
+      "intro": "Scrie mărimea maximă acceptată de formular. Primești cea mai bună calitate care încape.",
+      "q": "Cum obțin 50 KB sau 20 KB?",
+      "a": "Deschide Opțiuni și scrie numărul la \"Fișier maxim (KB)\". Dacă doar calitatea nu ajunge, și imaginea devine puțin mai mică."
+    },
+    "rotate-image": {
+      "name": "Rotește imagini",
+      "metaTitle": "Rotește imagini: gratuit online",
+      "description": "Îndreaptă pozele întoarse, una sau mai multe odată. Gratuit, privat, fără cont.",
+      "title": "Rotește imagini",
+      "intro": "Îndreaptă pozele întoarse, una sau mai multe odată.",
+      "q": "Poza își pierde calitatea?",
+      "a": "PNG rămâne identic. JPG, WebP și AVIF se salvează din nou la calitate înaltă, iar diferența abia se vede."
+    },
+    "trim-video": {
+      "name": "Taie video",
+      "metaTitle": "Taie video: gratuit online",
+      "description": "Scrie începutul și sfârșitul în secunde și păstrează doar partea dorită. Gratuit, privat, fără cont.",
+      "title": "Taie video",
+      "intro": "Scrie începutul și sfârșitul în secunde și păstrează doar partea dorită.",
+      "q": "Cum scot mijlocul unui videoclip?",
+      "a": "Taie-l de două ori: o dată pentru prima parte și o dată pentru a doua. Fiecare tăiere păstrează o bucată."
+    },
+    "mute-video": {
+      "name": "Elimină sunetul din video",
+      "metaTitle": "Elimină sunetul din video: gratuit online",
+      "description": "Scoate sunetul dintr-un videoclip înainte să îl distribui. Gratuit, privat, fără cont.",
+      "title": "Elimină sunetul din video",
+      "intro": "Scoate sunetul dintr-un videoclip înainte să îl distribui.",
+      "q": "Se schimbă imaginea?",
+      "a": "La majoritatea fișierelor MP4 și MOV imaginea este copiată exact, deci durează doar câteva secunde."
+    },
+    "rotate-video": {
+      "name": "Rotește video",
+      "metaTitle": "Rotește video: gratuit online",
+      "description": "Repară videoclipurile filmate pe o parte sau cu susul în jos. Gratuit, privat, fără cont.",
+      "title": "Rotește video",
+      "intro": "Repară videoclipurile filmate pe o parte sau cu susul în jos.",
+      "q": "În ce direcție se rotește?",
+      "a": "În sensul acelor de ceasornic. 90° pentru un sfert de tură, 180° pentru răsturnat și 270° pentru un sfert de tură la stânga."
+    },
+    "trim-audio": {
+      "name": "Taie audio",
+      "metaTitle": "Taie MP3: gratuit online",
+      "description": "Taie o melodie sau o înregistrare la partea de care ai nevoie. Gratuit, privat, fără cont.",
+      "title": "Taie MP3",
+      "intro": "Taie o melodie sau o înregistrare la partea de care ai nevoie.",
+      "q": "Cum fac un ton de apel?",
+      "a": "Pentru iPhone alege formatul M4R. Pentru Android taie un MP3 și alege-l în setările de sunet."
+    },
+    "compress-audio": {
+      "name": "Comprimă audio",
+      "metaTitle": "Comprimă audio: gratuit online",
+      "description": "Înregistrări și melodii mai mici, mai ușor de trimis. Gratuit, privat, fără cont.",
+      "title": "Comprimă audio",
+      "intro": "Înregistrări și melodii mai mici, mai ușor de trimis.",
+      "q": "Cât de mică poate fi o înregistrare?",
+      "a": "Vocea rămâne clară cu \"Cel mai mic fișier\", cam jumătate de megabyte pe minut. Folosește \"Echilibrat\" pentru muzică."
+    }
+  },
+  "facts": {
+    "jpg": "JPG este formatul foto care se deschide pe orice telefon, computer și site.",
+    "png": "PNG păstrează fiecare detaliu și zonele transparente, potrivit pentru logouri și capturi.",
+    "webp": "WebP face imaginile web mai mici, dar unele aplicații vechi nu îl deschid.",
+    "avif": "AVIF este un format nou cu fișiere foarte mici, pe care multe aplicații încă nu îl deschid.",
+    "heic": "HEIC este formatul pozelor de iPhone. Multe aplicații Windows și Android nu îl deschid.",
+    "gif": "GIF redă animații scurte fără sunet aproape oriunde.",
+    "svg": "SVG este un desen din forme, clar la orice mărime, pe care multe aplicații nu îl deschid.",
+    "tiff": "TIFF se folosește la scanări și tipar, iar fișierele sunt foarte mari.",
+    "ico": "ICO este formatul pictogramelor de site și Windows.",
+    "mp4": "MP4 merge pe aproape orice telefon, televizor, computer și aplicație socială.",
+    "mov": "MOV este formatul înregistrat de iPhone și Mac, pe care unele dispozitive nu îl redau.",
+    "mkv": "MKV este obișnuit la filme, dar multe televizoare, telefoane și editoare nu îl deschid.",
+    "webm": "WebM este un format video mic, făcut pentru site-uri.",
+    "avi": "AVI este un format video Windows vechi, cu fișiere mari.",
+    "mp3": "MP3 merge pe orice dispozitiv și are fișiere mici.",
+    "wav": "WAV este sunet necomprimat pentru editare, deci fișierele sunt mari.",
+    "m4a": "M4A este formatul de sunet al iPhone și Apple Music.",
+    "ogg": "OGG este un format de sunet deschis pentru jocuri și aplicații de chat.",
+    "flac": "FLAC păstrează calitatea completă a sunetului într-un fișier mare.",
+    "m4r": "M4R este formatul tonurilor de apel iPhone, de cel mult 30 de secunde.",
+    "pdf": "PDF arată la fel pe orice dispozitiv și este ușor de tipărit și distribuit.",
+    "docx": "Fișierele Word se editează ușor, dar pot arăta diferit pe alt dispozitiv.",
+    "xlsx": "Fișierele Excel conțin tabele, formule și grafice.",
+    "pptx": "Fișierele PowerPoint conțin diapozitive pentru prezentări.",
+    "txt": "TXT este text simplu, fără formatare.",
+    "odt": "ODT este formatul de documente LibreOffice și OpenOffice.",
+    "csv": "CSV este un tabel simplu citit de Excel, Google Sheets și baze de date.",
+    "json": "JSON este formatul de date schimbat între aplicații și site-uri.",
+    "xml": "XML este un format de date structurat folosit de multe sisteme vechi.",
+    "yaml": "YAML este un format ușor de citit pentru setări.",
+    "md": "Markdown este text simplu cu semne pentru titluri și liste.",
+    "html": "HTML este limbajul paginilor web.",
+    "jfif": "JFIF este o poză JPG cu alt nume. Windows salvează uneori așa imaginile de pe web.",
+    "bmp": "BMP este un format de imagine Windows vechi, fără compresie, cu fișiere uriașe.",
+    "wmv": "WMV este un format video Windows vechi pe care telefoanele și Mac nu îl redau singure.",
+    "flv": "FLV este vechiul format video Flash. Azi aproape niciun player nu îl mai acceptă.",
+    "3gp": "3GP este un format video mic, de calitate slabă, de pe telefoane vechi.",
+    "mpg": "MPG este formatul video al DVD-urilor și camerelor vechi.",
+    "ts": "TS este folosit de recordere TV și camere video, iar multe editoare nu îl deschid.",
+    "aac": "AAC este sunet comprimat brut pe care unele playere nu îl recunosc.",
+    "opus": "OPUS este formatul mic al mesajelor vocale din aplicațiile de chat.",
+    "wma": "WMA este un format de sunet Windows vechi pe care telefoanele adesea nu îl redau.",
+    "amr": "AMR este formatul înregistrărilor vocale de pe telefoane vechi.",
+    "aiff": "AIFF este sunet necomprimat de pe Mac, cu fișiere mari.",
+    "doc": "DOC este formatul Word dinainte de 2007. Programele noi îl pot afișa diferit.",
+    "xls": "XLS este formatul Excel dinainte de 2007, cu cel mult 65.536 de rânduri.",
+    "ppt": "PPT este formatul PowerPoint dinainte de 2007.",
+    "rtf": "RTF este text cu formatare simplă, deschis de aproape orice procesor de text.",
+    "ods": "ODS este formatul foilor de calcul LibreOffice și OpenOffice.",
+    "odp": "ODP este formatul prezentărilor LibreOffice și OpenOffice.",
+    "tsv": "TSV este un tabel simplu, cu taburi între coloane."
+  },
+  "footer": {
+    "about": "Convertește imagini, video, audio, PDF și fișiere Office, privat și gratuit.",
+    "notice": "Convertește doar fișiere care îți aparțin sau pe care ai voie să le folosești.",
+    "legal": "Informații legale și ajutor",
+    "terms": "Termeni și condiții",
+    "privacy": "Politica de confidențialitate",
+    "dmca": "DMCA",
+    "contact": "Contact"
+  },
+  "nav": {
+    "home": "Acasă",
+    "language": "Limbă",
+    "theme": "Comută între luminos și întunecat",
+    "skip": "Sari la conținut",
+    "close": "Închide"
+  },
+  "feedback": {
+    "button": "Feedback",
+    "title": "Trimite-ne feedback",
+    "text": "Ai găsit o problemă sau ai o idee? Spune-ne.",
+    "problem": "Problemă",
+    "idea": "Idee",
+    "praise": "Îmi place",
+    "message": "Mesajul tău",
+    "placeholder": "Ce s-a întâmplat sau ce ți-ai dori?",
+    "contact": "E-mail sau Telegram (opțional)",
+    "contactHint": "Doar dacă vrei un răspuns",
+    "send": "Trimite",
+    "sending": "Se trimite",
+    "sent": "Mulțumim!",
+    "sentText": "Mesajul tău a ajuns la echipa noastră.",
+    "empty": "Scrie mai întâi un mesaj.",
+    "failed": "Mesajul nu a putut fi trimis. Încearcă din nou imediat."
+  },
+  "ad": "Publicitate",
+  "glance": {
+    "title": "{from} sau {to}?",
+    "size": "Mărimea fișierului",
+    "small": "Mică",
+    "medium": "Medie",
+    "large": "Mare",
+    "opens": "Se deschide pe",
+    "most": "Aproape orice dispozitiv",
+    "some": "Doar unele aplicații",
+    "lossless": "Calitate completă",
+    "clear": "Zone transparente",
+    "editable": "Ușor de editat",
+    "yes": "Da",
+    "no": "Nu"
+  }
+}

@@ -15,6 +15,19 @@ export const locales = {
   pt: { name: "Português", tag: "pt", og: "pt_BR", hint: "Ver esta página em português" },
   fr: { name: "Français", tag: "fr", og: "fr_FR", hint: "Voir cette page en français" },
   ar: { name: "العربية", tag: "ar", og: "ar_AR", hint: "عرض هذه الصفحة بالعربية" },
+  ms: { name: "Melayu", tag: "ms", og: "ms_MY", hint: "Lihat halaman ini dalam Bahasa Melayu" },
+  jv: { name: "Basa Jawa", tag: "jv", og: "jv_ID", hint: "Deleng kaca iki nganggo basa Jawa" },
+  ko: { name: "한국어", tag: "ko", og: "ko_KR", hint: "이 페이지를 한국어로 보기" },
+  de: { name: "Deutsch", tag: "de", og: "de_DE", hint: "Diese Seite auf Deutsch ansehen" },
+  it: { name: "Italiano", tag: "it", og: "it_IT", hint: "Vedi questa pagina in italiano" },
+  nl: { name: "Nederlands", tag: "nl", og: "nl_NL", hint: "Bekijk deze pagina in het Nederlands" },
+  pl: { name: "Polski", tag: "pl", og: "pl_PL", hint: "Zobacz tę stronę po polsku" },
+  cs: { name: "Čeština", tag: "cs", og: "cs_CZ", hint: "Zobrazit tuto stránku v češtině" },
+  ro: { name: "Română", tag: "ro", og: "ro_RO", hint: "Vezi această pagină în română" },
+  tr: { name: "Türkçe", tag: "tr", og: "tr_TR", hint: "Bu sayfayı Türkçe görüntüle" },
+  el: { name: "Ελληνικά", tag: "el", og: "el_GR", hint: "Δες αυτή τη σελίδα στα ελληνικά" },
+  uk: { name: "Українська", tag: "uk", og: "uk_UA", hint: "Переглянути цю сторінку українською" },
+  ru: { name: "Русский", tag: "ru", og: "ru_RU", hint: "Посмотреть эту страницу на русском" },
 } as const;
 
 export type Locale = keyof typeof locales;

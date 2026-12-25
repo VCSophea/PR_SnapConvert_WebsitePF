@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "title": "Převodník souborů zdarma: obrázky, video, PDF",
+    "description": "Převádějte obrázky, videa, hudbu, PDF a soubory Office online zdarma. Většina souborů nikdy neopustí vaše zařízení. Bez registrace a vodoznaku."
+  },
+  "kinds": {
+    "image": "Obrázky",
+    "video": "Video",
+    "audio": "Zvuk",
+    "pdf": "PDF",
+    "document": "Dokumenty",
+    "data": "Data"
+  },
+  "hero": {
+    "badge": "Převodník souborů zdarma a v soukromí",
+    "title": "Převeďte jakýkoli soubor.",
+    "accent": "Krásně jednoduše.",
+    "intro": "Obrázky, video, hudba, PDF a soubory Office. Přetáhněte je, vyberte formát, hotovo."
+  },
+  "trust": [
+    "Soukromí od začátku",
+    "Zdarma, bez registrace",
+    "Bez vodoznaku"
+  ],
+  "drop": {
+    "title": "Přetáhněte soubory sem",
+    "release": "Pusťte a přidají se",
+    "text": "nebo je vyberte ze zařízení. Můžete je i vložit.",
+    "choose": "Vybrat soubory",
+    "add": "Přidat soubory",
+    "local": "Soubory zůstávají ve vašem zařízení. Nic se nenahrává.",
+    "server": "Soubory Office převádíme na našem serveru a hned poté je mažeme.",
+    "limit": "Až {size} na soubor"
+  },
+  "queue": {
+    "title": "Vaše soubory",
+    "to": "Převést na",
+    "allTo": "Převést vše na",
+    "convert": "Převést",
+    "convertAll": "Převést soubory ({count})",
+    "converting": "Převádím",
+    "cancel": "Zrušit",
+    "download": "Stáhnout",
+    "downloadAll": "Stáhnout vše (ZIP)",
+    "clear": "Vymazat vše",
+    "remove": "Odebrat",
+    "options": "Možnosti",
+    "applyAll": "Použít pro všechny soubory",
+    "up": "Posunout nahoru",
+    "down": "Posunout dolů",
+    "waiting": "Čeká",
+    "done": "Hotovo",
+    "engine": "Načítám převodník, jen poprvé",
+    "smaller": "O {percent} % menší",
+    "same": "Menší už to nejde",
+    "combined": "Vše v jednom souboru",
+    "files": "Soubory: {count}",
+    "retry": "Zkusit znovu",
+    "skipped": "Tyto soubory zde nelze použít: {names}",
+    "ready": "Soubory jsou připravené",
+    "edit": "Upravit"
+  },
+  "targets": {
+    "compress": "Zmenšit",
+    "trim": "Oříznout",
+    "mute": "Odstranit zvuk",
+    "rotate": "Otočit",
+    "merge": "Spojit do jednoho PDF",
+    "split": "Vyjmout stránky"
+  },
+  "options": {
+    "quality": "Kvalita",
+    "size": "Největší rozměr",
+    "width": "Šířka",
+    "height": "Výška",
+    "keep": "Ponechat původní",
+    "rotate": "Otočit",
+    "none": "Žádné",
+    "grayscale": "Černobíle",
+    "background": "Pozadí",
+    "combine": "Všechny obrázky do jednoho PDF",
+    "page": "Velikost stránky",
+    "fit": "Stejná jako obrázek",
+    "resolution": "Rozlišení",
+    "level": "Kvalita",
+    "high": "Nejlepší kvalita",
+    "medium": "Vyvážené",
+    "small": "Nejmenší soubor",
+    "mute": "Odstranit zvuk",
+    "fps": "Snímky za sekundu",
+    "bitrate": "Kvalita zvuku",
+    "start": "Začátek (sekundy)",
+    "end": "Konec (sekundy)",
+    "pages": "Stránky",
+    "pagesHint": "Všechny, nebo např. 1-3, 5",
+    "separate": "Každá stránka zvlášť",
+    "dpi": "Ostrost",
+    "maxKb": "Největší soubor (KB)",
+    "keepAny": "Libovolná velikost"
+  },
+  "errors": {
+    "damaged": "Soubor je poškozený, nebo nemá typ, který uvádí jeho název.",
+    "noAudio": "Toto video nemá zvuk.",
+    "memory": "Soubor je pro prohlížeč příliš velký. Zkuste menší rozměr nebo počítač.",
+    "protected": "Soubor je chráněný heslem. Nejdřív heslo odstraňte.",
+    "timeout": "Trvalo to příliš dlouho. Zkuste menší soubor.",
+    "network": "Nelze se připojit. Zkontrolujte internet a zkuste to znovu.",
+    "tooLarge": "Soubor je příliš velký.",
+    "busy": "Server je vytížený. Zkuste to za chvíli znovu.",
+    "limited": "Příliš mnoho požadavků. Počkejte minutu a zkuste to znovu.",
+    "pages": "Zkontrolujte čísla stránek, např. 1-3, 5.",
+    "needTwo": "Přidejte alespoň dvě PDF ke spojení.",
+    "failed": "Soubor se nepodařilo převést. Zkontrolujte možnosti a zkuste to znovu.",
+    "times": "Zkontrolujte začátek a konec. Začátek musí být první a uvnitř souboru."
+  },
+  "tools": {
+    "kicker": "Všechny nástroje",
+    "title": "Co chcete převést?",
+    "text": "Vyberte nástroj, nebo nahoru přetáhněte soubor.",
+    "popular": "Oblíbené",
+    "more": "Další převodníky",
+    "name": "{from} na {to}",
+    "search": "Hledat, např. HEIC na JPG nebo oříznout",
+    "none": "Nic jsme nenašli. Přetáhněte soubor nahoru a uvidíte, na co ho lze převést.",
+    "all": "Zobrazit všech {count}",
+    "edit": "Úpravy a zmenšení",
+    "convert": "Převést",
+    "related": "Podobné převodníky"
+  },
+  "how": {
+    "kicker": "Tři kroky",
+    "title": "Jak to funguje",
+    "pair": "Jak převést {from} na {to}",
+    "steps": [
+      {
+        "title": "Přidejte soubory",
+        "text": "Přetáhněte, vložte nebo vyberte. Klidně více najednou."
+      },
+      {
+        "title": "Vyberte výsledek",
+        "text": "Zvolte formát. Kvalitu a velikost nastavíte v části Možnosti."
+      },
+      {
+        "title": "Stáhnout",
+        "text": "Klepněte na Převést a uložte. Více souborů dostanete v jednom ZIPu."
+      }
+    ],
+    "tool": "{name} ve třech krocích"
+  },
+  "features": {
+    "kicker": "Proč SnapConvert",
+    "title": "Rychle a v soukromí",
+    "items": [
+      {
+        "title": "Soubory zůstávají vaše",
+        "text": "Práci dělá váš prohlížeč. Obrázky, video, zvuk, PDF a data nám nikdy neposíláte."
+      },
+      {
+        "title": "Mnoho souborů najednou",
+        "text": "Přidejte celou složku a získejte jeden ZIP."
+      },
+      {
+        "title": "Skutečná kontrola",
+        "text": "Kvalita, velikost, zvuk, začátek a konec: rozhodujete vy."
+      },
+      {
+        "title": "Funguje všude",
+        "text": "iPhone, Android, Mac, Windows i Linux. Nic se neinstaluje."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Dobré vědět",
+    "title": "Časté dotazy",
+    "items": [
+      {
+        "q": "Je SnapConvert zdarma?",
+        "a": "Ano. Žádný účet, žádný vodoznak ani denní limit. Web platí reklamy."
+      },
+      {
+        "q": "Nahrávají se moje soubory?",
+        "a": "Obrázky, video, zvuk, nástroje PDF a data se převádějí v prohlížeči a nikdy neopustí vaše zařízení. Náš server používají jen převody Office, třeba Word na PDF nebo PDF na Word. Tyto soubory hned po převodu mažeme."
+      },
+      {
+        "q": "Jak velký může soubor být?",
+        "a": "Až 1 GB pro video, 500 MB pro zvuk, 200 MB pro PDF, 100 MB pro obrázky a 25 MB pro soubory Office. Velmi velká videa potřebují i zařízení s dostatkem paměti."
+      },
+      {
+        "q": "Proč je první video pomalejší?",
+        "a": "Prohlížeč nejdřív načte převodník videa, asi 10 MB. Pak je připravený. Dlouhá videa zaberou čas, protože pracuje vaše zařízení."
+      },
+      {
+        "q": "Funguje to v telefonu?",
+        "a": "Ano. Vyberte soubory z aplikace s fotkami nebo soubory a výsledek stejně uložte. Pro dlouhá videa je rychlejší počítač."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "Převod {from} na {to}: zdarma online",
+    "description": "Převeďte {from} na {to} online zdarma. Více souborů najednou, bez registrace a bez vodoznaku. {about}",
+    "accent": "Online převodník zdarma",
+    "intro": "Převeďte {from} na {to} během pár sekund. Více souborů najednou, bez registrace.",
+    "about": "Co je {from} a {to}",
+    "howQ": "Jak převedu {from} na {to}?",
+    "howA": "Nahoře přidejte soubor {from}, zvolte {to} a klepněte na Převést. Pak ho stáhněte.",
+    "whereQ": "Nahrává se můj soubor {from}?",
+    "whereLocal": "Ne. Převádí ho váš prohlížeč, takže soubor nikdy neopustí vaše zařízení.",
+    "whereServer": "Ano. Tento převod potřebuje náš server. Soubor hned poté smažeme a nikdo si ho neprohlíží.",
+    "manyQ": "Mohu převést více souborů {from} najednou?",
+    "manyA": "Ano, kolik chcete. Uložte je po jednom nebo jako ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Převodník obrázků",
+      "metaTitle": "Převodník obrázků: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Převeďte fotky a obrázky do libovolného formátu nebo je zmenšete. Vše probíhá ve vašem zařízení. Zdarma, soukromě, bez registrace.",
+      "title": "Převodník obrázků",
+      "intro": "Převeďte fotky a obrázky do libovolného formátu nebo je zmenšete. Vše probíhá ve vašem zařízení.",
+      "q": "Jaký formát obrázku zvolit?",
+      "a": "JPG pro fotky, které se mají otevřít všude, PNG pro loga a snímky obrazovky, WebP nebo AVIF pro nejmenší soubory na webu."
+    },
+    "video": {
+      "name": "Převodník videa",
+      "metaTitle": "Převodník videa: MP4, MOV, WebM, MKV, GIF",
+      "description": "Videa, která hrají všude. Ořízněte je, změňte rozlišení nebo z nich udělejte GIF. Zdarma, soukromě, bez registrace.",
+      "title": "Převodník videa",
+      "intro": "Videa, která hrají všude. Ořízněte je, změňte rozlišení nebo z nich udělejte GIF.",
+      "q": "Který formát videa funguje všude?",
+      "a": "MP4. Přehrají ho telefony, televize, počítače i sociální aplikace, takže když váháte, zvolte ho."
+    },
+    "audio": {
+      "name": "Převodník zvuku",
+      "metaTitle": "Převodník zvuku: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Převádějte písničky, hlasové zprávy a nahrávky, nebo uložte zvuk z videa. Zdarma, soukromě, bez registrace.",
+      "title": "Převodník zvuku",
+      "intro": "Převádějte písničky, hlasové zprávy a nahrávky, nebo uložte zvuk z videa.",
+      "q": "Zní MP3 po převodu na WAV lépe?",
+      "a": "Ne. Co MP3 vynechalo, už se nevrátí. WAV zvolte jen tehdy, když ho program vyžaduje."
+    },
+    "pdf": {
+      "name": "Nástroje PDF",
+      "metaTitle": "Nástroje PDF: zdarma online",
+      "description": "Spojujte, rozdělujte, zmenšujte, otáčejte a převádějte PDF. Bez vodoznaku. Zdarma, soukromě, bez registrace.",
+      "title": "Nástroje PDF",
+      "intro": "Spojujte, rozdělujte, zmenšujte, otáčejte a převádějte PDF. Bez vodoznaku.",
+      "q": "Potřebuji účet nebo program?",
+      "a": "Ne. Vše běží v prohlížeči. Jen PDF na Word používá náš server a soubor hned poté smažeme."
+    },
+    "document": {
+      "name": "Převodník dokumentů",
+      "metaTitle": "Převodník dokumentů: Word, Excel, PowerPoint, PDF",
+      "description": "Převeďte soubory Word, Excel a PowerPoint do PDF nebo jiného kancelářského formátu. Zdarma, soukromě, bez registrace.",
+      "title": "Převodník dokumentů",
+      "intro": "Převeďte soubory Word, Excel a PowerPoint do PDF nebo jiného kancelářského formátu.",
+      "q": "Bude dokument vypadat stejně?",
+      "a": "Většinou ano. Neobvyklá písma nahradí podobná, proto výsledek před odesláním zkontrolujte."
+    },
+    "data": {
+      "name": "Převodník dat",
+      "metaTitle": "Převodník dat: CSV, JSON, XML, YAML",
+      "description": "Převádějte tabulky a nastavení mezi CSV, JSON, XML a YAML. Data zůstávají ve vašem zařízení. Zdarma, soukromě, bez registrace.",
+      "title": "Převodník dat",
+      "intro": "Převádějte tabulky a nastavení mezi CSV, JSON, XML a YAML. Data zůstávají ve vašem zařízení.",
+      "q": "Co se stane s vnořeným JSON v CSV?",
+      "a": "Tabulka nemá úrovně, takže vnořené hodnoty budou sloupce se složeným názvem, nebo zůstanou jako text."
+    },
+    "compress-image": {
+      "name": "Komprese obrázků",
+      "metaTitle": "Komprese obrázků: zdarma online",
+      "description": "Zmenšete fotky pro e-mail, formuláře a weby. O kolik, určíte sami. Zdarma, soukromě, bez registrace.",
+      "title": "Komprese obrázků",
+      "intro": "Zmenšete fotky pro e-mail, formuláře a weby. O kolik, určíte sami.",
+      "q": "O kolik se obrázek zmenší?",
+      "a": "Při kvalitě 80 % se fotky často zmenší na polovinu i víc a rozdíl je sotva vidět. Můžete vyzkoušet různá nastavení."
+    },
+    "resize-image": {
+      "name": "Změna velikosti obrázku",
+      "metaTitle": "Změna velikosti obrázku: zdarma online",
+      "description": "Nastavte největší šířku nebo výšku v pixelech. Poměr stran zůstane stejný. Zdarma, soukromě, bez registrace.",
+      "title": "Změna velikosti obrázku",
+      "intro": "Nastavte největší šířku nebo výšku v pixelech. Poměr stran zůstane stejný.",
+      "q": "Mohu obrázek zvětšit?",
+      "a": "Ne, jen zmenšit. Zvětšení by ho rozmazalo, takže malé obrázky zůstanou, jak jsou."
+    },
+    "compress-video": {
+      "name": "Komprese videa",
+      "metaTitle": "Komprese videa: zdarma online",
+      "description": "Zmenšete video, aby šlo poslat. Nižší rozlišení ušetří ještě víc. Zdarma, soukromě, bez registrace.",
+      "title": "Komprese videa",
+      "intro": "Zmenšete video, aby šlo poslat. Nižší rozlišení ušetří ještě víc.",
+      "q": "Jak zmenším video, aby šlo poslat?",
+      "a": "Zvolte 720p nebo 480p a „Nejmenší soubor“. Nastavením začátku a konce pošlete jen důležitou část."
+    },
+    "merge-pdf": {
+      "name": "Spojit PDF",
+      "metaTitle": "Spojit PDF: zdarma online",
+      "description": "Přidejte PDF, seřaďte je a uložte jako jeden soubor. Zdarma, soukromě, bez registrace.",
+      "title": "Spojit PDF",
+      "intro": "Přidejte PDF, seřaďte je a uložte jako jeden soubor.",
+      "q": "Mohu změnit pořadí souborů?",
+      "a": "Ano. Před spojením použijte šipky u každého souboru."
+    },
+    "split-pdf": {
+      "name": "Rozdělit PDF",
+      "metaTitle": "Rozdělit PDF: zdarma online",
+      "description": "Nechte si jen potřebné stránky, nebo uložte každou jako vlastní soubor. Zdarma, soukromě, bez registrace.",
+      "title": "Rozdělit PDF",
+      "intro": "Nechte si jen potřebné stránky, nebo uložte každou jako vlastní soubor.",
+      "q": "Jak vyberu stránky?",
+      "a": "Otevřete Možnosti a napište je, třeba 1-3, 5. Volbou „Každá stránka zvlášť“ získáte každou stránku samostatně."
+    },
+    "compress-pdf": {
+      "name": "Komprese PDF",
+      "metaTitle": "Komprese PDF: zdarma online",
+      "description": "Zmenší obrázky uvnitř PDF. Text zůstane ostrý. Zdarma, soukromě, bez registrace.",
+      "title": "Komprese PDF",
+      "intro": "Zmenší obrázky uvnitř PDF. Text zůstane ostrý.",
+      "q": "Proč se moje PDF skoro nezmenšilo?",
+      "a": "Zmenšit lze jen obrázky uvnitř. PDF, které obsahuje jen text, už malé je."
+    },
+    "rotate-pdf": {
+      "name": "Otočit PDF",
+      "metaTitle": "Otočit PDF: zdarma online",
+      "description": "Narovnejte otočené stránky, všechny nebo jen některé. Zdarma, soukromě, bez registrace.",
+      "title": "Otočit PDF",
+      "intro": "Narovnejte otočené stránky, všechny nebo jen některé.",
+      "q": "Mohu otočit jen jednu stránku?",
+      "a": "Ano. Její číslo napište do pole Stránky a ostatní nechte být."
+    },
+    "compress-jpg": {
+      "name": "Komprese JPG",
+      "metaTitle": "Komprese JPG: zdarma online",
+      "description": "Menší fotky JPG pro e-mail, formuláře a weby, v kvalitě, kterou zvolíte. Zdarma, soukromě, bez registrace.",
+      "title": "Komprese JPG",
+      "intro": "Menší fotky JPG pro e-mail, formuláře a weby, v kvalitě, kterou zvolíte.",
+      "q": "Jaká kvalita je pro JPG nejlepší?",
+      "a": "80 až 85 % vypadá skoro jako originál. Pod 60 % už uvidíte čtverečky a rozmazané hrany."
+    },
+    "compress-png": {
+      "name": "Komprese PNG",
+      "metaTitle": "Komprese PNG: zdarma online",
+      "description": "Menší loga a snímky obrazovky. Průhledné pozadí zůstane. Zdarma, soukromě, bez registrace.",
+      "title": "Komprese PNG",
+      "intro": "Menší loga a snímky obrazovky. Průhledné pozadí zůstane.",
+      "q": "Jak se PNG zmenší?",
+      "a": "Použije méně barev. Loga a snímky obrazovky vypadají stejně. U fotek ušetří mnohem víc WebP nebo JPG."
+    },
+    "compress-to-kb": {
+      "name": "Zmenšit fotku na KB",
+      "metaTitle": "Zmenšit fotku na 100 KB, 50 KB, 20 KB",
+      "description": "Napište největší velikost, kterou formulář přijme. Dostanete nejlepší kvalitu, která se vejde. Zdarma, soukromě, bez registrace.",
+      "title": "Zmenšit fotku na 100 KB",
+      "intro": "Napište největší velikost, kterou formulář přijme. Dostanete nejlepší kvalitu, která se vejde.",
+      "q": "Jak získám 50 KB nebo 20 KB?",
+      "a": "Otevřete Možnosti a číslo napište do pole „Největší soubor (KB)“. Když samotná kvalita nestačí, obrázek se i trochu zmenší."
+    },
+    "rotate-image": {
+      "name": "Otočit obrázek",
+      "metaTitle": "Otočit obrázek: zdarma online",
+      "description": "Narovnejte otočené fotky, jednu nebo mnoho najednou. Zdarma, soukromě, bez registrace.",
+      "title": "Otočit obrázek",
+      "intro": "Narovnejte otočené fotky, jednu nebo mnoho najednou.",
+      "q": "Ztratí fotka kvalitu?",
+      "a": "PNG zůstane přesné. JPG, WebP a AVIF se znovu uloží ve vysoké kvalitě a rozdíl je sotva vidět."
+    },
+    "trim-video": {
+      "name": "Oříznout video",
+      "metaTitle": "Oříznout video: zdarma online",
+      "description": "Zadejte začátek a konec v sekundách a nechte si jen část, kterou chcete. Zdarma, soukromě, bez registrace.",
+      "title": "Oříznout video",
+      "intro": "Zadejte začátek a konec v sekundách a nechte si jen část, kterou chcete.",
+      "q": "Jak vystřihnu prostředek videa?",
+      "a": "Ořízněte ho dvakrát: jednou pro první část a jednou pro druhou. Každé oříznutí uloží jeden kus."
+    },
+    "mute-video": {
+      "name": "Odstranit zvuk z videa",
+      "metaTitle": "Odstranit zvuk z videa: zdarma online",
+      "description": "Odstraňte z videa zvuk, než ho budete sdílet. Zdarma, soukromě, bez registrace.",
+      "title": "Odstranit zvuk z videa",
+      "intro": "Odstraňte z videa zvuk, než ho budete sdílet.",
+      "q": "Změní se obraz?",
+      "a": "U většiny souborů MP4 a MOV se obraz přesně zkopíruje, takže to trvá jen pár sekund."
+    },
+    "rotate-video": {
+      "name": "Otočit video",
+      "metaTitle": "Otočit video: zdarma online",
+      "description": "Opravte videa natočená na bok nebo vzhůru nohama. Zdarma, soukromě, bez registrace.",
+      "title": "Otočit video",
+      "intro": "Opravte videa natočená na bok nebo vzhůru nohama.",
+      "q": "Kterým směrem se otáčí?",
+      "a": "Po směru hodinových ručiček. 90° je čtvrt otáčky, 180° vzhůru nohama a 270° čtvrt otáčky doleva."
+    },
+    "trim-audio": {
+      "name": "Oříznout zvuk",
+      "metaTitle": "Střih MP3: zdarma online",
+      "description": "Zkraťte písničku nebo nahrávku na část, kterou potřebujete. Zdarma, soukromě, bez registrace.",
+      "title": "Střih MP3",
+      "intro": "Zkraťte písničku nebo nahrávku na část, kterou potřebujete.",
+      "q": "Jak si vyrobím vyzvánění?",
+      "a": "Pro iPhone zvolte formát M4R. Pro Android ořízněte MP3 a vyberte ho v nastavení zvuku."
+    },
+    "compress-audio": {
+      "name": "Komprese zvuku",
+      "metaTitle": "Komprese zvuku: zdarma online",
+      "description": "Menší nahrávky a písničky, které se snáz posílají. Zdarma, soukromě, bez registrace.",
+      "title": "Komprese zvuku",
+      "intro": "Menší nahrávky a písničky, které se snáz posílají.",
+      "q": "Jak malá může nahrávka být?",
+      "a": "Řeč zní jasně i s volbou „Nejmenší soubor“, asi půl megabajtu na minutu. Pro hudbu použijte „Vyvážené“."
+    }
+  },
+  "facts": {
+    "jpg": "JPG je formát fotek, který se otevře v každém telefonu, počítači i na webu.",
+    "png": "PNG zachová každý detail i průhledná místa, hodí se tedy pro loga a snímky obrazovky.",
+    "webp": "WebP zmenšuje obrázky na webu, ale některé starší aplikace ho neotevřou.",
+    "avif": "AVIF je nový formát s velmi malými soubory, který mnoho aplikací zatím neotevře.",
+    "heic": "HEIC je formát fotek z iPhonu. Mnoho aplikací pro Windows a Android ho neotevře.",
+    "gif": "GIF přehraje krátké animace bez zvuku téměř kdekoli.",
+    "svg": "SVG je kresba z tvarů, ostrá v každé velikosti, kterou mnoho aplikací neotevře.",
+    "tiff": "TIFF se používá pro skeny a tisk a jeho soubory jsou velmi velké.",
+    "ico": "ICO je formát ikon webů a Windows.",
+    "mp4": "MP4 hraje téměř v každém telefonu, televizi, počítači i sociální aplikaci.",
+    "mov": "MOV natáčejí iPhony a Macy a některá jiná zařízení ho nepřehrají.",
+    "mkv": "MKV je běžné u filmů, ale mnoho televizí, telefonů a editorů ho neotevře.",
+    "webm": "WebM je malý formát videa pro weby.",
+    "avi": "AVI je starý formát videa z Windows s velkými soubory.",
+    "mp3": "MP3 hraje na každém zařízení a soubory jsou malé.",
+    "wav": "WAV je nekomprimovaný zvuk pro úpravy, proto jsou soubory velké.",
+    "m4a": "M4A je formát zvuku pro iPhone a Apple Music.",
+    "ogg": "OGG je otevřený formát zvuku pro hry a chatovací aplikace.",
+    "flac": "FLAC zachová plnou kvalitu zvuku ve velkém souboru.",
+    "m4r": "M4R je formát vyzvánění pro iPhone, dlouhý nejvýše 30 sekund.",
+    "pdf": "PDF vypadá na každém zařízení stejně a snadno se tiskne i sdílí.",
+    "docx": "Soubory Word se snadno upravují, ale jinde mohou vypadat jinak.",
+    "xlsx": "Soubory Excel obsahují tabulky, vzorce a grafy.",
+    "pptx": "Soubory PowerPoint obsahují snímky prezentací.",
+    "txt": "TXT je prostý text bez formátování.",
+    "odt": "ODT je formát dokumentů LibreOffice a OpenOffice.",
+    "csv": "CSV je jednoduchá tabulka, kterou čte Excel, Google Sheets i databáze.",
+    "json": "JSON je datový formát, který si vyměňují aplikace a weby.",
+    "xml": "XML je strukturovaný datový formát mnoha starších systémů.",
+    "yaml": "YAML je dobře čitelný formát pro nastavení.",
+    "md": "Markdown je prostý text s jednoduchými značkami pro nadpisy a seznamy.",
+    "html": "HTML je jazyk webových stránek.",
+    "jfif": "JFIF je fotka JPG pod jiným názvem. Windows tak někdy ukládá obrázky z webu.",
+    "bmp": "BMP je starý formát obrázků z Windows bez komprese, soubory jsou proto obrovské.",
+    "wmv": "WMV je starý formát videa z Windows, který telefony a Macy samy nepřehrají.",
+    "flv": "FLV je starý formát videa Flash. Dnes ho nepodporuje skoro žádný přehrávač.",
+    "3gp": "3GP je malý formát videa s nízkou kvalitou ze starších telefonů.",
+    "mpg": "MPG je formát videa z DVD a starších kamer.",
+    "ts": "TS používají televizní rekordéry a kamery a mnoho editorů ho neotevře.",
+    "aac": "AAC je surový komprimovaný zvuk, který některé přehrávače nepoznají.",
+    "opus": "OPUS je malý formát zvuku pro hlasové zprávy v chatovacích aplikacích.",
+    "wma": "WMA je starý formát zvuku z Windows, který telefony často nepřehrají.",
+    "amr": "AMR je formát hlasových nahrávek ze starších telefonů.",
+    "aiff": "AIFF je nekomprimovaný zvuk z Maců s velkými soubory.",
+    "doc": "DOC je formát Wordu z doby před rokem 2007. Novější programy ho mohou zobrazit jinak.",
+    "xls": "XLS je formát Excelu z doby před rokem 2007 a pojme nejvýše 65 536 řádků.",
+    "ppt": "PPT je formát PowerPointu z doby před rokem 2007.",
+    "rtf": "RTF je jednoduše formátovaný text, který otevře skoro každý textový editor.",
+    "ods": "ODS je formát tabulek LibreOffice a OpenOffice.",
+    "odp": "ODP je formát prezentací LibreOffice a OpenOffice.",
+    "tsv": "TSV je jednoduchá tabulka se sloupci oddělenými tabulátory."
+  },
+  "footer": {
+    "about": "Převádějte obrázky, video, zvuk, PDF a soubory Office, v soukromí a zdarma.",
+    "notice": "Převádějte jen soubory, které jsou vaše nebo je smíte používat.",
+    "legal": "Právní informace a pomoc",
+    "terms": "Podmínky služby",
+    "privacy": "Zásady ochrany soukromí",
+    "dmca": "DMCA",
+    "contact": "Kontakt"
+  },
+  "nav": {
+    "home": "Domů",
+    "language": "Jazyk",
+    "theme": "Přepnout světlý a tmavý režim",
+    "skip": "Přejít k obsahu",
+    "close": "Zavřít"
+  },
+  "feedback": {
+    "button": "Zpětná vazba",
+    "title": "Napište nám",
+    "text": "Našli jste chybu nebo máte nápad? Dejte nám vědět.",
+    "problem": "Problém",
+    "idea": "Nápad",
+    "praise": "Líbí se mi",
+    "message": "Vaše zpráva",
+    "placeholder": "Co se stalo, nebo co byste si přáli?",
+    "contact": "E-mail nebo Telegram (nepovinné)",
+    "contactHint": "Jen pokud chcete odpověď",
+    "send": "Odeslat",
+    "sending": "Odesílám",
+    "sent": "Děkujeme!",
+    "sentText": "Vaše zpráva dorazila našemu týmu.",
+    "empty": "Nejdřív napište zprávu.",
+    "failed": "Zprávu se nepodařilo odeslat. Zkuste to za chvíli znovu."
+  },
+  "ad": "Reklama",
+  "glance": {
+    "title": "{from}, nebo {to}?",
+    "size": "Velikost souboru",
+    "small": "Malá",
+    "medium": "Střední",
+    "large": "Velká",
+    "opens": "Otevře se na",
+    "most": "Téměř každém zařízení",
+    "some": "Jen v některých aplikacích",
+    "lossless": "Plná kvalita",
+    "clear": "Průhledná místa",
+    "editable": "Snadné úpravy",
+    "yes": "Ano",
+    "no": "Ne"
+  }
+}

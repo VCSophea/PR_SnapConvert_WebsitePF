@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "title": "Gratis bestanden converteren: foto, video, PDF",
+    "description": "Converteer afbeeldingen, video's, muziek, PDF- en Office-bestanden gratis online. De meeste bestanden verlaten je apparaat nooit. Geen account nodig."
+  },
+  "kinds": {
+    "image": "Afbeeldingen",
+    "video": "Video",
+    "audio": "Audio",
+    "pdf": "PDF",
+    "document": "Documenten",
+    "data": "Gegevens"
+  },
+  "hero": {
+    "badge": "Gratis en privé bestanden converteren",
+    "title": "Converteer elk bestand.",
+    "accent": "Heerlijk eenvoudig.",
+    "intro": "Afbeeldingen, video, muziek, PDF- en Office-bestanden. Sleep ze hierheen, kies een formaat, klaar."
+  },
+  "trust": [
+    "Privé vanaf het begin",
+    "Gratis, geen account",
+    "Zonder watermerk"
+  ],
+  "drop": {
+    "title": "Sleep je bestanden hierheen",
+    "release": "Laat los om toe te voegen",
+    "text": "of kies ze op je apparaat. Plakken kan ook.",
+    "choose": "Bestanden kiezen",
+    "add": "Bestanden toevoegen",
+    "local": "Bestanden blijven op je apparaat. Er wordt niets geüpload.",
+    "server": "Office-bestanden worden op onze server geconverteerd en meteen daarna verwijderd.",
+    "limit": "Tot {size} per bestand"
+  },
+  "queue": {
+    "title": "Je bestanden",
+    "to": "Converteren naar",
+    "allTo": "Alles converteren naar",
+    "convert": "Converteren",
+    "convertAll": "{count} bestanden converteren",
+    "converting": "Bezig met converteren",
+    "cancel": "Annuleren",
+    "download": "Downloaden",
+    "downloadAll": "Alles downloaden (ZIP)",
+    "clear": "Alles wissen",
+    "remove": "Verwijderen",
+    "options": "Opties",
+    "applyAll": "Voor alle bestanden gebruiken",
+    "up": "Omhoog",
+    "down": "Omlaag",
+    "waiting": "Wacht",
+    "done": "Klaar",
+    "engine": "Converter laden, alleen de eerste keer",
+    "smaller": "{percent}% kleiner",
+    "same": "Kleiner kan niet",
+    "combined": "Alles in één bestand",
+    "files": "{count} bestanden",
+    "retry": "Opnieuw proberen",
+    "skipped": "Deze bestanden werken hier niet: {names}",
+    "ready": "Je bestanden zijn klaar",
+    "edit": "Bewerken"
+  },
+  "targets": {
+    "compress": "Kleiner maken",
+    "trim": "Inkorten",
+    "mute": "Geluid verwijderen",
+    "rotate": "Draaien",
+    "merge": "Samenvoegen tot één PDF",
+    "split": "Pagina's eruit halen"
+  },
+  "options": {
+    "quality": "Kwaliteit",
+    "size": "Grootste formaat",
+    "width": "Breedte",
+    "height": "Hoogte",
+    "keep": "Origineel houden",
+    "rotate": "Draaien",
+    "none": "Geen",
+    "grayscale": "Zwart-wit",
+    "background": "Achtergrond",
+    "combine": "Alle afbeeldingen in één PDF",
+    "page": "Paginaformaat",
+    "fit": "Zelfde als de afbeelding",
+    "resolution": "Resolutie",
+    "level": "Kwaliteit",
+    "high": "Beste kwaliteit",
+    "medium": "Gebalanceerd",
+    "small": "Kleinste bestand",
+    "mute": "Geluid verwijderen",
+    "fps": "Beelden per seconde",
+    "bitrate": "Geluidskwaliteit",
+    "start": "Begin (seconden)",
+    "end": "Einde (seconden)",
+    "pages": "Pagina's",
+    "pagesHint": "Alle, of bijv. 1-3, 5",
+    "separate": "Eén bestand per pagina",
+    "dpi": "Scherpte",
+    "maxKb": "Grootste bestand (KB)",
+    "keepAny": "Elk formaat"
+  },
+  "errors": {
+    "damaged": "Dit bestand is beschadigd, of het is niet het type dat de naam aangeeft.",
+    "noAudio": "Deze video heeft geen geluid.",
+    "memory": "Dit bestand is te groot voor je browser. Probeer een kleiner formaat of een computer.",
+    "protected": "Dit bestand heeft een wachtwoord. Verwijder dat eerst.",
+    "timeout": "Dit duurde te lang. Probeer een kleiner bestand.",
+    "network": "Geen verbinding. Controleer je internet en probeer het opnieuw.",
+    "tooLarge": "Dit bestand is te groot.",
+    "busy": "De server is druk. Probeer het zo opnieuw.",
+    "limited": "Te veel verzoeken. Wacht een minuut en probeer het opnieuw.",
+    "pages": "Controleer de paginanummers, bijv. 1-3, 5.",
+    "needTwo": "Voeg minstens twee PDF's toe.",
+    "failed": "Dit bestand kon niet worden geconverteerd. Controleer de opties en probeer het opnieuw.",
+    "times": "Controleer begin en einde. Het begin moet eerst komen en binnen het bestand vallen."
+  },
+  "tools": {
+    "kicker": "Alle tools",
+    "title": "Wat wil je converteren?",
+    "text": "Kies een tool, of sleep hierboven een bestand.",
+    "popular": "Populair",
+    "more": "Meer converters",
+    "name": "{from} naar {to}",
+    "search": "Zoek, bijv. HEIC naar JPG of inkorten",
+    "none": "Niets gevonden. Sleep hierboven je bestand om te zien wat het kan worden.",
+    "all": "Bekijk alle {count}",
+    "edit": "Bewerken en verkleinen",
+    "convert": "Converteren",
+    "related": "Verwante converters"
+  },
+  "how": {
+    "kicker": "Drie stappen",
+    "title": "Zo werkt het",
+    "pair": "Zo converteer je {from} naar {to}",
+    "steps": [
+      {
+        "title": "Voeg je bestanden toe",
+        "text": "Sleep, plak of kies ze. Meerdere tegelijk mag."
+      },
+      {
+        "title": "Kies het resultaat",
+        "text": "Kies een formaat. Stel kwaliteit of grootte in bij Opties."
+      },
+      {
+        "title": "Downloaden",
+        "text": "Tik op Converteren en sla op. Meerdere bestanden komen als één ZIP."
+      }
+    ],
+    "tool": "{name} in drie stappen"
+  },
+  "features": {
+    "kicker": "Waarom SnapConvert",
+    "title": "Snel en privé",
+    "items": [
+      {
+        "title": "Je bestanden blijven van jou",
+        "text": "Je browser doet het werk. Afbeeldingen, video, geluid, PDF en gegevens worden nooit naar ons gestuurd."
+      },
+      {
+        "title": "Veel bestanden tegelijk",
+        "text": "Voeg een hele map toe en krijg één ZIP."
+      },
+      {
+        "title": "Echte controle",
+        "text": "Kwaliteit, grootte, geluid, begin en einde: jij beslist."
+      },
+      {
+        "title": "Werkt overal",
+        "text": "iPhone, Android, Mac, Windows of Linux. Niets te installeren."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Goed om te weten",
+    "title": "Veelgestelde vragen",
+    "items": [
+      {
+        "q": "Is SnapConvert gratis?",
+        "a": "Ja. Geen account, geen watermerk en geen daglimiet. Advertenties betalen de site."
+      },
+      {
+        "q": "Worden mijn bestanden geüpload?",
+        "a": "Afbeeldingen, video, audio, PDF-tools en gegevens worden in je browser verwerkt en verlaten je apparaat nooit. Alleen Office-conversies, zoals Word naar PDF of PDF naar Word, gebruiken onze server. Die bestanden worden meteen daarna verwijderd."
+      },
+      {
+        "q": "Hoe groot mag een bestand zijn?",
+        "a": "Tot 1 GB voor video, 500 MB voor audio, 200 MB voor PDF, 100 MB voor afbeeldingen en 25 MB voor Office-bestanden. Heel grote video's vragen ook om een apparaat met genoeg geheugen."
+      },
+      {
+        "q": "Waarom is de eerste video langzamer?",
+        "a": "Je browser laadt eerst de videoconverter, ongeveer 10 MB. Daarna is hij klaar. Lange video's kosten tijd, omdat je eigen apparaat het werk doet."
+      },
+      {
+        "q": "Werkt het op een telefoon?",
+        "a": "Ja. Kies bestanden uit je foto- of bestanden-app en bewaar het resultaat op dezelfde manier. Voor lange video's is een computer sneller."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "{from} naar {to} converteren: gratis online",
+    "description": "Converteer {from} gratis online naar {to}. Meerdere bestanden tegelijk, zonder account en zonder watermerk. {about}",
+    "accent": "Gratis online converter",
+    "intro": "Maak in seconden {to} van {from}. Meerdere bestanden tegelijk, zonder account.",
+    "about": "{from} en {to} uitgelegd",
+    "howQ": "Hoe converteer ik {from} naar {to}?",
+    "howA": "Voeg hierboven je {from}-bestand toe, kies {to} en tik op Converteren. Download het daarna.",
+    "whereQ": "Wordt mijn {from}-bestand geüpload?",
+    "whereLocal": "Nee. Je eigen browser converteert het, dus het bestand verlaat je apparaat nooit.",
+    "whereServer": "Ja. Hiervoor is onze server nodig. Je bestand wordt meteen daarna verwijderd en niemand bekijkt het.",
+    "manyQ": "Kan ik meerdere {from}-bestanden tegelijk converteren?",
+    "manyA": "Ja, zoveel je wilt. Bewaar ze één voor één of als ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Afbeeldingen converteren",
+      "metaTitle": "Afbeeldingen converteren: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Zet foto's en afbeeldingen om naar elk formaat, of maak ze kleiner. Alles gebeurt op je apparaat. Gratis, privé, zonder account.",
+      "title": "Afbeeldingen converteren",
+      "intro": "Zet foto's en afbeeldingen om naar elk formaat, of maak ze kleiner. Alles gebeurt op je apparaat.",
+      "q": "Welk afbeeldingsformaat moet ik kiezen?",
+      "a": "JPG voor foto's die overal moeten openen, PNG voor logo's en screenshots, WebP of AVIF voor de kleinste bestanden op een website."
+    },
+    "video": {
+      "name": "Video converteren",
+      "metaTitle": "Video converteren: MP4, MOV, WebM, MKV, GIF",
+      "description": "Maak video's die overal spelen. Kort ze in, wijzig de resolutie of maak er een GIF van. Gratis, privé, zonder account.",
+      "title": "Video converteren",
+      "intro": "Maak video's die overal spelen. Kort ze in, wijzig de resolutie of maak er een GIF van.",
+      "q": "Welk videoformaat werkt overal?",
+      "a": "MP4. Het speelt op telefoons, tv's, computers en in sociale apps. Kies dit als je twijfelt."
+    },
+    "audio": {
+      "name": "Audio converteren",
+      "metaTitle": "Audio converteren: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Converteer nummers, spraakberichten en opnames, of bewaar het geluid van een video. Gratis, privé, zonder account.",
+      "title": "Audio converteren",
+      "intro": "Converteer nummers, spraakberichten en opnames, of bewaar het geluid van een video.",
+      "q": "Klinkt MP3 beter als ik het naar WAV omzet?",
+      "a": "Nee. Wat MP3 heeft weggelaten, komt niet terug. Kies WAV alleen als een programma erom vraagt."
+    },
+    "pdf": {
+      "name": "PDF-tools",
+      "metaTitle": "PDF-tools: gratis online",
+      "description": "PDF-bestanden samenvoegen, splitsen, verkleinen, draaien of converteren. Zonder watermerk. Gratis, privé, zonder account.",
+      "title": "PDF-tools",
+      "intro": "PDF-bestanden samenvoegen, splitsen, verkleinen, draaien of converteren. Zonder watermerk.",
+      "q": "Heb ik een account of programma nodig?",
+      "a": "Nee. Alles draait in je browser. Alleen PDF naar Word gebruikt onze server, en het bestand wordt meteen verwijderd."
+    },
+    "document": {
+      "name": "Documenten converteren",
+      "metaTitle": "Documenten converteren: Word, Excel, PowerPoint, PDF",
+      "description": "Zet Word-, Excel- en PowerPoint-bestanden om naar PDF of een ander Office-formaat. Gratis, privé, zonder account.",
+      "title": "Documenten converteren",
+      "intro": "Zet Word-, Excel- en PowerPoint-bestanden om naar PDF of een ander Office-formaat.",
+      "q": "Ziet mijn document er hetzelfde uit?",
+      "a": "Meestal wel. Ongewone lettertypen worden vervangen door vergelijkbare, dus bekijk het resultaat voor je het verstuurt."
+    },
+    "data": {
+      "name": "Gegevens converteren",
+      "metaTitle": "Gegevens converteren: CSV, JSON, XML, YAML",
+      "description": "Zet tabellen en instellingen om tussen CSV, JSON, XML en YAML. Je gegevens blijven op je apparaat. Gratis, privé, zonder account.",
+      "title": "Gegevens converteren",
+      "intro": "Zet tabellen en instellingen om tussen CSV, JSON, XML en YAML. Je gegevens blijven op je apparaat.",
+      "q": "Wat gebeurt er met geneste JSON in een CSV?",
+      "a": "Een tabel heeft geen niveaus, dus geneste waarden worden kolommen met een samengestelde naam of blijven tekst."
+    },
+    "compress-image": {
+      "name": "Afbeelding comprimeren",
+      "metaTitle": "Afbeelding comprimeren: gratis online",
+      "description": "Maak foto's kleiner voor e-mail, formulieren en websites. Jij kiest hoeveel. Gratis, privé, zonder account.",
+      "title": "Afbeelding comprimeren",
+      "intro": "Maak foto's kleiner voor e-mail, formulieren en websites. Jij kiest hoeveel.",
+      "q": "Hoeveel kleiner wordt mijn foto?",
+      "a": "Foto's worden bij 80% kwaliteit vaak de helft kleiner of meer, en het verschil zie je nauwelijks. Probeer gerust meerdere instellingen."
+    },
+    "resize-image": {
+      "name": "Afbeelding verkleinen",
+      "metaTitle": "Afbeelding verkleinen: gratis online",
+      "description": "Stel de grootste breedte of hoogte in pixels in. De vorm blijft gelijk. Gratis, privé, zonder account.",
+      "title": "Afbeelding verkleinen",
+      "intro": "Stel de grootste breedte of hoogte in pixels in. De vorm blijft gelijk.",
+      "q": "Kan ik een foto groter maken?",
+      "a": "Nee, alleen kleiner. Vergroten maakt hem wazig, dus kleine foto's houden hun formaat."
+    },
+    "compress-video": {
+      "name": "Video comprimeren",
+      "metaTitle": "Video comprimeren: gratis online",
+      "description": "Maak een video klein genoeg om te versturen. Een lagere resolutie bespaart nog meer. Gratis, privé, zonder account.",
+      "title": "Video comprimeren",
+      "intro": "Maak een video klein genoeg om te versturen. Een lagere resolutie bespaart nog meer.",
+      "q": "Hoe krijg ik een video klein genoeg om te versturen?",
+      "a": "Kies 720p of 480p en \"Kleinste bestand\". Met een begin en einde verstuur je alleen het belangrijke deel."
+    },
+    "merge-pdf": {
+      "name": "PDF samenvoegen",
+      "metaTitle": "PDF samenvoegen: gratis online",
+      "description": "Voeg je PDF's toe, zet ze op volgorde en bewaar ze als één bestand. Gratis, privé, zonder account.",
+      "title": "PDF samenvoegen",
+      "intro": "Voeg je PDF's toe, zet ze op volgorde en bewaar ze als één bestand.",
+      "q": "Kan ik de volgorde wijzigen?",
+      "a": "Ja. Gebruik de pijlen naast elk bestand voor je samenvoegt."
+    },
+    "split-pdf": {
+      "name": "PDF splitsen",
+      "metaTitle": "PDF splitsen: gratis online",
+      "description": "Houd alleen de pagina's die je nodig hebt, of bewaar elke pagina als eigen bestand. Gratis, privé, zonder account.",
+      "title": "PDF splitsen",
+      "intro": "Houd alleen de pagina's die je nodig hebt, of bewaar elke pagina als eigen bestand.",
+      "q": "Hoe kies ik de pagina's?",
+      "a": "Open Opties en typ ze in, bijvoorbeeld 1-3, 5. Vink \"Eén bestand per pagina\" aan om elke pagina apart te krijgen."
+    },
+    "compress-pdf": {
+      "name": "PDF comprimeren",
+      "metaTitle": "PDF comprimeren: gratis online",
+      "description": "Verkleint de afbeeldingen in de PDF. De tekst blijft scherp. Gratis, privé, zonder account.",
+      "title": "PDF comprimeren",
+      "intro": "Verkleint de afbeeldingen in de PDF. De tekst blijft scherp.",
+      "q": "Waarom werd mijn PDF nauwelijks kleiner?",
+      "a": "Alleen de afbeeldingen erin kunnen kleiner. Een PDF met alleen tekst is al klein."
+    },
+    "rotate-pdf": {
+      "name": "PDF draaien",
+      "metaTitle": "PDF draaien: gratis online",
+      "description": "Zet gekantelde pagina's recht, allemaal of alleen een paar. Gratis, privé, zonder account.",
+      "title": "PDF draaien",
+      "intro": "Zet gekantelde pagina's recht, allemaal of alleen een paar.",
+      "q": "Kan ik maar één pagina draaien?",
+      "a": "Ja. Typ het nummer bij Pagina's en laat de rest zoals het is."
+    },
+    "compress-jpg": {
+      "name": "JPG comprimeren",
+      "metaTitle": "JPG comprimeren: gratis online",
+      "description": "Kleinere JPG-foto's voor e-mail, formulieren en websites, in de kwaliteit die jij kiest. Gratis, privé, zonder account.",
+      "title": "JPG comprimeren",
+      "intro": "Kleinere JPG-foto's voor e-mail, formulieren en websites, in de kwaliteit die jij kiest.",
+      "q": "Wat is de beste kwaliteit voor een JPG?",
+      "a": "80 tot 85% lijkt bijna op het origineel. Onder 60% zie je blokjes en wazige randen."
+    },
+    "compress-png": {
+      "name": "PNG comprimeren",
+      "metaTitle": "PNG comprimeren: gratis online",
+      "description": "Kleinere logo's en screenshots. De transparante achtergrond blijft. Gratis, privé, zonder account.",
+      "title": "PNG comprimeren",
+      "intro": "Kleinere logo's en screenshots. De transparante achtergrond blijft.",
+      "q": "Hoe wordt een PNG kleiner?",
+      "a": "Hij gebruikt minder kleuren. Logo's en screenshots zien er hetzelfde uit. Voor foto's bespaart WebP of JPG veel meer."
+    },
+    "compress-to-kb": {
+      "name": "Foto verkleinen naar KB",
+      "metaTitle": "Foto verkleinen naar 100 KB, 50 KB, 20 KB",
+      "description": "Typ de maximale grootte die je formulier toestaat. Je krijgt de beste kwaliteit die past. Gratis, privé, zonder account.",
+      "title": "Foto verkleinen naar 100 KB",
+      "intro": "Typ de maximale grootte die je formulier toestaat. Je krijgt de beste kwaliteit die past.",
+      "q": "Hoe krijg ik 50 KB of 20 KB?",
+      "a": "Open Opties en typ het getal bij \"Grootste bestand (KB)\". Is kwaliteit alleen niet genoeg, dan wordt de foto ook iets kleiner."
+    },
+    "rotate-image": {
+      "name": "Afbeelding draaien",
+      "metaTitle": "Afbeelding draaien: gratis online",
+      "description": "Zet gekantelde foto's recht, één of veel tegelijk. Gratis, privé, zonder account.",
+      "title": "Afbeelding draaien",
+      "intro": "Zet gekantelde foto's recht, één of veel tegelijk.",
+      "q": "Verliest de foto kwaliteit?",
+      "a": "PNG blijft exact. JPG, WebP en AVIF worden in hoge kwaliteit opnieuw bewaard, en het verschil zie je nauwelijks."
+    },
+    "trim-video": {
+      "name": "Video inkorten",
+      "metaTitle": "Video inkorten: gratis online",
+      "description": "Typ een begin en einde in seconden en houd alleen het deel dat je wilt. Gratis, privé, zonder account.",
+      "title": "Video inkorten",
+      "intro": "Typ een begin en einde in seconden en houd alleen het deel dat je wilt.",
+      "q": "Hoe knip ik het midden uit een video?",
+      "a": "Kort hem twee keer in: één keer voor het eerste deel en één keer voor het tweede. Elke keer houd je één stuk."
+    },
+    "mute-video": {
+      "name": "Geluid uit video halen",
+      "metaTitle": "Geluid uit video halen: gratis online",
+      "description": "Haal het geluid uit een video voor je hem deelt. Gratis, privé, zonder account.",
+      "title": "Geluid uit video halen",
+      "intro": "Haal het geluid uit een video voor je hem deelt.",
+      "q": "Verandert het beeld?",
+      "a": "Bij de meeste MP4- en MOV-bestanden wordt het beeld exact gekopieerd, dus het duurt maar enkele seconden."
+    },
+    "rotate-video": {
+      "name": "Video draaien",
+      "metaTitle": "Video draaien: gratis online",
+      "description": "Herstel video's die gekanteld of ondersteboven zijn gefilmd. Gratis, privé, zonder account.",
+      "title": "Video draaien",
+      "intro": "Herstel video's die gekanteld of ondersteboven zijn gefilmd.",
+      "q": "Welke kant draait hij op?",
+      "a": "Met de klok mee. 90° voor een kwartslag, 180° voor ondersteboven en 270° voor een kwartslag naar links."
+    },
+    "trim-audio": {
+      "name": "Audio inkorten",
+      "metaTitle": "MP3 knippen: gratis online",
+      "description": "Knip een nummer of opname tot het deel dat je nodig hebt. Gratis, privé, zonder account.",
+      "title": "MP3 knippen",
+      "intro": "Knip een nummer of opname tot het deel dat je nodig hebt.",
+      "q": "Hoe maak ik een beltoon?",
+      "a": "Kies voor iPhone het formaat M4R. Voor Android kort je een MP3 in en kies je die bij de geluidsinstellingen."
+    },
+    "compress-audio": {
+      "name": "Audio comprimeren",
+      "metaTitle": "Audio comprimeren: gratis online",
+      "description": "Kleinere opnames en nummers die makkelijker te versturen zijn. Gratis, privé, zonder account.",
+      "title": "Audio comprimeren",
+      "intro": "Kleinere opnames en nummers die makkelijker te versturen zijn.",
+      "q": "Hoe klein kan een opname worden?",
+      "a": "Spraak blijft duidelijk met \"Kleinste bestand\", ongeveer een halve megabyte per minuut. Gebruik \"Gebalanceerd\" voor muziek."
+    }
+  },
+  "facts": {
+    "jpg": "JPG is het fotoformaat dat op elke telefoon, computer en website opent.",
+    "png": "PNG behoudt elk detail en transparante delen, ideaal voor logo's en screenshots.",
+    "webp": "WebP maakt webafbeeldingen kleiner, maar sommige oudere apps openen het niet.",
+    "avif": "AVIF is een nieuw formaat met heel kleine bestanden dat veel apps nog niet openen.",
+    "heic": "HEIC is hoe iPhones foto's bewaren. Veel Windows- en Android-apps openen het niet.",
+    "gif": "GIF speelt korte animaties zonder geluid bijna overal af.",
+    "svg": "SVG is een tekening van vormen, scherp op elk formaat, maar veel apps openen het niet.",
+    "tiff": "TIFF wordt gebruikt voor scans en drukwerk, en de bestanden zijn heel groot.",
+    "ico": "ICO is het formaat voor website- en Windows-pictogrammen.",
+    "mp4": "MP4 speelt op bijna elke telefoon, tv, computer en sociale app.",
+    "mov": "MOV is wat iPhones en Macs opnemen, en sommige andere apparaten spelen het niet af.",
+    "mkv": "MKV is gebruikelijk voor films, maar veel tv's, telefoons en editors openen het niet.",
+    "webm": "WebM is een klein videoformaat voor websites.",
+    "avi": "AVI is een oud Windows-videoformaat met grote bestanden.",
+    "mp3": "MP3 speelt op elk apparaat en houdt bestanden klein.",
+    "wav": "WAV is ongecomprimeerd geluid om te bewerken, dus de bestanden zijn groot.",
+    "m4a": "M4A is het geluidsformaat van iPhones en Apple Music.",
+    "ogg": "OGG is een open geluidsformaat voor games en chatapps.",
+    "flac": "FLAC houdt de volledige geluidskwaliteit in een groot bestand.",
+    "m4r": "M4R is het beltoonformaat van de iPhone, maximaal 30 seconden lang.",
+    "pdf": "PDF ziet er op elk apparaat hetzelfde uit en is makkelijk te printen en delen.",
+    "docx": "Word-bestanden zijn makkelijk te bewerken, maar kunnen er elders anders uitzien.",
+    "xlsx": "Excel-bestanden bevatten tabellen, formules en grafieken.",
+    "pptx": "PowerPoint-bestanden bevatten dia's voor presentaties.",
+    "txt": "TXT is platte tekst zonder opmaak.",
+    "odt": "ODT is het documentformaat van LibreOffice en OpenOffice.",
+    "csv": "CSV is een eenvoudige tabel die Excel, Google Sheets en databases lezen.",
+    "json": "JSON is het gegevensformaat dat apps en websites uitwisselen.",
+    "xml": "XML is een gestructureerd gegevensformaat van veel oudere systemen.",
+    "yaml": "YAML is een goed leesbaar formaat voor instellingen.",
+    "md": "Markdown is platte tekst met eenvoudige tekens voor koppen en lijsten.",
+    "html": "HTML is de taal van webpagina's.",
+    "jfif": "JFIF is een JPG-foto met een andere naam. Windows bewaart webafbeeldingen soms zo.",
+    "bmp": "BMP is een oud Windows-formaat zonder compressie, dus de bestanden zijn enorm.",
+    "wmv": "WMV is een oud Windows-videoformaat dat telefoons en Macs niet zelf afspelen.",
+    "flv": "FLV is het oude Flash-videoformaat. Bijna geen speler ondersteunt het nog.",
+    "3gp": "3GP is een klein videoformaat met lage kwaliteit van oudere telefoons.",
+    "mpg": "MPG is het videoformaat van dvd's en oudere camera's.",
+    "ts": "TS wordt gebruikt door tv-recorders en camcorders, en veel editors openen het niet.",
+    "aac": "AAC is ruw gecomprimeerd geluid dat sommige spelers niet herkennen.",
+    "opus": "OPUS is het kleine geluidsformaat van spraakberichten in chatapps.",
+    "wma": "WMA is een oud Windows-geluidsformaat dat telefoons vaak niet afspelen.",
+    "amr": "AMR is het formaat voor spraakopnames van oudere telefoons.",
+    "aiff": "AIFF is ongecomprimeerd geluid van Macs, met grote bestanden.",
+    "doc": "DOC is het Word-formaat van voor 2007. Nieuwere programma's tonen het soms anders.",
+    "xls": "XLS is het Excel-formaat van voor 2007 met maximaal 65.536 rijen.",
+    "ppt": "PPT is het PowerPoint-formaat van voor 2007.",
+    "rtf": "RTF is eenvoudig opgemaakte tekst die bijna elke tekstverwerker opent.",
+    "ods": "ODS is het spreadsheetformaat van LibreOffice en OpenOffice.",
+    "odp": "ODP is het presentatieformaat van LibreOffice en OpenOffice.",
+    "tsv": "TSV is een eenvoudige tabel met tabs tussen de kolommen."
+  },
+  "footer": {
+    "about": "Converteer afbeeldingen, video, audio, PDF- en Office-bestanden, privé en gratis.",
+    "notice": "Converteer alleen bestanden die van jou zijn of die je mag gebruiken.",
+    "legal": "Juridisch en hulp",
+    "terms": "Servicevoorwaarden",
+    "privacy": "Privacybeleid",
+    "dmca": "DMCA",
+    "contact": "Contact"
+  },
+  "nav": {
+    "home": "Home",
+    "language": "Taal",
+    "theme": "Wissel tussen licht en donker",
+    "skip": "Naar de inhoud",
+    "close": "Sluiten"
+  },
+  "feedback": {
+    "button": "Feedback",
+    "title": "Stuur ons feedback",
+    "text": "Een probleem gevonden of een idee? Laat het weten.",
+    "problem": "Probleem",
+    "idea": "Idee",
+    "praise": "Ik vind het leuk",
+    "message": "Je bericht",
+    "placeholder": "Wat ging er mis, of wat zou je willen?",
+    "contact": "E-mail of Telegram (optioneel)",
+    "contactHint": "Alleen als je antwoord wilt",
+    "send": "Versturen",
+    "sending": "Bezig met versturen",
+    "sent": "Bedankt!",
+    "sentText": "Je bericht is naar ons team gestuurd.",
+    "empty": "Schrijf eerst een bericht.",
+    "failed": "Je bericht kon niet worden verstuurd. Probeer het zo opnieuw."
+  },
+  "ad": "Advertentie",
+  "glance": {
+    "title": "{from} of {to}?",
+    "size": "Bestandsgrootte",
+    "small": "Klein",
+    "medium": "Gemiddeld",
+    "large": "Groot",
+    "opens": "Opent op",
+    "most": "Bijna elk apparaat",
+    "some": "Alleen sommige apps",
+    "lossless": "Volledige kwaliteit",
+    "clear": "Transparante delen",
+    "editable": "Makkelijk te bewerken",
+    "yes": "Ja",
+    "no": "Nee"
+  }
+}

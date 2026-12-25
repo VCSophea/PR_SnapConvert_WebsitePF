@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "title": "Pangowah Berkas Gratis: Gambar, Video, Audio, PDF",
+    "description": "Owahi gambar, video, musik, PDF lan berkas Office online kanthi gratis. Umume berkas ora metu saka piranti sampeyan. Tanpa ndhaptar, tanpa watermark."
+  },
+  "kinds": {
+    "image": "Gambar",
+    "video": "Video",
+    "audio": "Audio",
+    "pdf": "PDF",
+    "document": "Dokumen",
+    "data": "Data"
+  },
+  "hero": {
+    "badge": "Pangowah berkas gratis lan pribadi",
+    "title": "Owahi berkas apa wae.",
+    "accent": "Gampang lan resik.",
+    "intro": "Gambar, video, musik, PDF lan berkas Office. Selehna, pilih format, rampung."
+  },
+  "trust": [
+    "Pribadi wiwit wiwitan",
+    "Gratis, tanpa ndhaptar",
+    "Tanpa watermark"
+  ],
+  "drop": {
+    "title": "Selehna berkas ing kene",
+    "release": "Culna kanggo nambah",
+    "text": "utawa pilih saka piranti sampeyan. Bisa uga ditempel.",
+    "choose": "Pilih berkas",
+    "add": "Tambah berkas",
+    "local": "Berkas tetep ing piranti sampeyan. Ora ana sing diunggah.",
+    "server": "Berkas Office diowahi ing server kita lan langsung dibusak sawise iku.",
+    "limit": "Nganti {size} saben berkas"
+  },
+  "queue": {
+    "title": "Berkas sampeyan",
+    "to": "Owahi dadi",
+    "allTo": "Owahi kabeh dadi",
+    "convert": "Owahi",
+    "convertAll": "Owahi {count} berkas",
+    "converting": "Lagi ngowahi",
+    "cancel": "Batal",
+    "download": "Undhuh",
+    "downloadAll": "Undhuh kabeh (ZIP)",
+    "clear": "Resiki kabeh",
+    "remove": "Busak",
+    "options": "Pilihan",
+    "applyAll": "Enggo kanggo kabeh berkas",
+    "up": "Pindhah munggah",
+    "down": "Pindhah mudhun",
+    "waiting": "Ngenteni",
+    "done": "Rampung",
+    "engine": "Ngemot pangowah, mung sepisan iki",
+    "smaller": "{percent}% luwih cilik",
+    "same": "Wis paling cilik",
+    "combined": "Kabeh ing siji berkas",
+    "files": "{count} berkas",
+    "retry": "Coba maneh",
+    "skipped": "Berkas iki ora bisa dienggo ing kene: {names}",
+    "ready": "Berkas sampeyan wis siap",
+    "edit": "Sunting"
+  },
+  "targets": {
+    "compress": "Cilikna",
+    "trim": "Kethok",
+    "mute": "Busak swara",
+    "rotate": "Puter",
+    "merge": "Gabung dadi siji PDF",
+    "split": "Jupuk kaca"
+  },
+  "options": {
+    "quality": "Kualitas",
+    "size": "Ukuran paling gedhe",
+    "width": "Amba",
+    "height": "Dhuwur",
+    "keep": "Tetep kaya asline",
+    "rotate": "Puter",
+    "none": "Ora ana",
+    "grayscale": "Ireng putih",
+    "background": "Latar mburi",
+    "combine": "Lebokna kabeh gambar ing siji PDF",
+    "page": "Ukuran kaca",
+    "fit": "Padha karo gambare",
+    "resolution": "Resolusi",
+    "level": "Kualitas",
+    "high": "Kualitas paling apik",
+    "medium": "Imbang",
+    "small": "Berkas paling cilik",
+    "mute": "Busak swarane",
+    "fps": "Frame saben detik",
+    "bitrate": "Kualitas swara",
+    "start": "Wiwit (detik)",
+    "end": "Rampung (detik)",
+    "pages": "Kaca",
+    "pagesHint": "Kabeh, utawa conto 1-3, 5",
+    "separate": "Siji berkas saben kaca",
+    "dpi": "Kacetha",
+    "maxKb": "Berkas paling gedhe (KB)",
+    "keepAny": "Ukuran apa wae"
+  },
+  "errors": {
+    "damaged": "Berkas iki rusak, utawa jinise ora cocog karo jenenge.",
+    "noAudio": "Video iki ora ana swarane.",
+    "memory": "Berkas iki kegedhen kanggo browser sampeyan. Coba ukuran luwih cilik, utawa nganggo komputer.",
+    "protected": "Berkas iki ana sandhine. Busaken dhisik.",
+    "timeout": "Iki kesuwen. Coba berkas sing luwih cilik.",
+    "network": "Ora bisa nyambung. Priksa internet lan coba maneh.",
+    "tooLarge": "Berkas iki kegedhen.",
+    "busy": "Server lagi sibuk. Coba maneh sedhela engkas.",
+    "limited": "Panjaluk kakehan. Enteni semenit, banjur coba maneh.",
+    "pages": "Priksa nomer kaca, conto 1-3, 5.",
+    "needTwo": "Tambahna paling sithik rong PDF kanggo digabung.",
+    "failed": "Berkas iki ora bisa diowahi. Priksa pilihane lan coba maneh.",
+    "times": "Priksa wiwitan lan pungkasan. Wiwitan kudu luwih dhisik lan isih ing njero berkas."
+  },
+  "tools": {
+    "kicker": "Kabeh piranti",
+    "title": "Arep ngowahi apa?",
+    "text": "Pilih piranti, utawa selehna berkas ing ndhuwur.",
+    "popular": "Populer",
+    "more": "Pangowah liyane",
+    "name": "{from} dadi {to}",
+    "search": "Goleki, conto HEIC dadi JPG utawa kethok",
+    "none": "Ora ketemu. Selehna berkas ing ndhuwur kanggo ndeleng kabeh pilihane.",
+    "all": "Deleng kabeh {count}",
+    "edit": "Sunting lan cilikna",
+    "convert": "Owahi",
+    "related": "Pangowah sing gegayutan"
+  },
+  "how": {
+    "kicker": "Telung langkah",
+    "title": "Carane",
+    "pair": "Carane ngowahi {from} dadi {to}",
+    "steps": [
+      {
+        "title": "Tambahna berkas",
+        "text": "Selehna, tempel utawa pilih. Bisa pirang-pirang bebarengan."
+      },
+      {
+        "title": "Pilih asile",
+        "text": "Pilih format. Atur kualitas utawa ukuran ing Pilihan."
+      },
+      {
+        "title": "Undhuh",
+        "text": "Tutul Owahi, banjur simpen. Berkas akeh dadi siji ZIP."
+      }
+    ],
+    "tool": "{name} ing telung langkah"
+  },
+  "features": {
+    "kicker": "Kenapa SnapConvert",
+    "title": "Cepet lan pribadi",
+    "items": [
+      {
+        "title": "Berkas sampeyan tetep duweke sampeyan",
+        "text": "Browser sampeyan sing nyambut gawe. Gambar, video, swara, PDF lan data ora tau dikirim menyang kita."
+      },
+      {
+        "title": "Akeh berkas bebarengan",
+        "text": "Tambahna sak folder lan entuk siji ZIP."
+      },
+      {
+        "title": "Bisa diatur tenan",
+        "text": "Kualitas, ukuran, swara, wiwitan lan pungkasan: sampeyan sing nemtokake."
+      },
+      {
+        "title": "Bisa ing ngendi wae",
+        "text": "iPhone, Android, Mac, Windows utawa Linux. Ora perlu masang apa-apa."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Perlu dingerteni",
+    "title": "Pitakonan sing kerep ditakokake",
+    "items": [
+      {
+        "q": "Apa SnapConvert gratis?",
+        "a": "Iya. Ora ana akun, ora ana watermark lan ora ana wates saben dina. Iklan mbayar situs iki."
+      },
+      {
+        "q": "Apa berkasku diunggah?",
+        "a": "Gambar, video, audio, piranti PDF lan berkas data diowahi ing browser lan ora metu saka piranti sampeyan. Mung owahan Office, kaya Word dadi PDF utawa PDF dadi Word, sing nganggo server kita. Berkas kuwi langsung dibusak sawise diowahi."
+      },
+      {
+        "q": "Sepira gedhene berkas sing oleh?",
+        "a": "Nganti 1 GB kanggo video, 500 MB kanggo audio, 200 MB kanggo PDF, 100 MB kanggo gambar lan 25 MB kanggo berkas Office. Video sing gedhe banget uga butuh piranti sing memorine cukup."
+      },
+      {
+        "q": "Kenapa video kapisan luwih alon?",
+        "a": "Browser ngemot pangowah video dhisik, kira-kira 10 MB. Sawise iku wis siap. Video dawa butuh wektu, amarga piranti sampeyan dhewe sing nyambut gawe."
+      },
+      {
+        "q": "Apa bisa ing ponsel?",
+        "a": "Bisa. Pilih berkas saka aplikasi foto utawa file lan simpen asile kanthi cara sing padha. Komputer luwih cepet kanggo video dawa."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "Owahi {from} dadi {to}: Gratis Online",
+    "description": "Owahi {from} dadi {to} online kanthi gratis. Pirang-pirang berkas bebarengan, tanpa ndhaptar, tanpa watermark. {about}",
+    "accent": "Pangowah online gratis",
+    "intro": "Owahi {from} dadi {to} mung sawetara detik. Pirang-pirang berkas bebarengan, tanpa ndhaptar.",
+    "about": "Katrangan {from} lan {to}",
+    "howQ": "Kepriye carane ngowahi {from} dadi {to}?",
+    "howA": "Tambahna berkas {from} ing ndhuwur, pilih {to} lan tutul Owahi. Banjur undhuh.",
+    "whereQ": "Apa berkas {from}-ku diunggah?",
+    "whereLocal": "Ora. Browser sampeyan dhewe sing ngowahi, dadi berkas ora metu saka piranti.",
+    "whereServer": "Iya. Sing iki butuh server kita. Berkas langsung dibusak sawise iku, lan ora ana sing ndeleng.",
+    "manyQ": "Apa bisa ngowahi pirang-pirang berkas {from} bebarengan?",
+    "manyA": "Bisa, sakarepe. Simpen siji-siji utawa dadi ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Pangowah Gambar",
+      "metaTitle": "Pangowah Gambar: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Owahi foto lan gambar dadi format apa wae, utawa cilikna. Kabeh kelakon ing piranti sampeyan. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Pangowah Gambar",
+      "intro": "Owahi foto lan gambar dadi format apa wae, utawa cilikna. Kabeh kelakon ing piranti sampeyan.",
+      "q": "Format gambar endi sing kudu dipilih?",
+      "a": "JPG kanggo foto sing kudu bisa dibukak ing ngendi wae, PNG kanggo logo lan tangkapan layar, WebP utawa AVIF kanggo berkas paling cilik ing situs web."
+    },
+    "video": {
+      "name": "Pangowah Video",
+      "metaTitle": "Pangowah Video: MP4, MOV, WebM, MKV, GIF",
+      "description": "Gawe video sing bisa diputer ing ngendi wae. Kethok, ganti resolusi utawa dadekna GIF. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Pangowah Video",
+      "intro": "Gawe video sing bisa diputer ing ngendi wae. Kethok, ganti resolusi utawa dadekna GIF.",
+      "q": "Format video endi sing bisa ing ngendi wae?",
+      "a": "MP4. Bisa diputer ing ponsel, TV, komputer lan aplikasi sosial, dadi pilih iki yen ora yakin."
+    },
+    "audio": {
+      "name": "Pangowah Audio",
+      "metaTitle": "Pangowah Audio: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Owahi lagu, pesen swara lan rekaman, utawa simpen swara saka video. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Pangowah Audio",
+      "intro": "Owahi lagu, pesen swara lan rekaman, utawa simpen swara saka video.",
+      "q": "Apa ngowahi MP3 dadi WAV nggawe swara luwih apik?",
+      "a": "Ora. Rincian sing dibuwang MP3 ora bisa bali. Owahi dadi WAV mung yen program njaluk."
+    },
+    "pdf": {
+      "name": "Piranti PDF",
+      "metaTitle": "Piranti PDF: Gratis Online",
+      "description": "Gabung, pisah, cilikna, puter utawa owahi berkas PDF. Ora ditambahi watermark. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Piranti PDF",
+      "intro": "Gabung, pisah, cilikna, puter utawa owahi berkas PDF. Ora ditambahi watermark.",
+      "q": "Apa piranti PDF butuh akun utawa program?",
+      "a": "Ora. Mlaku ing browser. Mung PDF dadi Word sing nganggo server kita, lan berkase langsung dibusak."
+    },
+    "document": {
+      "name": "Pangowah Dokumen",
+      "metaTitle": "Pangowah Dokumen: Word, Excel, PowerPoint, PDF",
+      "description": "Owahi berkas Word, Excel lan PowerPoint dadi PDF, utawa dadi format kantor liyane. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Pangowah Dokumen",
+      "intro": "Owahi berkas Word, Excel lan PowerPoint dadi PDF, utawa dadi format kantor liyane.",
+      "q": "Apa dokumenku bakal katon padha?",
+      "a": "Umume iya. Font sing ora lumrah diganti sing mirip, dadi priksa asile sadurunge dikirim."
+    },
+    "data": {
+      "name": "Pangowah Data",
+      "metaTitle": "Pangowah Data: CSV, JSON, XML, YAML",
+      "description": "Pindhahna tabel lan setelan antarane CSV, JSON, XML lan YAML. Data tetep ing piranti sampeyan. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Pangowah Data",
+      "intro": "Pindhahna tabel lan setelan antarane CSV, JSON, XML lan YAML. Data tetep ing piranti sampeyan.",
+      "q": "Piye nasibe JSON susun ing berkas CSV?",
+      "a": "Tabel ora duwe tingkatan, dadi nilai susun dadi kolom kanthi jeneng gabungan, utawa tetep dadi teks."
+    },
+    "compress-image": {
+      "name": "Kompres Gambar",
+      "metaTitle": "Kompres Gambar: Gratis Online",
+      "description": "Cilikna foto kanggo email, formulir lan situs web. Sampeyan sing nemtokake. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Kompres Gambar",
+      "intro": "Cilikna foto kanggo email, formulir lan situs web. Sampeyan sing nemtokake.",
+      "q": "Gambarku bakal dadi sepira cilike?",
+      "a": "Foto kerep nyusut separo utawa luwih ing kualitas 80%, lan bedane angel dideleng. Sampeyan bisa nyoba sawetara setelan."
+    },
+    "resize-image": {
+      "name": "Ganti Ukuran Gambar",
+      "metaTitle": "Ganti Ukuran Gambar: Gratis Online",
+      "description": "Atur amba utawa dhuwur paling gedhe ing piksel. Wujud gambar tetep padha. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Ganti Ukuran Gambar",
+      "intro": "Atur amba utawa dhuwur paling gedhe ing piksel. Wujud gambar tetep padha.",
+      "q": "Apa gambar bisa digedhekake?",
+      "a": "Ora, mung dicilikake. Yen digedhekake dadi burem, mula gambar cilik tetep ukurane."
+    },
+    "compress-video": {
+      "name": "Kompres Video",
+      "metaTitle": "Kompres Video: Gratis Online",
+      "description": "Cilikna video supaya bisa dikirim. Pilih resolusi luwih endhek supaya luwih irit. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Kompres Video",
+      "intro": "Cilikna video supaya bisa dikirim. Pilih resolusi luwih endhek supaya luwih irit.",
+      "q": "Kepriye supaya video cukup cilik kanggo dikirim?",
+      "a": "Pilih 720p utawa 480p lan \"Berkas paling cilik\". Bisa uga ngatur wiwitan lan pungkasan supaya mung ngirim bagean sing penting."
+    },
+    "merge-pdf": {
+      "name": "Gabung PDF",
+      "metaTitle": "Gabung PDF: Gratis Online",
+      "description": "Tambahna PDF, urutna, lan simpen dadi siji berkas. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Gabung PDF",
+      "intro": "Tambahna PDF, urutna, lan simpen dadi siji berkas.",
+      "q": "Apa urutan berkas bisa diganti?",
+      "a": "Bisa. Enggonen panah ing jejere saben berkas sadurunge digabung."
+    },
+    "split-pdf": {
+      "name": "Pisah PDF",
+      "metaTitle": "Pisah PDF: Gratis Online",
+      "description": "Simpen kaca sing perlu wae, utawa saben kaca dadi berkas dhewe. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Pisah PDF",
+      "intro": "Simpen kaca sing perlu wae, utawa saben kaca dadi berkas dhewe.",
+      "q": "Kepriye carane milih kaca?",
+      "a": "Bukak Pilihan lan ketik, conto 1-3, 5. Centhang \"Siji berkas saben kaca\" supaya saben kaca kapisah."
+    },
+    "compress-pdf": {
+      "name": "Kompres PDF",
+      "metaTitle": "Kompres PDF: Gratis Online",
+      "description": "Nyilikake gambar ing njero PDF. Teks tetep cetha. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Kompres PDF",
+      "intro": "Nyilikake gambar ing njero PDF. Teks tetep cetha.",
+      "q": "Kenapa PDF-ku meh ora nyusut?",
+      "a": "Sing bisa nyusut mung gambar ing njerone. PDF sing isine teks thok pancen wis cilik."
+    },
+    "rotate-pdf": {
+      "name": "Puter PDF",
+      "metaTitle": "Puter PDF: Gratis Online",
+      "description": "Benerna kaca sing miring, kabeh utawa sebagean wae. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Puter PDF",
+      "intro": "Benerna kaca sing miring, kabeh utawa sebagean wae.",
+      "q": "Apa bisa muter siji kaca wae?",
+      "a": "Bisa. Ketik nomere ing Kaca lan sing liyane jarna."
+    },
+    "compress-jpg": {
+      "name": "Kompres JPG",
+      "metaTitle": "Kompres JPG: Gratis Online",
+      "description": "Foto JPG luwih cilik kanggo email, formulir lan situs web, kanthi kualitas pilihan sampeyan. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Kompres JPG",
+      "intro": "Foto JPG luwih cilik kanggo email, formulir lan situs web, kanthi kualitas pilihan sampeyan.",
+      "q": "Kualitas JPG sing paling pas pira?",
+      "a": "80 nganti 85% katon meh padha karo asline. Ing ngisor 60%, kothak lan pinggiran burem wiwit katon."
+    },
+    "compress-png": {
+      "name": "Kompres PNG",
+      "metaTitle": "Kompres PNG: Gratis Online",
+      "description": "Logo lan tangkapan layar luwih cilik. Latar tembus pandang tetep ana. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Kompres PNG",
+      "intro": "Logo lan tangkapan layar luwih cilik. Latar tembus pandang tetep ana.",
+      "q": "Kepriye PNG bisa dadi luwih cilik?",
+      "a": "Wernane dikurangi. Logo lan tangkapan layar katon padha. Kanggo foto, WebP utawa JPG luwih irit."
+    },
+    "compress-to-kb": {
+      "name": "Kompres gambar dadi KB",
+      "metaTitle": "Kompres Gambar dadi 100 KB, 50 KB, 20 KB",
+      "description": "Ketik ukuran paling gedhe sing ditampa formulir. Sampeyan entuk kualitas paling apik sing cukup. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Kompres Gambar dadi 100 KB",
+      "intro": "Ketik ukuran paling gedhe sing ditampa formulir. Sampeyan entuk kualitas paling apik sing cukup.",
+      "q": "Yen butuh 50 KB utawa 20 KB piye?",
+      "a": "Bukak Pilihan lan ketik angkane ing \"Berkas paling gedhe (KB)\". Yen kualitas wae ora cukup, gambare uga dicilikake sithik."
+    },
+    "rotate-image": {
+      "name": "Puter Gambar",
+      "metaTitle": "Puter Gambar: Gratis Online",
+      "description": "Benerna foto sing miring, siji utawa akeh bebarengan. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Puter Gambar",
+      "intro": "Benerna foto sing miring, siji utawa akeh bebarengan.",
+      "q": "Apa kualitas foto mudhun?",
+      "a": "PNG tetep persis. JPG, WebP lan AVIF disimpen maneh kanthi kualitas dhuwur, lan bedane angel dideleng."
+    },
+    "trim-video": {
+      "name": "Kethok Video",
+      "metaTitle": "Kethok Video: Gratis Online",
+      "description": "Ketik wiwitan lan pungkasan ing detik lan simpen bagean sing dipengini wae. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Kethok Video",
+      "intro": "Ketik wiwitan lan pungkasan ing detik lan simpen bagean sing dipengini wae.",
+      "q": "Kepriye carane mbuwang bagean tengah video?",
+      "a": "Kethok kaping pindho: sepisan kanggo bagean kapisan lan sepisan kanggo sing kapindho. Saben kethokan nyimpen siji bagean."
+    },
+    "mute-video": {
+      "name": "Bisukna Video",
+      "metaTitle": "Bisukna Video: Gratis Online",
+      "description": "Busak swara saka video sadurunge dibagikake. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Bisukna Video",
+      "intro": "Busak swara saka video sadurunge dibagikake.",
+      "q": "Apa gambare owah?",
+      "a": "Umume berkas MP4 lan MOV gambare disalin persis, dadi mung butuh sawetara detik."
+    },
+    "rotate-video": {
+      "name": "Puter Video",
+      "metaTitle": "Puter Video: Gratis Online",
+      "description": "Benerna video sing direkam miring utawa kuwalik. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Puter Video",
+      "intro": "Benerna video sing direkam miring utawa kuwalik.",
+      "q": "Muter menyang endi?",
+      "a": "Miturut arah jam. Pilih 90° kanggo seprapat puteran, 180° kanggo kuwalik lan 270° kanggo seprapat puteran mangiwa."
+    },
+    "trim-audio": {
+      "name": "Kethok audio",
+      "metaTitle": "Pangethok MP3: Gratis Online",
+      "description": "Kethok lagu utawa rekaman dadi bagean sing perlu. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Pangethok MP3",
+      "intro": "Kethok lagu utawa rekaman dadi bagean sing perlu.",
+      "q": "Kepriye carane nggawe nada dering?",
+      "a": "Kanggo iPhone, pilih format M4R. Kanggo Android, kethok MP3 lan pilih ing setelan swara."
+    },
+    "compress-audio": {
+      "name": "Kompres Audio",
+      "metaTitle": "Kompres Audio: Gratis Online",
+      "description": "Rekaman lan lagu luwih cilik sing gampang dikirim. Gratis, pribadi, tanpa ndhaptar.",
+      "title": "Kompres Audio",
+      "intro": "Rekaman lan lagu luwih cilik sing gampang dikirim.",
+      "q": "Rekaman bisa dadi sepira cilike?",
+      "a": "Omongan isih cetha nganggo \"Berkas paling cilik\", kira-kira setengah megabyte saben menit. Enggonen \"Imbang\" kanggo musik."
+    }
+  },
+  "facts": {
+    "jpg": "JPG iku format foto sing bisa dibukak ing saben ponsel, komputer lan situs web.",
+    "png": "PNG njaga saben rincian lan bagean tembus pandang, cocog kanggo logo lan tangkapan layar.",
+    "webp": "WebP nyilikake gambar web, nanging sawetara aplikasi lawas ora bisa mbukak.",
+    "avif": "AVIF iku format anyar kanthi berkas cilik banget sing durung bisa dibukak akeh aplikasi.",
+    "heic": "HEIC iku cara iPhone nyimpen foto. Akeh aplikasi Windows lan Android ora bisa mbukak.",
+    "gif": "GIF muter animasi cendhak tanpa swara ing meh ngendi wae.",
+    "svg": "SVG iku gambar saka wujud-wujud, cetha ing ukuran apa wae, nanging akeh aplikasi ora bisa mbukak.",
+    "tiff": "TIFF dienggo kanggo pindaian lan cetakan, lan berkase gedhe banget.",
+    "ico": "ICO iku format ikon situs web lan Windows.",
+    "mp4": "MP4 bisa diputer ing meh saben ponsel, TV, komputer lan aplikasi sosial.",
+    "mov": "MOV iku rekaman iPhone lan Mac, lan sawetara piranti liya ora bisa muter.",
+    "mkv": "MKV lumrah kanggo film, nanging akeh TV, ponsel lan panyunting ora bisa mbukak.",
+    "webm": "WebM iku format video cilik kanggo situs web.",
+    "avi": "AVI iku format video Windows lawas kanthi berkas gedhe.",
+    "mp3": "MP3 bisa diputer ing saben piranti lan berkase cilik.",
+    "wav": "WAV iku swara tanpa kompresi kanggo panyuntingan, dadi berkase gedhe.",
+    "m4a": "M4A iku format swara iPhone lan Apple Music.",
+    "ogg": "OGG iku format swara terbuka kanggo game lan aplikasi obrolan.",
+    "flac": "FLAC njaga kualitas swara kebak ing berkas gedhe.",
+    "m4r": "M4R iku format nada dering iPhone, paling suwe 30 detik.",
+    "pdf": "PDF katon padha ing saben piranti lan gampang dicetak lan dibagikake.",
+    "docx": "Berkas Word gampang disunting, nanging bisa katon beda ing piranti liya.",
+    "xlsx": "Berkas Excel isine tabel, rumus lan grafik.",
+    "pptx": "Berkas PowerPoint isine slide presentasi.",
+    "txt": "TXT iku teks biasa tanpa format.",
+    "odt": "ODT iku format dokumen LibreOffice lan OpenOffice.",
+    "csv": "CSV iku tabel prasaja sing bisa diwaca Excel, Google Sheets lan basis data.",
+    "json": "JSON iku format data sing diijolake aplikasi lan situs web.",
+    "xml": "XML iku format data kasusun sing dienggo akeh sistem lawas.",
+    "yaml": "YAML iku format setelan sing gampang diwaca.",
+    "md": "Markdown iku teks biasa kanthi tandha prasaja kanggo judhul lan dhaptar.",
+    "html": "HTML iku basane kaca web.",
+    "jfif": "JFIF iku foto JPG nganggo jeneng liya. Windows kadhang nyimpen gambar web kaya ngene.",
+    "bmp": "BMP iku format gambar Windows lawas tanpa kompresi, dadi berkase gedhe banget.",
+    "wmv": "WMV iku format video Windows lawas sing ora bisa langsung diputer ponsel lan Mac.",
+    "flv": "FLV iku format video Flash lawas. Saiki meh ora ana pamuter sing ndhukung.",
+    "3gp": "3GP iku format video cilik kualitas endhek saka ponsel lawas.",
+    "mpg": "MPG iku format video DVD lan kamera lawas.",
+    "ts": "TS dienggo perekam TV lan camcorder, lan akeh panyunting ora bisa mbukak.",
+    "aac": "AAC iku swara kompresi mentah sing ora dikenal sawetara pamuter.",
+    "opus": "OPUS iku format swara cilik kanggo pesen swara ing aplikasi obrolan.",
+    "wma": "WMA iku format swara Windows lawas sing kerep ora bisa diputer ponsel.",
+    "amr": "AMR iku format rekaman swara ponsel lawas.",
+    "aiff": "AIFF iku swara tanpa kompresi saka Mac, kanthi berkas gedhe.",
+    "doc": "DOC iku format Word sadurunge 2007. Program anyar bisa nampilake beda.",
+    "xls": "XLS iku format Excel sadurunge 2007 lan paling akeh 65.536 larik.",
+    "ppt": "PPT iku format PowerPoint sadurunge 2007.",
+    "rtf": "RTF iku teks kanthi format prasaja sing bisa dibukak meh saben pangolah tembung.",
+    "ods": "ODS iku format lembar kerja LibreOffice lan OpenOffice.",
+    "odp": "ODP iku format presentasi LibreOffice lan OpenOffice.",
+    "tsv": "TSV iku tabel prasaja kanthi tab antarane kolom."
+  },
+  "footer": {
+    "about": "Owahi gambar, video, audio, PDF lan berkas Office, kanthi pribadi lan gratis.",
+    "notice": "Owahi mung berkas duweke sampeyan utawa sing oleh dienggo.",
+    "legal": "Hukum lan pitulungan",
+    "terms": "Katentuan layanan",
+    "privacy": "Kabijakan privasi",
+    "dmca": "DMCA",
+    "contact": "Kontak"
+  },
+  "nav": {
+    "home": "Ngarep",
+    "language": "Basa",
+    "theme": "Ganti antarane padhang lan peteng",
+    "skip": "Langsung menyang isi",
+    "close": "Tutup"
+  },
+  "feedback": {
+    "button": "Saran",
+    "title": "Kirim saran",
+    "text": "Nemu masalah utawa duwe gagasan? Kandhanana kita.",
+    "problem": "Masalah",
+    "idea": "Gagasan",
+    "praise": "Aku seneng",
+    "message": "Pesen sampeyan",
+    "placeholder": "Ana kedadeyan apa, utawa sampeyan pengin apa?",
+    "contact": "Email utawa Telegram (ora wajib)",
+    "contactHint": "Mung yen pengin diwangsuli",
+    "send": "Kirim",
+    "sending": "Lagi ngirim",
+    "sent": "Matur nuwun!",
+    "sentText": "Pesen sampeyan wis dikirim menyang tim kita.",
+    "empty": "Tulis pesen dhisik.",
+    "failed": "Pesen sampeyan ora bisa dikirim. Coba maneh sedhela engkas."
+  },
+  "ad": "Iklan",
+  "glance": {
+    "title": "{from} utawa {to}?",
+    "size": "Ukuran berkas",
+    "small": "Cilik",
+    "medium": "Sedheng",
+    "large": "Gedhe",
+    "opens": "Bisa dibukak ing",
+    "most": "Meh saben piranti",
+    "some": "Mung sawetara aplikasi",
+    "lossless": "Kualitas kebak",
+    "clear": "Bagean tembus pandang",
+    "editable": "Gampang disunting",
+    "yes": "Iya",
+    "no": "Ora"
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "title": "Kostenloser Dateikonverter: Bild, Video, Audio, PDF",
+    "description": "Bilder, Videos, Musik, PDF- und Office-Dateien kostenlos online umwandeln. Die meisten Dateien verlassen dein Gerät nie. Ohne Anmeldung."
+  },
+  "kinds": {
+    "image": "Bilder",
+    "video": "Video",
+    "audio": "Audio",
+    "pdf": "PDF",
+    "document": "Dokumente",
+    "data": "Daten"
+  },
+  "hero": {
+    "badge": "Kostenloser, privater Dateikonverter",
+    "title": "Jede Datei umwandeln.",
+    "accent": "Ganz einfach.",
+    "intro": "Bilder, Videos, Musik, PDF- und Office-Dateien. Ablegen, Format wählen, fertig."
+  },
+  "trust": [
+    "Privat von Anfang an",
+    "Kostenlos, ohne Anmeldung",
+    "Ohne Wasserzeichen"
+  ],
+  "drop": {
+    "title": "Dateien hier ablegen",
+    "release": "Loslassen zum Hinzufügen",
+    "text": "oder vom Gerät auswählen. Einfügen geht auch.",
+    "choose": "Dateien wählen",
+    "add": "Dateien hinzufügen",
+    "local": "Dateien bleiben auf deinem Gerät. Nichts wird hochgeladen.",
+    "server": "Office-Dateien werden auf unserem Server umgewandelt und direkt danach gelöscht.",
+    "limit": "Bis zu {size} pro Datei"
+  },
+  "queue": {
+    "title": "Deine Dateien",
+    "to": "Umwandeln in",
+    "allTo": "Alle umwandeln in",
+    "convert": "Umwandeln",
+    "convertAll": "{count} Dateien umwandeln",
+    "converting": "Wird umgewandelt",
+    "cancel": "Abbrechen",
+    "download": "Herunterladen",
+    "downloadAll": "Alle herunterladen (ZIP)",
+    "clear": "Alle entfernen",
+    "remove": "Entfernen",
+    "options": "Optionen",
+    "applyAll": "Für alle Dateien verwenden",
+    "up": "Nach oben",
+    "down": "Nach unten",
+    "waiting": "Wartet",
+    "done": "Fertig",
+    "engine": "Konverter wird geladen, nur beim ersten Mal",
+    "smaller": "{percent}% kleiner",
+    "same": "Kleiner geht es nicht",
+    "combined": "Alles in einer Datei",
+    "files": "{count} Dateien",
+    "retry": "Erneut versuchen",
+    "skipped": "Diese Dateien gehen hier nicht: {names}",
+    "ready": "Deine Dateien sind fertig",
+    "edit": "Bearbeiten"
+  },
+  "targets": {
+    "compress": "Verkleinern",
+    "trim": "Zuschneiden",
+    "mute": "Ton entfernen",
+    "rotate": "Drehen",
+    "merge": "Zu einer PDF verbinden",
+    "split": "Seiten herausnehmen"
+  },
+  "options": {
+    "quality": "Qualität",
+    "size": "Maximale Größe",
+    "width": "Breite",
+    "height": "Höhe",
+    "keep": "Original behalten",
+    "rotate": "Drehen",
+    "none": "Keine",
+    "grayscale": "Schwarzweiß",
+    "background": "Hintergrund",
+    "combine": "Alle Bilder in eine PDF",
+    "page": "Seitengröße",
+    "fit": "Wie das Bild",
+    "resolution": "Auflösung",
+    "level": "Qualität",
+    "high": "Beste Qualität",
+    "medium": "Ausgewogen",
+    "small": "Kleinste Datei",
+    "mute": "Ton entfernen",
+    "fps": "Bilder pro Sekunde",
+    "bitrate": "Tonqualität",
+    "start": "Start (Sekunden)",
+    "end": "Ende (Sekunden)",
+    "pages": "Seiten",
+    "pagesHint": "Alle oder z. B. 1-3, 5",
+    "separate": "Eine Datei pro Seite",
+    "dpi": "Schärfe",
+    "maxKb": "Maximale Dateigröße (KB)",
+    "keepAny": "Beliebige Größe"
+  },
+  "errors": {
+    "damaged": "Diese Datei ist beschädigt oder hat nicht den Typ, den ihr Name angibt.",
+    "noAudio": "Dieses Video hat keinen Ton.",
+    "memory": "Diese Datei ist zu groß für deinen Browser. Nimm eine kleinere Größe oder einen Computer.",
+    "protected": "Diese Datei hat ein Passwort. Entferne es zuerst.",
+    "timeout": "Das hat zu lange gedauert. Versuche eine kleinere Datei.",
+    "network": "Keine Verbindung. Prüfe dein Internet und versuche es erneut.",
+    "tooLarge": "Diese Datei ist zu groß.",
+    "busy": "Der Server ist ausgelastet. Versuche es gleich noch einmal.",
+    "limited": "Zu viele Anfragen. Warte eine Minute und versuche es erneut.",
+    "pages": "Prüfe die Seitenzahlen, z. B. 1-3, 5.",
+    "needTwo": "Füge mindestens zwei PDFs hinzu.",
+    "failed": "Diese Datei konnte nicht umgewandelt werden. Prüfe die Optionen und versuche es erneut.",
+    "times": "Prüfe Start und Ende. Der Start muss vor dem Ende und innerhalb der Datei liegen."
+  },
+  "tools": {
+    "kicker": "Alle Werkzeuge",
+    "title": "Was möchtest du umwandeln?",
+    "text": "Wähle ein Werkzeug oder lege oben eine Datei ab.",
+    "popular": "Beliebt",
+    "more": "Weitere Konverter",
+    "name": "{from} in {to}",
+    "search": "Suchen, z. B. HEIC in JPG oder zuschneiden",
+    "none": "Nichts gefunden. Lege oben deine Datei ab und sieh, was daraus werden kann.",
+    "all": "Alle {count} ansehen",
+    "edit": "Bearbeiten und verkleinern",
+    "convert": "Umwandeln",
+    "related": "Ähnliche Konverter"
+  },
+  "how": {
+    "kicker": "Drei Schritte",
+    "title": "So funktioniert es",
+    "pair": "{from} in {to} umwandeln: so geht's",
+    "steps": [
+      {
+        "title": "Dateien hinzufügen",
+        "text": "Ablegen, einfügen oder auswählen. Auch mehrere auf einmal."
+      },
+      {
+        "title": "Ergebnis wählen",
+        "text": "Wähle ein Format. Qualität und Größe stellst du unter Optionen ein."
+      },
+      {
+        "title": "Herunterladen",
+        "text": "Tippe auf Umwandeln, dann speichern. Mehrere Dateien kommen als ZIP."
+      }
+    ],
+    "tool": "{name} in drei Schritten"
+  },
+  "features": {
+    "kicker": "Warum SnapConvert",
+    "title": "Schnell und privat",
+    "items": [
+      {
+        "title": "Deine Dateien bleiben deine",
+        "text": "Dein Browser macht die Arbeit. Bilder, Videos, Ton, PDF und Daten werden nie an uns gesendet."
+      },
+      {
+        "title": "Viele Dateien auf einmal",
+        "text": "Füge einen ganzen Ordner hinzu und erhalte ein ZIP."
+      },
+      {
+        "title": "Du hast die Kontrolle",
+        "text": "Qualität, Größe, Ton, Start und Ende: du entscheidest."
+      },
+      {
+        "title": "Läuft überall",
+        "text": "iPhone, Android, Mac, Windows oder Linux. Nichts zu installieren."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Gut zu wissen",
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "q": "Ist SnapConvert kostenlos?",
+        "a": "Ja. Kein Konto, kein Wasserzeichen und kein Tageslimit. Werbung bezahlt die Seite."
+      },
+      {
+        "q": "Werden meine Dateien hochgeladen?",
+        "a": "Bilder, Video, Audio, PDF-Werkzeuge und Daten laufen in deinem Browser und verlassen dein Gerät nie. Nur Office-Umwandlungen wie Word in PDF oder PDF in Word nutzen unseren Server. Diese Dateien werden direkt danach gelöscht."
+      },
+      {
+        "q": "Wie groß darf eine Datei sein?",
+        "a": "Bis zu 1 GB für Video, 500 MB für Audio, 200 MB für PDF, 100 MB für Bilder und 25 MB für Office-Dateien. Sehr große Videos brauchen auch ein Gerät mit genug Arbeitsspeicher."
+      },
+      {
+        "q": "Warum dauert das erste Video länger?",
+        "a": "Dein Browser lädt zuerst den Videokonverter, etwa 10 MB. Danach ist er bereit. Lange Videos brauchen Zeit, weil dein eigenes Gerät die Arbeit macht."
+      },
+      {
+        "q": "Funktioniert es auf dem Handy?",
+        "a": "Ja. Wähle Dateien aus deiner Foto- oder Dateien-App und speichere das Ergebnis genauso. Für lange Videos ist ein Computer schneller."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "{from} in {to} umwandeln: kostenlos online",
+    "description": "{from} kostenlos online in {to} umwandeln. Mehrere Dateien auf einmal, ohne Anmeldung und ohne Wasserzeichen. {about}",
+    "accent": "Kostenloser Online-Konverter",
+    "intro": "Mach aus {from} in Sekunden {to}. Mehrere Dateien auf einmal, ohne Anmeldung.",
+    "about": "{from} und {to} erklärt",
+    "howQ": "Wie wandle ich {from} in {to} um?",
+    "howA": "Füge oben deine {from}-Datei hinzu, wähle {to} und tippe auf Umwandeln. Dann lade sie herunter.",
+    "whereQ": "Wird meine {from}-Datei hochgeladen?",
+    "whereLocal": "Nein. Dein eigener Browser wandelt sie um, sie verlässt dein Gerät also nie.",
+    "whereServer": "Ja. Hierfür brauchen wir unseren Server. Deine Datei wird direkt danach gelöscht, und niemand sieht sie an.",
+    "manyQ": "Kann ich mehrere {from}-Dateien auf einmal umwandeln?",
+    "manyA": "Ja, so viele du willst. Speichere sie einzeln oder als ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Bildkonverter",
+      "metaTitle": "Bildkonverter: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Wandle Fotos und Bilder in jedes Format um oder mach sie kleiner. Alles passiert auf deinem Gerät. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Bildkonverter",
+      "intro": "Wandle Fotos und Bilder in jedes Format um oder mach sie kleiner. Alles passiert auf deinem Gerät.",
+      "q": "Welches Bildformat soll ich wählen?",
+      "a": "JPG für Fotos, die sich überall öffnen lassen, PNG für Logos und Screenshots, WebP oder AVIF für die kleinsten Dateien auf Websites."
+    },
+    "video": {
+      "name": "Videokonverter",
+      "metaTitle": "Videokonverter: MP4, MOV, WebM, MKV, GIF",
+      "description": "Videos, die überall laufen. Schneide sie zu, ändere die Auflösung oder mach ein GIF daraus. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Videokonverter",
+      "intro": "Videos, die überall laufen. Schneide sie zu, ändere die Auflösung oder mach ein GIF daraus.",
+      "q": "Welches Videoformat läuft überall?",
+      "a": "MP4. Es läuft auf Handys, Fernsehern, Computern und in sozialen Apps. Im Zweifel nimm dieses."
+    },
+    "audio": {
+      "name": "Audiokonverter",
+      "metaTitle": "Audiokonverter: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Wandle Songs, Sprachnachrichten und Aufnahmen um oder speichere den Ton eines Videos. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Audiokonverter",
+      "intro": "Wandle Songs, Sprachnachrichten und Aufnahmen um oder speichere den Ton eines Videos.",
+      "q": "Klingt MP3 besser, wenn ich es in WAV umwandle?",
+      "a": "Nein. Was MP3 weggelassen hat, kommt nicht zurück. Nimm WAV nur, wenn ein Programm es verlangt."
+    },
+    "pdf": {
+      "name": "PDF-Werkzeuge",
+      "metaTitle": "PDF-Werkzeuge: kostenlos online",
+      "description": "PDF-Dateien verbinden, teilen, verkleinern, drehen oder umwandeln. Ohne Wasserzeichen. Kostenlos, privat, ohne Anmeldung.",
+      "title": "PDF-Werkzeuge",
+      "intro": "PDF-Dateien verbinden, teilen, verkleinern, drehen oder umwandeln. Ohne Wasserzeichen.",
+      "q": "Brauche ich ein Konto oder ein Programm?",
+      "a": "Nein. Alles läuft im Browser. Nur PDF in Word nutzt unseren Server, und die Datei wird direkt danach gelöscht."
+    },
+    "document": {
+      "name": "Dokumentkonverter",
+      "metaTitle": "Dokumentkonverter: Word, Excel, PowerPoint, PDF",
+      "description": "Wandle Word-, Excel- und PowerPoint-Dateien in PDF oder ein anderes Office-Format um. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Dokumentkonverter",
+      "intro": "Wandle Word-, Excel- und PowerPoint-Dateien in PDF oder ein anderes Office-Format um.",
+      "q": "Sieht mein Dokument danach gleich aus?",
+      "a": "Meistens ja. Seltene Schriften werden durch ähnliche ersetzt, also prüfe das Ergebnis vor dem Senden."
+    },
+    "data": {
+      "name": "Datenkonverter",
+      "metaTitle": "Datenkonverter: CSV, JSON, XML, YAML",
+      "description": "Übertrage Tabellen und Einstellungen zwischen CSV, JSON, XML und YAML. Deine Daten bleiben auf deinem Gerät. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Datenkonverter",
+      "intro": "Übertrage Tabellen und Einstellungen zwischen CSV, JSON, XML und YAML. Deine Daten bleiben auf deinem Gerät.",
+      "q": "Was passiert mit verschachteltem JSON in einer CSV?",
+      "a": "Eine Tabelle hat keine Ebenen. Verschachtelte Werte werden zu Spalten mit kombiniertem Namen oder bleiben Text."
+    },
+    "compress-image": {
+      "name": "Bild komprimieren",
+      "metaTitle": "Bild komprimieren: kostenlos online",
+      "description": "Mach Fotos kleiner für E-Mails, Formulare und Websites. Du bestimmst, wie stark. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Bild komprimieren",
+      "intro": "Mach Fotos kleiner für E-Mails, Formulare und Websites. Du bestimmst, wie stark.",
+      "q": "Wie viel kleiner wird mein Bild?",
+      "a": "Fotos schrumpfen bei 80% Qualität oft um die Hälfte oder mehr, und der Unterschied ist kaum zu sehen. Probiere mehrere Einstellungen."
+    },
+    "resize-image": {
+      "name": "Bildgröße ändern",
+      "metaTitle": "Bildgröße ändern: kostenlos online",
+      "description": "Lege die maximale Breite oder Höhe in Pixeln fest. Die Form des Bildes bleibt gleich. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Bildgröße ändern",
+      "intro": "Lege die maximale Breite oder Höhe in Pixeln fest. Die Form des Bildes bleibt gleich.",
+      "q": "Kann ich ein Bild vergrößern?",
+      "a": "Nein, nur verkleinern. Beim Vergrößern würde es unscharf, daher behalten kleine Bilder ihre Größe."
+    },
+    "compress-video": {
+      "name": "Video komprimieren",
+      "metaTitle": "Video komprimieren: kostenlos online",
+      "description": "Mach ein Video klein genug zum Senden. Eine niedrigere Auflösung spart noch mehr. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Video komprimieren",
+      "intro": "Mach ein Video klein genug zum Senden. Eine niedrigere Auflösung spart noch mehr.",
+      "q": "Wie wird ein Video klein genug zum Senden?",
+      "a": "Wähle 720p oder 480p und \"Kleinste Datei\". Mit Start und Ende sendest du nur den wichtigen Teil."
+    },
+    "merge-pdf": {
+      "name": "PDF zusammenfügen",
+      "metaTitle": "PDF zusammenfügen: kostenlos online",
+      "description": "Füge deine PDFs hinzu, ordne sie und speichere sie als eine Datei. Kostenlos, privat, ohne Anmeldung.",
+      "title": "PDF zusammenfügen",
+      "intro": "Füge deine PDFs hinzu, ordne sie und speichere sie als eine Datei.",
+      "q": "Kann ich die Reihenfolge ändern?",
+      "a": "Ja. Nutze vor dem Verbinden die Pfeile neben jeder Datei."
+    },
+    "split-pdf": {
+      "name": "PDF teilen",
+      "metaTitle": "PDF teilen: kostenlos online",
+      "description": "Behalte nur die Seiten, die du brauchst, oder speichere jede Seite als eigene Datei. Kostenlos, privat, ohne Anmeldung.",
+      "title": "PDF teilen",
+      "intro": "Behalte nur die Seiten, die du brauchst, oder speichere jede Seite als eigene Datei.",
+      "q": "Wie wähle ich die Seiten aus?",
+      "a": "Öffne Optionen und gib sie ein, zum Beispiel 1-3, 5. Mit \"Eine Datei pro Seite\" bekommst du jede Seite einzeln."
+    },
+    "compress-pdf": {
+      "name": "PDF komprimieren",
+      "metaTitle": "PDF komprimieren: kostenlos online",
+      "description": "Verkleinert die Bilder in der PDF. Der Text bleibt scharf. Kostenlos, privat, ohne Anmeldung.",
+      "title": "PDF komprimieren",
+      "intro": "Verkleinert die Bilder in der PDF. Der Text bleibt scharf.",
+      "q": "Warum wurde meine PDF kaum kleiner?",
+      "a": "Nur die Bilder darin lassen sich verkleinern. Eine PDF nur mit Text ist schon klein."
+    },
+    "rotate-pdf": {
+      "name": "PDF drehen",
+      "metaTitle": "PDF drehen: kostenlos online",
+      "description": "Stelle quer liegende Seiten richtig hin, alle oder nur einige. Kostenlos, privat, ohne Anmeldung.",
+      "title": "PDF drehen",
+      "intro": "Stelle quer liegende Seiten richtig hin, alle oder nur einige.",
+      "q": "Kann ich nur eine Seite drehen?",
+      "a": "Ja. Gib ihre Nummer unter Seiten ein, die anderen bleiben, wie sie sind."
+    },
+    "compress-jpg": {
+      "name": "JPG komprimieren",
+      "metaTitle": "JPG komprimieren: kostenlos online",
+      "description": "Kleinere JPG-Fotos für E-Mails, Formulare und Websites, in der Qualität deiner Wahl. Kostenlos, privat, ohne Anmeldung.",
+      "title": "JPG komprimieren",
+      "intro": "Kleinere JPG-Fotos für E-Mails, Formulare und Websites, in der Qualität deiner Wahl.",
+      "q": "Welche Qualität ist für JPG am besten?",
+      "a": "80 bis 85% sieht fast wie das Original aus. Unter 60% werden Blöcke und unscharfe Kanten sichtbar."
+    },
+    "compress-png": {
+      "name": "PNG komprimieren",
+      "metaTitle": "PNG komprimieren: kostenlos online",
+      "description": "Kleinere Logos und Screenshots. Der transparente Hintergrund bleibt. Kostenlos, privat, ohne Anmeldung.",
+      "title": "PNG komprimieren",
+      "intro": "Kleinere Logos und Screenshots. Der transparente Hintergrund bleibt.",
+      "q": "Wie wird eine PNG kleiner?",
+      "a": "Sie nutzt weniger Farben. Logos und Screenshots sehen gleich aus. Bei Fotos spart WebP oder JPG viel mehr."
+    },
+    "compress-to-kb": {
+      "name": "Bild auf KB verkleinern",
+      "metaTitle": "Bild auf 100 KB verkleinern, 50 KB, 20 KB",
+      "description": "Gib die maximale Größe ein, die dein Formular erlaubt. Du bekommst die beste Qualität, die passt. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Bild auf 100 KB verkleinern",
+      "intro": "Gib die maximale Größe ein, die dein Formular erlaubt. Du bekommst die beste Qualität, die passt.",
+      "q": "Wie komme ich auf 50 KB oder 20 KB?",
+      "a": "Öffne Optionen und gib die Zahl unter \"Maximale Dateigröße (KB)\" ein. Reicht die Qualität allein nicht, wird das Bild auch etwas kleiner."
+    },
+    "rotate-image": {
+      "name": "Bild drehen",
+      "metaTitle": "Bild drehen: kostenlos online",
+      "description": "Stelle quer liegende Fotos richtig hin, eins oder viele auf einmal. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Bild drehen",
+      "intro": "Stelle quer liegende Fotos richtig hin, eins oder viele auf einmal.",
+      "q": "Verliert das Foto an Qualität?",
+      "a": "PNG bleibt exakt. JPG, WebP und AVIF werden in hoher Qualität neu gespeichert, der Unterschied ist kaum zu sehen."
+    },
+    "trim-video": {
+      "name": "Video zuschneiden",
+      "metaTitle": "Video zuschneiden: kostenlos online",
+      "description": "Gib Start und Ende in Sekunden ein und behalte nur den gewünschten Teil. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Video zuschneiden",
+      "intro": "Gib Start und Ende in Sekunden ein und behalte nur den gewünschten Teil.",
+      "q": "Wie schneide ich die Mitte eines Videos heraus?",
+      "a": "Schneide es zweimal zu: einmal für den ersten und einmal für den zweiten Teil. Jeder Schnitt behält ein Stück."
+    },
+    "mute-video": {
+      "name": "Video stummschalten",
+      "metaTitle": "Video stummschalten: kostenlos online",
+      "description": "Entferne den Ton aus einem Video, bevor du es teilst. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Video stummschalten",
+      "intro": "Entferne den Ton aus einem Video, bevor du es teilst.",
+      "q": "Ändert sich das Bild?",
+      "a": "Bei den meisten MP4- und MOV-Dateien wird das Bild exakt kopiert, daher dauert es nur Sekunden."
+    },
+    "rotate-video": {
+      "name": "Video drehen",
+      "metaTitle": "Video drehen: kostenlos online",
+      "description": "Korrigiere Videos, die quer oder kopfüber gefilmt wurden. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Video drehen",
+      "intro": "Korrigiere Videos, die quer oder kopfüber gefilmt wurden.",
+      "q": "In welche Richtung wird gedreht?",
+      "a": "Im Uhrzeigersinn. 90° für eine Vierteldrehung, 180° für kopfüber und 270° für eine Vierteldrehung nach links."
+    },
+    "trim-audio": {
+      "name": "Audio zuschneiden",
+      "metaTitle": "MP3-Cutter: kostenlos online",
+      "description": "Schneide einen Song oder eine Aufnahme auf den Teil zu, den du brauchst. Kostenlos, privat, ohne Anmeldung.",
+      "title": "MP3-Cutter",
+      "intro": "Schneide einen Song oder eine Aufnahme auf den Teil zu, den du brauchst.",
+      "q": "Wie mache ich einen Klingelton?",
+      "a": "Wähle fürs iPhone das Format M4R. Für Android schneide eine MP3 zu und wähle sie in den Toneinstellungen."
+    },
+    "compress-audio": {
+      "name": "Audio komprimieren",
+      "metaTitle": "Audio komprimieren: kostenlos online",
+      "description": "Kleinere Aufnahmen und Songs, die sich leichter senden lassen. Kostenlos, privat, ohne Anmeldung.",
+      "title": "Audio komprimieren",
+      "intro": "Kleinere Aufnahmen und Songs, die sich leichter senden lassen.",
+      "q": "Wie klein kann eine Aufnahme werden?",
+      "a": "Sprache klingt mit \"Kleinste Datei\" noch klar, etwa ein halbes Megabyte pro Minute. Für Musik nimm \"Ausgewogen\"."
+    }
+  },
+  "facts": {
+    "jpg": "JPG ist das Fotoformat, das sich auf jedem Handy, Computer und jeder Website öffnet.",
+    "png": "PNG behält jedes Detail und transparente Bereiche, ideal für Logos und Screenshots.",
+    "webp": "WebP macht Webbilder kleiner, aber manche ältere App kann es nicht öffnen.",
+    "avif": "AVIF ist ein neues Format mit sehr kleinen Dateien, das viele Apps noch nicht öffnen.",
+    "heic": "HEIC ist das Fotoformat der iPhones. Viele Windows- und Android-Apps können es nicht öffnen.",
+    "gif": "GIF spielt kurze Animationen ohne Ton fast überall ab.",
+    "svg": "SVG ist eine Zeichnung aus Formen, in jeder Größe scharf, aber viele Apps öffnen sie nicht.",
+    "tiff": "TIFF wird für Scans und Druck genutzt, die Dateien sind sehr groß.",
+    "ico": "ICO ist das Format für Website- und Windows-Symbole.",
+    "mp4": "MP4 läuft auf fast jedem Handy, Fernseher, Computer und in jeder sozialen App.",
+    "mov": "MOV nehmen iPhones und Macs auf, manche anderen Geräte spielen es nicht ab.",
+    "mkv": "MKV ist bei Filmen üblich, aber viele Fernseher, Handys und Schnittprogramme öffnen es nicht.",
+    "webm": "WebM ist ein kleines Videoformat für Websites.",
+    "avi": "AVI ist ein altes Windows-Videoformat mit großen Dateien.",
+    "mp3": "MP3 läuft auf jedem Gerät und hält Dateien klein.",
+    "wav": "WAV ist unkomprimierter Ton zum Bearbeiten, daher sind die Dateien groß.",
+    "m4a": "M4A ist das Tonformat von iPhone und Apple Music.",
+    "ogg": "OGG ist ein offenes Tonformat für Spiele und Chat-Apps.",
+    "flac": "FLAC behält die volle Tonqualität in einer großen Datei.",
+    "m4r": "M4R ist das Klingeltonformat des iPhones, höchstens 30 Sekunden lang.",
+    "pdf": "PDF sieht auf jedem Gerät gleich aus und lässt sich leicht drucken und teilen.",
+    "docx": "Word-Dateien lassen sich leicht bearbeiten, können aber auf anderen Geräten anders aussehen.",
+    "xlsx": "Excel-Dateien enthalten Tabellen, Formeln und Diagramme.",
+    "pptx": "PowerPoint-Dateien enthalten Folien für Präsentationen.",
+    "txt": "TXT ist reiner Text ohne Formatierung.",
+    "odt": "ODT ist das Dokumentformat von LibreOffice und OpenOffice.",
+    "csv": "CSV ist eine einfache Tabelle, die Excel, Google Sheets und Datenbanken lesen.",
+    "json": "JSON ist das Datenformat, das Apps und Websites austauschen.",
+    "xml": "XML ist ein strukturiertes Datenformat vieler älterer Systeme.",
+    "yaml": "YAML ist ein gut lesbares Format für Einstellungen.",
+    "md": "Markdown ist reiner Text mit einfachen Zeichen für Überschriften und Listen.",
+    "html": "HTML ist die Sprache der Webseiten.",
+    "jfif": "JFIF ist ein JPG-Foto unter anderem Namen. Windows speichert Webbilder manchmal so.",
+    "bmp": "BMP ist ein altes Windows-Bildformat ohne Komprimierung, daher sind die Dateien riesig.",
+    "wmv": "WMV ist ein altes Windows-Videoformat, das Handys und Macs nicht von selbst abspielen.",
+    "flv": "FLV ist das alte Flash-Videoformat. Kaum ein Player unterstützt es noch.",
+    "3gp": "3GP ist ein kleines Videoformat mit geringer Qualität von älteren Handys.",
+    "mpg": "MPG ist das Videoformat von DVDs und älteren Kameras.",
+    "ts": "TS nutzen TV-Rekorder und Camcorder, viele Schnittprogramme öffnen es nicht.",
+    "aac": "AAC ist roher komprimierter Ton, den manche Player nicht erkennen.",
+    "opus": "OPUS ist das kleine Tonformat für Sprachnachrichten in Chat-Apps.",
+    "wma": "WMA ist ein altes Windows-Tonformat, das Handys oft nicht abspielen.",
+    "amr": "AMR ist das Format für Sprachaufnahmen älterer Handys.",
+    "aiff": "AIFF ist unkomprimierter Ton vom Mac mit großen Dateien.",
+    "doc": "DOC ist das Word-Format von vor 2007. Neuere Programme zeigen es eventuell anders an.",
+    "xls": "XLS ist das Excel-Format von vor 2007 mit höchstens 65.536 Zeilen.",
+    "ppt": "PPT ist das PowerPoint-Format von vor 2007.",
+    "rtf": "RTF ist einfach formatierter Text, den fast jede Textverarbeitung öffnet.",
+    "ods": "ODS ist das Tabellenformat von LibreOffice und OpenOffice.",
+    "odp": "ODP ist das Präsentationsformat von LibreOffice und OpenOffice.",
+    "tsv": "TSV ist eine einfache Tabelle mit Tabulatoren zwischen den Spalten."
+  },
+  "footer": {
+    "about": "Wandle Bilder, Video, Audio, PDF- und Office-Dateien privat und kostenlos um.",
+    "notice": "Wandle nur Dateien um, die dir gehören oder die du nutzen darfst.",
+    "legal": "Rechtliches und Hilfe",
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutz",
+    "dmca": "DMCA",
+    "contact": "Kontakt"
+  },
+  "nav": {
+    "home": "Startseite",
+    "language": "Sprache",
+    "theme": "Zwischen hell und dunkel wechseln",
+    "skip": "Zum Inhalt springen",
+    "close": "Schließen"
+  },
+  "feedback": {
+    "button": "Feedback",
+    "title": "Feedback senden",
+    "text": "Problem gefunden oder eine Idee? Sag es uns.",
+    "problem": "Problem",
+    "idea": "Idee",
+    "praise": "Gefällt mir",
+    "message": "Deine Nachricht",
+    "placeholder": "Was ist passiert, oder was wünschst du dir?",
+    "contact": "E-Mail oder Telegram (optional)",
+    "contactHint": "Nur, wenn du eine Antwort möchtest",
+    "send": "Senden",
+    "sending": "Wird gesendet",
+    "sent": "Danke!",
+    "sentText": "Deine Nachricht ist bei unserem Team angekommen.",
+    "empty": "Schreibe zuerst eine Nachricht.",
+    "failed": "Deine Nachricht konnte nicht gesendet werden. Versuche es gleich noch einmal."
+  },
+  "ad": "Anzeige",
+  "glance": {
+    "title": "{from} oder {to}?",
+    "size": "Dateigröße",
+    "small": "Klein",
+    "medium": "Mittel",
+    "large": "Groß",
+    "opens": "Öffnet sich auf",
+    "most": "Fast jedem Gerät",
+    "some": "Nur manchen Apps",
+    "lossless": "Volle Qualität",
+    "clear": "Transparente Bereiche",
+    "editable": "Leicht zu bearbeiten",
+    "yes": "Ja",
+    "no": "Nein"
+  }
+}

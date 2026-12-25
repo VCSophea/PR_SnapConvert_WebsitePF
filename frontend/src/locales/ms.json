@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "title": "Penukar Fail Percuma: Imej, Video, Audio, PDF",
+    "description": "Tukar imej, video, muzik, PDF dan fail Office dalam talian secara percuma. Kebanyakan fail tidak pernah meninggalkan peranti anda. Tanpa daftar, tanpa tera air."
+  },
+  "kinds": {
+    "image": "Imej",
+    "video": "Video",
+    "audio": "Audio",
+    "pdf": "PDF",
+    "document": "Dokumen",
+    "data": "Data"
+  },
+  "hero": {
+    "badge": "Penukar fail percuma dan peribadi",
+    "title": "Tukar apa-apa fail.",
+    "accent": "Mudah dan kemas.",
+    "intro": "Imej, video, muzik, PDF dan fail Office. Letakkan fail, pilih format, siap."
+  },
+  "trust": [
+    "Peribadi dari awal",
+    "Percuma, tanpa daftar",
+    "Tanpa tera air"
+  ],
+  "drop": {
+    "title": "Letakkan fail di sini",
+    "release": "Lepaskan untuk menambah",
+    "text": "atau pilih dari peranti anda. Anda juga boleh menampal.",
+    "choose": "Pilih fail",
+    "add": "Tambah fail",
+    "local": "Fail kekal pada peranti anda. Tiada yang dimuat naik.",
+    "server": "Fail Office ditukar pada pelayan kami dan terus dipadam selepas itu.",
+    "limit": "Sehingga {size} setiap fail"
+  },
+  "queue": {
+    "title": "Fail anda",
+    "to": "Tukar kepada",
+    "allTo": "Tukar semua kepada",
+    "convert": "Tukar",
+    "convertAll": "Tukar {count} fail",
+    "converting": "Menukar",
+    "cancel": "Batal",
+    "download": "Muat turun",
+    "downloadAll": "Muat turun semua (ZIP)",
+    "clear": "Kosongkan semua",
+    "remove": "Buang",
+    "options": "Pilihan",
+    "applyAll": "Guna untuk semua fail",
+    "up": "Alih ke atas",
+    "down": "Alih ke bawah",
+    "waiting": "Menunggu",
+    "done": "Siap",
+    "engine": "Memuatkan penukar, kali pertama sahaja",
+    "smaller": "{percent}% lebih kecil",
+    "same": "Sudah sekecil yang boleh",
+    "combined": "Semua dalam satu fail",
+    "files": "{count} fail",
+    "retry": "Cuba lagi",
+    "skipped": "Fail ini tidak boleh digunakan di sini: {names}",
+    "ready": "Fail anda sudah sedia",
+    "edit": "Edit"
+  },
+  "targets": {
+    "compress": "Kecilkan",
+    "trim": "Potong",
+    "mute": "Buang bunyi",
+    "rotate": "Putar",
+    "merge": "Gabung jadi satu PDF",
+    "split": "Ambil halaman"
+  },
+  "options": {
+    "quality": "Kualiti",
+    "size": "Saiz terbesar",
+    "width": "Lebar",
+    "height": "Tinggi",
+    "keep": "Kekalkan asal",
+    "rotate": "Putar",
+    "none": "Tiada",
+    "grayscale": "Hitam putih",
+    "background": "Latar belakang",
+    "combine": "Letak semua gambar dalam satu PDF",
+    "page": "Saiz halaman",
+    "fit": "Sama seperti gambar",
+    "resolution": "Resolusi",
+    "level": "Kualiti",
+    "high": "Kualiti terbaik",
+    "medium": "Seimbang",
+    "small": "Fail terkecil",
+    "mute": "Buang bunyi",
+    "fps": "Bingkai sesaat",
+    "bitrate": "Kualiti bunyi",
+    "start": "Mula (saat)",
+    "end": "Tamat (saat)",
+    "pages": "Halaman",
+    "pagesHint": "Semua, atau cth. 1-3, 5",
+    "separate": "Satu fail setiap halaman",
+    "dpi": "Ketajaman",
+    "maxKb": "Fail terbesar (KB)",
+    "keepAny": "Apa-apa saiz"
+  },
+  "errors": {
+    "damaged": "Fail ini rosak, atau jenisnya tidak seperti namanya.",
+    "noAudio": "Video ini tiada bunyi.",
+    "memory": "Fail ini terlalu besar untuk pelayar anda. Cuba saiz lebih kecil, atau guna komputer.",
+    "protected": "Fail ini ada kata laluan. Buangnya dahulu.",
+    "timeout": "Ini mengambil masa terlalu lama. Cuba fail lebih kecil.",
+    "network": "Tidak dapat menyambung. Semak internet anda dan cuba lagi.",
+    "tooLarge": "Fail ini terlalu besar.",
+    "busy": "Pelayan sibuk. Cuba lagi sebentar nanti.",
+    "limited": "Terlalu banyak permintaan. Tunggu seminit, kemudian cuba lagi.",
+    "pages": "Semak nombor halaman, cth. 1-3, 5.",
+    "needTwo": "Tambah sekurang-kurangnya dua PDF untuk digabung.",
+    "failed": "Fail ini tidak dapat ditukar. Semak pilihan dan cuba lagi.",
+    "times": "Semak masa mula dan tamat. Mula mesti dahulu dan berada dalam fail."
+  },
+  "tools": {
+    "kicker": "Semua alat",
+    "title": "Apa yang anda mahu tukar?",
+    "text": "Pilih alat, atau letakkan fail di atas.",
+    "popular": "Popular",
+    "more": "Lagi penukar",
+    "name": "{from} ke {to}",
+    "search": "Cari, cth. HEIC ke JPG atau potong",
+    "none": "Tiada hasil. Letakkan fail di atas untuk melihat semua pilihannya.",
+    "all": "Lihat semua {count}",
+    "edit": "Edit dan kecilkan",
+    "convert": "Tukar",
+    "related": "Penukar berkaitan"
+  },
+  "how": {
+    "kicker": "Tiga langkah",
+    "title": "Cara ia berfungsi",
+    "pair": "Cara menukar {from} ke {to}",
+    "steps": [
+      {
+        "title": "Tambah fail anda",
+        "text": "Letak, tampal atau pilih. Boleh beberapa sekali gus."
+      },
+      {
+        "title": "Pilih hasilnya",
+        "text": "Pilih format. Tetapkan kualiti atau saiz dalam Pilihan."
+      },
+      {
+        "title": "Muat turun",
+        "text": "Tekan Tukar, kemudian simpan. Banyak fail jadi satu ZIP."
+      }
+    ],
+    "tool": "{name} dalam tiga langkah"
+  },
+  "features": {
+    "kicker": "Kenapa SnapConvert",
+    "title": "Pantas dan peribadi",
+    "items": [
+      {
+        "title": "Fail anda milik anda",
+        "text": "Pelayar anda yang bekerja. Imej, video, bunyi, PDF dan data tidak pernah dihantar kepada kami."
+      },
+      {
+        "title": "Banyak fail sekali gus",
+        "text": "Tambah satu folder penuh dan dapatkan satu ZIP."
+      },
+      {
+        "title": "Kawalan sebenar",
+        "text": "Kualiti, saiz, bunyi, mula dan tamat: anda yang tentukan."
+      },
+      {
+        "title": "Berfungsi di mana-mana",
+        "text": "iPhone, Android, Mac, Windows atau Linux. Tiada yang perlu dipasang."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Baik untuk tahu",
+    "title": "Soalan lazim",
+    "items": [
+      {
+        "q": "Adakah SnapConvert percuma?",
+        "a": "Ya. Tiada akaun, tiada tera air dan tiada had harian. Iklan membiayai laman ini."
+      },
+      {
+        "q": "Adakah fail saya dimuat naik?",
+        "a": "Imej, video, audio, alat PDF dan fail data ditukar dalam pelayar anda dan tidak meninggalkan peranti. Hanya penukaran Office, seperti Word ke PDF atau PDF ke Word, menggunakan pelayan kami. Fail itu terus dipadam selepas ditukar."
+      },
+      {
+        "q": "Berapa besar fail yang dibenarkan?",
+        "a": "Sehingga 1 GB untuk video, 500 MB untuk audio, 200 MB untuk PDF, 100 MB untuk imej dan 25 MB untuk fail Office. Video yang sangat besar juga perlukan peranti dengan memori mencukupi."
+      },
+      {
+        "q": "Kenapa video pertama lebih perlahan?",
+        "a": "Pelayar anda memuatkan penukar video dahulu, kira-kira 10 MB. Selepas itu ia sedia. Video panjang ambil masa kerana peranti anda sendiri yang bekerja."
+      },
+      {
+        "q": "Bolehkah digunakan pada telefon?",
+        "a": "Ya. Pilih fail dari aplikasi foto atau fail dan simpan hasilnya dengan cara sama. Komputer lebih pantas untuk video panjang."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "Penukar {from} ke {to}: Percuma Dalam Talian",
+    "description": "Tukar {from} ke {to} dalam talian secara percuma. Beberapa fail sekali gus, tanpa daftar, tanpa tera air. {about}",
+    "accent": "Penukar percuma dalam talian",
+    "intro": "Tukar {from} kepada {to} dalam beberapa saat. Beberapa fail sekali gus, tanpa daftar.",
+    "about": "Penerangan {from} dan {to}",
+    "howQ": "Bagaimana menukar {from} ke {to}?",
+    "howA": "Tambah fail {from} di atas, pilih {to} dan tekan Tukar. Kemudian muat turun.",
+    "whereQ": "Adakah fail {from} saya dimuat naik?",
+    "whereLocal": "Tidak. Pelayar anda sendiri yang menukarnya, jadi fail tidak meninggalkan peranti.",
+    "whereServer": "Ya. Yang ini perlukan pelayan kami. Fail anda terus dipadam selepas itu, dan tiada sesiapa melihatnya.",
+    "manyQ": "Bolehkah saya menukar beberapa fail {from} sekali gus?",
+    "manyA": "Ya, sebanyak mana pun. Simpan satu demi satu atau sebagai ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Penukar Imej",
+      "metaTitle": "Penukar Imej: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Tukar foto dan gambar ke apa-apa format, atau kecilkan. Semuanya berlaku pada peranti anda. Percuma, peribadi, tanpa daftar.",
+      "title": "Penukar Imej",
+      "intro": "Tukar foto dan gambar ke apa-apa format, atau kecilkan. Semuanya berlaku pada peranti anda.",
+      "q": "Format imej mana patut saya pilih?",
+      "a": "JPG untuk foto yang mesti dibuka di mana-mana, PNG untuk logo dan tangkapan skrin, WebP atau AVIF untuk fail terkecil di laman web."
+    },
+    "video": {
+      "name": "Penukar Video",
+      "metaTitle": "Penukar Video: MP4, MOV, WebM, MKV, GIF",
+      "description": "Jadikan video boleh dimainkan di mana-mana. Potong, tukar resolusi atau jadikan GIF. Percuma, peribadi, tanpa daftar.",
+      "title": "Penukar Video",
+      "intro": "Jadikan video boleh dimainkan di mana-mana. Potong, tukar resolusi atau jadikan GIF.",
+      "q": "Format video mana berfungsi di mana-mana?",
+      "a": "MP4. Ia dimainkan pada telefon, TV, komputer dan aplikasi sosial, jadi pilih ini jika tidak pasti."
+    },
+    "audio": {
+      "name": "Penukar Audio",
+      "metaTitle": "Penukar Audio: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Tukar lagu, mesej suara dan rakaman, atau simpan bunyi daripada video. Percuma, peribadi, tanpa daftar.",
+      "title": "Penukar Audio",
+      "intro": "Tukar lagu, mesej suara dan rakaman, atau simpan bunyi daripada video.",
+      "q": "Adakah menukar MP3 ke WAV menjadikan bunyi lebih baik?",
+      "a": "Tidak. Butiran yang dibuang MP3 tidak boleh kembali. Tukar ke WAV hanya jika program memerlukannya."
+    },
+    "pdf": {
+      "name": "Alat PDF",
+      "metaTitle": "Alat PDF: Percuma Dalam Talian",
+      "description": "Gabung, pisah, kecilkan, putar atau tukar fail PDF. Tiada tera air ditambah. Percuma, peribadi, tanpa daftar.",
+      "title": "Alat PDF",
+      "intro": "Gabung, pisah, kecilkan, putar atau tukar fail PDF. Tiada tera air ditambah.",
+      "q": "Perlukah akaun atau program untuk alat PDF?",
+      "a": "Tidak. Ia berjalan dalam pelayar. Hanya PDF ke Word menggunakan pelayan kami, dan fail terus dipadam."
+    },
+    "document": {
+      "name": "Penukar Dokumen",
+      "metaTitle": "Penukar Dokumen: Word, Excel, PowerPoint, PDF",
+      "description": "Tukar fail Word, Excel dan PowerPoint ke PDF, atau ke format pejabat lain. Percuma, peribadi, tanpa daftar.",
+      "title": "Penukar Dokumen",
+      "intro": "Tukar fail Word, Excel dan PowerPoint ke PDF, atau ke format pejabat lain.",
+      "q": "Adakah dokumen saya akan kelihatan sama?",
+      "a": "Kebanyakannya, ya. Fon yang jarang digunakan diganti dengan yang serupa, jadi semak hasilnya sebelum dihantar."
+    },
+    "data": {
+      "name": "Penukar Data",
+      "metaTitle": "Penukar Data: CSV, JSON, XML, YAML",
+      "description": "Pindahkan jadual dan tetapan antara CSV, JSON, XML dan YAML. Data kekal pada peranti anda. Percuma, peribadi, tanpa daftar.",
+      "title": "Penukar Data",
+      "intro": "Pindahkan jadual dan tetapan antara CSV, JSON, XML dan YAML. Data kekal pada peranti anda.",
+      "q": "Apa jadi pada JSON bersarang dalam fail CSV?",
+      "a": "Jadual tiada aras, jadi nilai bersarang menjadi lajur dengan nama gabungan, atau kekal sebagai teks."
+    },
+    "compress-image": {
+      "name": "Mampatkan Imej",
+      "metaTitle": "Mampatkan Imej: Percuma Dalam Talian",
+      "description": "Kecilkan foto untuk e-mel, borang dan laman web. Anda tentukan sebanyak mana. Percuma, peribadi, tanpa daftar.",
+      "title": "Mampatkan Imej",
+      "intro": "Kecilkan foto untuk e-mel, borang dan laman web. Anda tentukan sebanyak mana.",
+      "q": "Sekecil mana gambar saya nanti?",
+      "a": "Foto sering mengecil separuh atau lebih pada kualiti 80%, dan bezanya sukar dilihat. Anda boleh cuba beberapa tetapan."
+    },
+    "resize-image": {
+      "name": "Ubah Saiz Imej",
+      "metaTitle": "Ubah Saiz Imej: Percuma Dalam Talian",
+      "description": "Tetapkan lebar atau tinggi terbesar dalam piksel. Bentuk gambar kekal sama. Percuma, peribadi, tanpa daftar.",
+      "title": "Ubah Saiz Imej",
+      "intro": "Tetapkan lebar atau tinggi terbesar dalam piksel. Bentuk gambar kekal sama.",
+      "q": "Bolehkah saya besarkan gambar?",
+      "a": "Tidak, hanya kecilkan. Membesarkan akan mengaburkannya, jadi gambar kecil kekal saiznya."
+    },
+    "compress-video": {
+      "name": "Mampatkan Video",
+      "metaTitle": "Mampatkan Video: Percuma Dalam Talian",
+      "description": "Kecilkan video supaya boleh dihantar. Pilih resolusi lebih rendah untuk lebih jimat. Percuma, peribadi, tanpa daftar.",
+      "title": "Mampatkan Video",
+      "intro": "Kecilkan video supaya boleh dihantar. Pilih resolusi lebih rendah untuk lebih jimat.",
+      "q": "Bagaimana mendapatkan video yang cukup kecil untuk dihantar?",
+      "a": "Pilih 720p atau 480p dan \"Fail terkecil\". Anda juga boleh tetapkan mula dan tamat untuk menghantar bahagian penting sahaja."
+    },
+    "merge-pdf": {
+      "name": "Gabung PDF",
+      "metaTitle": "Gabung PDF: Percuma Dalam Talian",
+      "description": "Tambah PDF anda, susun, dan simpan sebagai satu fail. Percuma, peribadi, tanpa daftar.",
+      "title": "Gabung PDF",
+      "intro": "Tambah PDF anda, susun, dan simpan sebagai satu fail.",
+      "q": "Bolehkah saya ubah susunan fail?",
+      "a": "Ya. Guna anak panah di sebelah setiap fail sebelum menggabung."
+    },
+    "split-pdf": {
+      "name": "Pisah PDF",
+      "metaTitle": "Pisah PDF: Percuma Dalam Talian",
+      "description": "Simpan halaman yang anda perlukan sahaja, atau setiap halaman sebagai fail sendiri. Percuma, peribadi, tanpa daftar.",
+      "title": "Pisah PDF",
+      "intro": "Simpan halaman yang anda perlukan sahaja, atau setiap halaman sebagai fail sendiri.",
+      "q": "Bagaimana memilih halaman?",
+      "a": "Buka Pilihan dan taipkannya, contohnya 1-3, 5. Tandakan \"Satu fail setiap halaman\" untuk setiap halaman berasingan."
+    },
+    "compress-pdf": {
+      "name": "Mampatkan PDF",
+      "metaTitle": "Mampatkan PDF: Percuma Dalam Talian",
+      "description": "Mengecilkan gambar dalam PDF. Teks kekal tajam. Percuma, peribadi, tanpa daftar.",
+      "title": "Mampatkan PDF",
+      "intro": "Mengecilkan gambar dalam PDF. Teks kekal tajam.",
+      "q": "Kenapa PDF saya hampir tidak mengecil?",
+      "a": "Hanya gambar di dalamnya boleh dikecilkan. PDF yang mengandungi teks sahaja memang sudah kecil."
+    },
+    "rotate-pdf": {
+      "name": "Putar PDF",
+      "metaTitle": "Putar PDF: Percuma Dalam Talian",
+      "description": "Betulkan halaman yang senget, semuanya atau sebahagian sahaja. Percuma, peribadi, tanpa daftar.",
+      "title": "Putar PDF",
+      "intro": "Betulkan halaman yang senget, semuanya atau sebahagian sahaja.",
+      "q": "Bolehkah saya putar satu halaman sahaja?",
+      "a": "Ya. Taip nombornya di bawah Halaman dan biarkan yang lain."
+    },
+    "compress-jpg": {
+      "name": "Mampatkan JPG",
+      "metaTitle": "Mampatkan JPG: Percuma Dalam Talian",
+      "description": "Foto JPG lebih kecil untuk e-mel, borang dan laman web, dengan kualiti pilihan anda. Percuma, peribadi, tanpa daftar.",
+      "title": "Mampatkan JPG",
+      "intro": "Foto JPG lebih kecil untuk e-mel, borang dan laman web, dengan kualiti pilihan anda.",
+      "q": "Apakah kualiti terbaik untuk JPG?",
+      "a": "80 hingga 85% hampir sama dengan yang asal. Di bawah 60%, petak dan tepi kabur mula kelihatan."
+    },
+    "compress-png": {
+      "name": "Mampatkan PNG",
+      "metaTitle": "Mampatkan PNG: Percuma Dalam Talian",
+      "description": "Logo dan tangkapan skrin lebih kecil. Latar belakang lut sinar kekal. Percuma, peribadi, tanpa daftar.",
+      "title": "Mampatkan PNG",
+      "intro": "Logo dan tangkapan skrin lebih kecil. Latar belakang lut sinar kekal.",
+      "q": "Bagaimana PNG menjadi lebih kecil?",
+      "a": "Ia guna lebih sedikit warna. Logo dan tangkapan skrin kelihatan sama. Untuk foto, WebP atau JPG lebih jimat."
+    },
+    "compress-to-kb": {
+      "name": "Mampatkan imej ke KB",
+      "metaTitle": "Mampatkan Imej ke 100 KB, 50 KB, 20 KB",
+      "description": "Taip saiz terbesar yang diterima borang anda. Anda dapat kualiti terbaik yang muat. Percuma, peribadi, tanpa daftar.",
+      "title": "Mampatkan Imej ke 100 KB",
+      "intro": "Taip saiz terbesar yang diterima borang anda. Anda dapat kualiti terbaik yang muat.",
+      "q": "Bagaimana jika saya mahu 50 KB atau 20 KB?",
+      "a": "Buka Pilihan dan taip nombor di bawah \"Fail terbesar (KB)\". Jika kualiti sahaja tidak cukup, gambar juga dikecilkan sedikit."
+    },
+    "rotate-image": {
+      "name": "Putar Imej",
+      "metaTitle": "Putar Imej: Percuma Dalam Talian",
+      "description": "Betulkan foto yang senget, satu atau banyak sekali gus. Percuma, peribadi, tanpa daftar.",
+      "title": "Putar Imej",
+      "intro": "Betulkan foto yang senget, satu atau banyak sekali gus.",
+      "q": "Adakah kualiti foto berkurang?",
+      "a": "PNG kekal tepat. JPG, WebP dan AVIF disimpan semula pada kualiti tinggi, dan bezanya sukar dilihat."
+    },
+    "trim-video": {
+      "name": "Potong Video",
+      "metaTitle": "Potong Video: Percuma Dalam Talian",
+      "description": "Taip masa mula dan tamat dalam saat dan simpan bahagian yang anda mahu sahaja. Percuma, peribadi, tanpa daftar.",
+      "title": "Potong Video",
+      "intro": "Taip masa mula dan tamat dalam saat dan simpan bahagian yang anda mahu sahaja.",
+      "q": "Bagaimana membuang bahagian tengah video?",
+      "a": "Potong dua kali: sekali untuk bahagian pertama dan sekali untuk yang kedua. Setiap potongan menyimpan satu bahagian."
+    },
+    "mute-video": {
+      "name": "Senyapkan Video",
+      "metaTitle": "Senyapkan Video: Percuma Dalam Talian",
+      "description": "Buang bunyi daripada video sebelum anda berkongsi. Percuma, peribadi, tanpa daftar.",
+      "title": "Senyapkan Video",
+      "intro": "Buang bunyi daripada video sebelum anda berkongsi.",
+      "q": "Adakah gambar berubah?",
+      "a": "Bagi kebanyakan fail MP4 dan MOV, gambar disalin tepat, jadi hanya ambil beberapa saat."
+    },
+    "rotate-video": {
+      "name": "Putar Video",
+      "metaTitle": "Putar Video: Percuma Dalam Talian",
+      "description": "Betulkan video yang dirakam senget atau terbalik. Percuma, peribadi, tanpa daftar.",
+      "title": "Putar Video",
+      "intro": "Betulkan video yang dirakam senget atau terbalik.",
+      "q": "Ke arah mana ia berputar?",
+      "a": "Ikut arah jam. Pilih 90° untuk suku pusingan, 180° untuk terbalik dan 270° untuk suku pusingan ke kiri."
+    },
+    "trim-audio": {
+      "name": "Potong audio",
+      "metaTitle": "Pemotong MP3: Percuma Dalam Talian",
+      "description": "Potong lagu atau rakaman kepada bahagian yang anda perlukan. Percuma, peribadi, tanpa daftar.",
+      "title": "Pemotong MP3",
+      "intro": "Potong lagu atau rakaman kepada bahagian yang anda perlukan.",
+      "q": "Bagaimana membuat nada dering?",
+      "a": "Untuk iPhone, pilih format M4R. Untuk Android, potong MP3 dan pilihnya dalam tetapan bunyi."
+    },
+    "compress-audio": {
+      "name": "Mampatkan Audio",
+      "metaTitle": "Mampatkan Audio: Percuma Dalam Talian",
+      "description": "Rakaman dan lagu lebih kecil yang mudah dihantar. Percuma, peribadi, tanpa daftar.",
+      "title": "Mampatkan Audio",
+      "intro": "Rakaman dan lagu lebih kecil yang mudah dihantar.",
+      "q": "Sekecil mana rakaman boleh jadi?",
+      "a": "Pertuturan masih jelas dengan \"Fail terkecil\", kira-kira setengah megabait seminit. Guna \"Seimbang\" untuk muzik."
+    }
+  },
+  "facts": {
+    "jpg": "JPG ialah format foto yang dibuka pada setiap telefon, komputer dan laman web.",
+    "png": "PNG mengekalkan setiap butiran dan kawasan lut sinar, sesuai untuk logo dan tangkapan skrin.",
+    "webp": "WebP mengecilkan imej web, tetapi sesetengah aplikasi lama tidak dapat membukanya.",
+    "avif": "AVIF ialah format baharu dengan fail sangat kecil yang belum dapat dibuka oleh banyak aplikasi.",
+    "heic": "HEIC ialah cara iPhone menyimpan foto. Banyak aplikasi Windows dan Android tidak dapat membukanya.",
+    "gif": "GIF memainkan animasi pendek tanpa bunyi hampir di mana-mana.",
+    "svg": "SVG ialah lukisan daripada bentuk, tajam pada apa-apa saiz, tetapi banyak aplikasi tidak dapat membukanya.",
+    "tiff": "TIFF digunakan untuk imbasan dan cetakan, dan failnya sangat besar.",
+    "ico": "ICO ialah format ikon laman web dan Windows.",
+    "mp4": "MP4 dimainkan pada hampir setiap telefon, TV, komputer dan aplikasi sosial.",
+    "mov": "MOV ialah rakaman iPhone dan Mac, dan sesetengah peranti lain tidak dapat memainkannya.",
+    "mkv": "MKV biasa untuk filem, tetapi banyak TV, telefon dan penyunting tidak membukanya.",
+    "webm": "WebM ialah format video kecil untuk laman web.",
+    "avi": "AVI ialah format video Windows lama dengan fail besar.",
+    "mp3": "MP3 dimainkan pada setiap peranti dan failnya kecil.",
+    "wav": "WAV ialah bunyi tanpa mampatan untuk suntingan, jadi failnya besar.",
+    "m4a": "M4A ialah format bunyi iPhone dan Apple Music.",
+    "ogg": "OGG ialah format bunyi terbuka untuk permainan dan aplikasi sembang.",
+    "flac": "FLAC mengekalkan kualiti bunyi penuh dalam fail besar.",
+    "m4r": "M4R ialah format nada dering iPhone, paling lama 30 saat.",
+    "pdf": "PDF kelihatan sama pada setiap peranti dan mudah dicetak serta dikongsi.",
+    "docx": "Fail Word mudah diedit, tetapi boleh kelihatan berbeza pada peranti lain.",
+    "xlsx": "Fail Excel menyimpan jadual, formula dan carta.",
+    "pptx": "Fail PowerPoint menyimpan slaid pembentangan.",
+    "txt": "TXT ialah teks biasa tanpa pemformatan.",
+    "odt": "ODT ialah format dokumen LibreOffice dan OpenOffice.",
+    "csv": "CSV ialah jadual ringkas yang dibaca Excel, Google Sheets dan pangkalan data.",
+    "json": "JSON ialah format data yang ditukar antara aplikasi dan laman web.",
+    "xml": "XML ialah format data berstruktur yang digunakan banyak sistem lama.",
+    "yaml": "YAML ialah format tetapan yang mudah dibaca.",
+    "md": "Markdown ialah teks biasa dengan tanda ringkas untuk tajuk dan senarai.",
+    "html": "HTML ialah bahasa laman web.",
+    "jfif": "JFIF ialah foto JPG dengan nama lain. Windows kadangkala menyimpan gambar web begini.",
+    "bmp": "BMP ialah format gambar Windows lama tanpa mampatan, jadi failnya sangat besar.",
+    "wmv": "WMV ialah format video Windows lama yang tidak dapat dimainkan terus oleh telefon dan Mac.",
+    "flv": "FLV ialah format video Flash lama. Hampir tiada pemain menyokongnya kini.",
+    "3gp": "3GP ialah format video kecil berkualiti rendah daripada telefon lama.",
+    "mpg": "MPG ialah format video DVD dan kamera lama.",
+    "ts": "TS digunakan perakam TV dan kamkorder, dan banyak penyunting tidak dapat membukanya.",
+    "aac": "AAC ialah bunyi mampat mentah yang tidak dikenali sesetengah pemain.",
+    "opus": "OPUS ialah format bunyi kecil untuk mesej suara dalam aplikasi sembang.",
+    "wma": "WMA ialah format bunyi Windows lama yang sering tidak dapat dimainkan telefon.",
+    "amr": "AMR ialah format rakaman suara telefon lama.",
+    "aiff": "AIFF ialah bunyi tanpa mampatan daripada Mac, dengan fail besar.",
+    "doc": "DOC ialah format Word sebelum 2007. Program baharu mungkin memaparkannya berbeza.",
+    "xls": "XLS ialah format Excel sebelum 2007 dan memuatkan paling banyak 65,536 baris.",
+    "ppt": "PPT ialah format PowerPoint sebelum 2007.",
+    "rtf": "RTF ialah teks berformat ringkas yang dibuka hampir setiap pemproses kata.",
+    "ods": "ODS ialah format hamparan LibreOffice dan OpenOffice.",
+    "odp": "ODP ialah format pembentangan LibreOffice dan OpenOffice.",
+    "tsv": "TSV ialah jadual ringkas dengan tab antara lajur."
+  },
+  "footer": {
+    "about": "Tukar imej, video, audio, PDF dan fail Office secara peribadi dan percuma.",
+    "notice": "Tukar hanya fail milik anda atau yang anda dibenarkan guna.",
+    "legal": "Undang-undang dan bantuan",
+    "terms": "Terma perkhidmatan",
+    "privacy": "Dasar privasi",
+    "dmca": "DMCA",
+    "contact": "Hubungi kami"
+  },
+  "nav": {
+    "home": "Laman utama",
+    "language": "Bahasa",
+    "theme": "Tukar antara cerah dan gelap",
+    "skip": "Langkau ke kandungan",
+    "close": "Tutup"
+  },
+  "feedback": {
+    "button": "Maklum balas",
+    "title": "Hantar maklum balas",
+    "text": "Ada masalah atau idea? Beritahu kami.",
+    "problem": "Masalah",
+    "idea": "Idea",
+    "praise": "Saya suka",
+    "message": "Mesej anda",
+    "placeholder": "Apa yang berlaku, atau apa yang anda mahukan?",
+    "contact": "E-mel atau Telegram (pilihan)",
+    "contactHint": "Hanya jika anda mahukan balasan",
+    "send": "Hantar",
+    "sending": "Menghantar",
+    "sent": "Terima kasih!",
+    "sentText": "Mesej anda telah dihantar kepada pasukan kami.",
+    "empty": "Tulis mesej dahulu.",
+    "failed": "Mesej anda tidak dapat dihantar. Cuba lagi sebentar nanti."
+  },
+  "ad": "Iklan",
+  "glance": {
+    "title": "{from} atau {to}?",
+    "size": "Saiz fail",
+    "small": "Kecil",
+    "medium": "Sederhana",
+    "large": "Besar",
+    "opens": "Dibuka pada",
+    "most": "Hampir setiap peranti",
+    "some": "Sesetengah aplikasi sahaja",
+    "lossless": "Kualiti penuh",
+    "clear": "Kawasan lut sinar",
+    "editable": "Mudah diedit",
+    "yes": "Ya",
+    "no": "Tidak"
+  }
+}

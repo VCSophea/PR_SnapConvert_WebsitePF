@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "title": "Ücretsiz Dosya Dönüştürücü: Görsel, Video, PDF",
+    "description": "Görsel, video, müzik, PDF ve Office dosyalarını online ve ücretsiz dönüştür. Dosyaların çoğu cihazından hiç çıkmaz. Üyelik ve filigran yok."
+  },
+  "kinds": {
+    "image": "Görseller",
+    "video": "Video",
+    "audio": "Ses",
+    "pdf": "PDF",
+    "document": "Belgeler",
+    "data": "Veri"
+  },
+  "hero": {
+    "badge": "Ücretsiz ve gizli dosya dönüştürücü",
+    "title": "Her dosyayı dönüştür.",
+    "accent": "Çok basit.",
+    "intro": "Görsel, video, müzik, PDF ve Office dosyaları. Bırak, biçimi seç, tamam."
+  },
+  "trust": [
+    "Baştan gizli",
+    "Ücretsiz, üyelik yok",
+    "Filigransız"
+  ],
+  "drop": {
+    "title": "Dosyalarını buraya bırak",
+    "release": "Eklemek için bırak",
+    "text": "veya cihazından seç. Yapıştırabilirsin de.",
+    "choose": "Dosya seç",
+    "add": "Dosya ekle",
+    "local": "Dosyalar cihazında kalır. Hiçbir şey yüklenmez.",
+    "server": "Office dosyaları sunucumuzda dönüştürülür ve hemen ardından silinir.",
+    "limit": "Dosya başına en fazla {size}"
+  },
+  "queue": {
+    "title": "Dosyaların",
+    "to": "Şuna dönüştür",
+    "allTo": "Hepsini şuna dönüştür",
+    "convert": "Dönüştür",
+    "convertAll": "{count} dosyayı dönüştür",
+    "converting": "Dönüştürülüyor",
+    "cancel": "İptal",
+    "download": "İndir",
+    "downloadAll": "Hepsini indir (ZIP)",
+    "clear": "Tümünü temizle",
+    "remove": "Kaldır",
+    "options": "Seçenekler",
+    "applyAll": "Tüm dosyalara uygula",
+    "up": "Yukarı taşı",
+    "down": "Aşağı taşı",
+    "waiting": "Bekliyor",
+    "done": "Tamam",
+    "engine": "Dönüştürücü yükleniyor, yalnızca ilk seferde",
+    "smaller": "%{percent} daha küçük",
+    "same": "Zaten en küçük hâlinde",
+    "combined": "Hepsi tek dosyada",
+    "files": "{count} dosya",
+    "retry": "Tekrar dene",
+    "skipped": "Bu dosyalar burada kullanılamaz: {names}",
+    "ready": "Dosyaların hazır",
+    "edit": "Düzenle"
+  },
+  "targets": {
+    "compress": "Küçült",
+    "trim": "Kırp",
+    "mute": "Sesi kaldır",
+    "rotate": "Döndür",
+    "merge": "Tek PDF'te birleştir",
+    "split": "Sayfa çıkar"
+  },
+  "options": {
+    "quality": "Kalite",
+    "size": "En büyük boyut",
+    "width": "Genişlik",
+    "height": "Yükseklik",
+    "keep": "Orijinali koru",
+    "rotate": "Döndür",
+    "none": "Yok",
+    "grayscale": "Siyah beyaz",
+    "background": "Arka plan",
+    "combine": "Tüm resimleri tek PDF'e koy",
+    "page": "Sayfa boyutu",
+    "fit": "Resimle aynı",
+    "resolution": "Çözünürlük",
+    "level": "Kalite",
+    "high": "En iyi kalite",
+    "medium": "Dengeli",
+    "small": "En küçük dosya",
+    "mute": "Sesi kaldır",
+    "fps": "Saniyedeki kare",
+    "bitrate": "Ses kalitesi",
+    "start": "Başlangıç (saniye)",
+    "end": "Bitiş (saniye)",
+    "pages": "Sayfalar",
+    "pagesHint": "Tümü veya örn. 1-3, 5",
+    "separate": "Her sayfa ayrı dosya",
+    "dpi": "Netlik",
+    "maxKb": "En büyük dosya (KB)",
+    "keepAny": "Herhangi bir boyut"
+  },
+  "errors": {
+    "damaged": "Bu dosya bozuk veya adında yazan türde değil.",
+    "noAudio": "Bu videoda ses yok.",
+    "memory": "Bu dosya tarayıcın için çok büyük. Daha küçük bir boyut veya bilgisayar dene.",
+    "protected": "Bu dosyada şifre var. Önce onu kaldır.",
+    "timeout": "Bu çok uzun sürdü. Daha küçük bir dosya dene.",
+    "network": "Bağlanılamıyor. İnternetini kontrol edip tekrar dene.",
+    "tooLarge": "Bu dosya çok büyük.",
+    "busy": "Sunucu meşgul. Birazdan tekrar dene.",
+    "limited": "Çok fazla istek. Bir dakika bekleyip tekrar dene.",
+    "pages": "Sayfa numaralarını kontrol et, örn. 1-3, 5.",
+    "needTwo": "Birleştirmek için en az iki PDF ekle.",
+    "failed": "Bu dosya dönüştürülemedi. Seçenekleri kontrol edip tekrar dene.",
+    "times": "Başlangıç ve bitişi kontrol et. Başlangıç önce gelmeli ve dosyanın içinde olmalı."
+  },
+  "tools": {
+    "kicker": "Tüm araçlar",
+    "title": "Neyi dönüştürmek istiyorsun?",
+    "text": "Bir araç seç veya yukarıya dosya bırak.",
+    "popular": "Popüler",
+    "more": "Diğer dönüştürücüler",
+    "name": "{from} - {to}",
+    "search": "Ara, örn. HEIC - JPG veya kırp",
+    "none": "Sonuç yok. Dosyanı yukarıya bırak, neye dönüşebileceğini gör.",
+    "all": "{count} aracın hepsini gör",
+    "edit": "Düzenle ve küçült",
+    "convert": "Dönüştür",
+    "related": "Benzer dönüştürücüler"
+  },
+  "how": {
+    "kicker": "Üç adım",
+    "title": "Nasıl çalışır?",
+    "pair": "{from} nasıl {to} yapılır?",
+    "steps": [
+      {
+        "title": "Dosyalarını ekle",
+        "text": "Bırak, yapıştır veya seç. Aynı anda birkaç tane olabilir."
+      },
+      {
+        "title": "Sonucu seç",
+        "text": "Bir biçim seç. Kalite veya boyutu Seçenekler altında ayarla."
+      },
+      {
+        "title": "İndir",
+        "text": "Dönüştür düğmesine bas, sonra kaydet. Birden çok dosya tek ZIP olur."
+      }
+    ],
+    "tool": "Üç adımda: {name}"
+  },
+  "features": {
+    "kicker": "Neden SnapConvert",
+    "title": "Hızlı ve gizli",
+    "items": [
+      {
+        "title": "Dosyaların sende kalır",
+        "text": "İşi tarayıcın yapar. Görsel, video, ses, PDF ve veriler bize asla gönderilmez."
+      },
+      {
+        "title": "Aynı anda çok dosya",
+        "text": "Bütün bir klasörü ekle, tek ZIP al."
+      },
+      {
+        "title": "Kontrol sende",
+        "text": "Kalite, boyut, ses, başlangıç ve bitiş: sen karar verirsin."
+      },
+      {
+        "title": "Her yerde çalışır",
+        "text": "iPhone, Android, Mac, Windows veya Linux. Kurulum yok."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Bilmekte fayda var",
+    "title": "Sık sorulan sorular",
+    "items": [
+      {
+        "q": "SnapConvert ücretsiz mi?",
+        "a": "Evet. Hesap yok, filigran yok, günlük sınır yok. Siteyi reklamlar karşılıyor."
+      },
+      {
+        "q": "Dosyalarım yükleniyor mu?",
+        "a": "Görsel, video, ses, PDF araçları ve veri dosyaları tarayıcında dönüştürülür ve cihazından çıkmaz. Yalnızca Word'den PDF'e veya PDF'ten Word'e gibi Office dönüşümleri sunucumuzu kullanır. Bu dosyalar hemen ardından silinir."
+      },
+      {
+        "q": "Dosya ne kadar büyük olabilir?",
+        "a": "Video için 1 GB, ses için 500 MB, PDF için 200 MB, görsel için 100 MB, Office dosyaları için 25 MB. Çok büyük videolar için yeterli belleği olan bir cihaz da gerekir."
+      },
+      {
+        "q": "İlk video neden daha yavaş?",
+        "a": "Tarayıcın önce yaklaşık 10 MB'lık video dönüştürücüyü yükler. Sonra hazırdır. Uzun videolar zaman alır, çünkü işi kendi cihazın yapar."
+      },
+      {
+        "q": "Telefonda çalışır mı?",
+        "a": "Evet. Fotoğraf veya dosya uygulamandan seç, sonucu aynı şekilde kaydet. Uzun videolarda bilgisayar daha hızlıdır."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "{from} - {to} Dönüştürücü: Ücretsiz Online",
+    "description": "{from} dosyalarını online ve ücretsiz {to} yap. Aynı anda birkaç dosya, üyelik ve filigran yok. {about}",
+    "accent": "Ücretsiz online dönüştürücü",
+    "intro": "{from} dosyalarını saniyeler içinde {to} yap. Aynı anda birkaç dosya, üyelik yok.",
+    "about": "{from} ve {to} nedir?",
+    "howQ": "{from} dosyasını nasıl {to} yaparım?",
+    "howA": "{from} dosyanı yukarıya ekle, {to} seç ve Dönüştür düğmesine bas. Sonra indir.",
+    "whereQ": "{from} dosyam yükleniyor mu?",
+    "whereLocal": "Hayır. Kendi tarayıcın dönüştürür, dosya cihazından hiç çıkmaz.",
+    "whereServer": "Evet. Bunun için sunucumuz gerekiyor. Dosyan hemen ardından silinir ve kimse ona bakmaz.",
+    "manyQ": "Birden çok {from} dosyasını aynı anda dönüştürebilir miyim?",
+    "manyA": "Evet, istediğin kadar. Tek tek veya ZIP olarak kaydet."
+  },
+  "pages": {
+    "image": {
+      "name": "Görsel Dönüştürücü",
+      "metaTitle": "Görsel Dönüştürücü: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Fotoğraf ve resimleri her biçime dönüştür veya küçült. Her şey cihazında olur. Ücretsiz, gizli, üyelik yok.",
+      "title": "Görsel Dönüştürücü",
+      "intro": "Fotoğraf ve resimleri her biçime dönüştür veya küçült. Her şey cihazında olur.",
+      "q": "Hangi görsel biçimini seçmeliyim?",
+      "a": "Her yerde açılması gereken fotoğraflar için JPG, logo ve ekran görüntüleri için PNG, web sitesinde en küçük dosya için WebP veya AVIF."
+    },
+    "video": {
+      "name": "Video Dönüştürücü",
+      "metaTitle": "Video Dönüştürücü: MP4, MOV, WebM, MKV, GIF",
+      "description": "Her yerde oynayan videolar yap. Kırp, çözünürlüğü değiştir veya GIF'e çevir. Ücretsiz, gizli, üyelik yok.",
+      "title": "Video Dönüştürücü",
+      "intro": "Her yerde oynayan videolar yap. Kırp, çözünürlüğü değiştir veya GIF'e çevir.",
+      "q": "Hangi video biçimi her yerde çalışır?",
+      "a": "MP4. Telefon, TV, bilgisayar ve sosyal uygulamalarda oynar; emin değilsen bunu seç."
+    },
+    "audio": {
+      "name": "Ses Dönüştürücü",
+      "metaTitle": "Ses Dönüştürücü: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Şarkı, sesli mesaj ve kayıtları dönüştür veya bir videonun sesini kaydet. Ücretsiz, gizli, üyelik yok.",
+      "title": "Ses Dönüştürücü",
+      "intro": "Şarkı, sesli mesaj ve kayıtları dönüştür veya bir videonun sesini kaydet.",
+      "q": "MP3'ü WAV yapmak sesi iyileştirir mi?",
+      "a": "Hayır. MP3'ün attığı ayrıntı geri gelmez. WAV'ı yalnızca bir program isterse seç."
+    },
+    "pdf": {
+      "name": "PDF Araçları",
+      "metaTitle": "PDF Araçları: Ücretsiz Online",
+      "description": "PDF birleştir, böl, küçült, döndür veya dönüştür. Filigran eklenmez. Ücretsiz, gizli, üyelik yok.",
+      "title": "PDF Araçları",
+      "intro": "PDF birleştir, böl, küçült, döndür veya dönüştür. Filigran eklenmez.",
+      "q": "Hesap veya program gerekir mi?",
+      "a": "Hayır. Hepsi tarayıcında çalışır. Yalnızca PDF'ten Word'e sunucumuzu kullanır ve dosya hemen silinir."
+    },
+    "document": {
+      "name": "Belge Dönüştürücü",
+      "metaTitle": "Belge Dönüştürücü: Word, Excel, PowerPoint, PDF",
+      "description": "Word, Excel ve PowerPoint dosyalarını PDF'e veya başka bir Office biçimine çevir. Ücretsiz, gizli, üyelik yok.",
+      "title": "Belge Dönüştürücü",
+      "intro": "Word, Excel ve PowerPoint dosyalarını PDF'e veya başka bir Office biçimine çevir.",
+      "q": "Belgem aynı görünür mü?",
+      "a": "Çoğunlukla evet. Alışılmadık yazı tipleri benzerleriyle değiştirilir, bu yüzden göndermeden önce sonuca bak."
+    },
+    "data": {
+      "name": "Veri Dönüştürücü",
+      "metaTitle": "Veri Dönüştürücü: CSV, JSON, XML, YAML",
+      "description": "Tablo ve ayarları CSV, JSON, XML ve YAML arasında taşı. Verilerin cihazında kalır. Ücretsiz, gizli, üyelik yok.",
+      "title": "Veri Dönüştürücü",
+      "intro": "Tablo ve ayarları CSV, JSON, XML ve YAML arasında taşı. Verilerin cihazında kalır.",
+      "q": "İç içe JSON, CSV'de ne olur?",
+      "a": "Tabloda düzey yoktur; iç içe değerler birleşik adlı sütunlara dönüşür veya metin olarak kalır."
+    },
+    "compress-image": {
+      "name": "Görsel Sıkıştırma",
+      "metaTitle": "Görsel Sıkıştırma: Ücretsiz Online",
+      "description": "E-posta, form ve web siteleri için fotoğrafları küçült. Ne kadar olacağını sen seç. Ücretsiz, gizli, üyelik yok.",
+      "title": "Görsel Sıkıştırma",
+      "intro": "E-posta, form ve web siteleri için fotoğrafları küçült. Ne kadar olacağını sen seç.",
+      "q": "Resmim ne kadar küçülür?",
+      "a": "Fotoğraflar %80 kalitede genelde yarıya veya daha aza iner, fark zor görülür. Birkaç ayar deneyebilirsin."
+    },
+    "resize-image": {
+      "name": "Görsel Boyutlandırma",
+      "metaTitle": "Görsel Boyutlandırma: Ücretsiz Online",
+      "description": "En büyük genişliği veya yüksekliği piksel olarak ayarla. Resmin oranı değişmez. Ücretsiz, gizli, üyelik yok.",
+      "title": "Görsel Boyutlandırma",
+      "intro": "En büyük genişliği veya yüksekliği piksel olarak ayarla. Resmin oranı değişmez.",
+      "q": "Resmi büyütebilir miyim?",
+      "a": "Hayır, yalnızca küçültebilirsin. Büyütmek bulanıklaştırır, bu yüzden küçük resimler aynı kalır."
+    },
+    "compress-video": {
+      "name": "Video Sıkıştırma",
+      "metaTitle": "Video Sıkıştırma: Ücretsiz Online",
+      "description": "Videoyu gönderilebilecek kadar küçült. Daha düşük çözünürlük daha çok yer kazandırır. Ücretsiz, gizli, üyelik yok.",
+      "title": "Video Sıkıştırma",
+      "intro": "Videoyu gönderilebilecek kadar küçült. Daha düşük çözünürlük daha çok yer kazandırır.",
+      "q": "Videoyu gönderilecek kadar nasıl küçültürüm?",
+      "a": "720p veya 480p ile \"En küçük dosya\" seç. Başlangıç ve bitiş ayarlayıp yalnızca önemli kısmı da gönderebilirsin."
+    },
+    "merge-pdf": {
+      "name": "PDF Birleştirme",
+      "metaTitle": "PDF Birleştirme: Ücretsiz Online",
+      "description": "PDF'lerini ekle, sırala ve tek dosya olarak kaydet. Ücretsiz, gizli, üyelik yok.",
+      "title": "PDF Birleştirme",
+      "intro": "PDF'lerini ekle, sırala ve tek dosya olarak kaydet.",
+      "q": "Dosyaların sırasını değiştirebilir miyim?",
+      "a": "Evet. Birleştirmeden önce dosyaların yanındaki okları kullan."
+    },
+    "split-pdf": {
+      "name": "PDF Bölme",
+      "metaTitle": "PDF Bölme: Ücretsiz Online",
+      "description": "Yalnızca gereken sayfaları tut veya her sayfayı ayrı dosya olarak kaydet. Ücretsiz, gizli, üyelik yok.",
+      "title": "PDF Bölme",
+      "intro": "Yalnızca gereken sayfaları tut veya her sayfayı ayrı dosya olarak kaydet.",
+      "q": "Sayfaları nasıl seçerim?",
+      "a": "Seçenekler bölümünü aç ve yaz, örneğin 1-3, 5. Her sayfayı ayrı almak için \"Her sayfa ayrı dosya\" kutusunu işaretle."
+    },
+    "compress-pdf": {
+      "name": "PDF Sıkıştırma",
+      "metaTitle": "PDF Sıkıştırma: Ücretsiz Online",
+      "description": "PDF içindeki resimleri küçültür. Metin net kalır. Ücretsiz, gizli, üyelik yok.",
+      "title": "PDF Sıkıştırma",
+      "intro": "PDF içindeki resimleri küçültür. Metin net kalır.",
+      "q": "PDF'im neden pek küçülmedi?",
+      "a": "Yalnızca içindeki resimler küçülebilir. Sadece metin olan PDF zaten küçüktür."
+    },
+    "rotate-pdf": {
+      "name": "PDF Döndürme",
+      "metaTitle": "PDF Döndürme: Ücretsiz Online",
+      "description": "Yan duran sayfaları düzelt; hepsini veya yalnızca bazılarını. Ücretsiz, gizli, üyelik yok.",
+      "title": "PDF Döndürme",
+      "intro": "Yan duran sayfaları düzelt; hepsini veya yalnızca bazılarını.",
+      "q": "Tek bir sayfayı döndürebilir miyim?",
+      "a": "Evet. Numarasını Sayfalar alanına yaz, diğerlerini olduğu gibi bırak."
+    },
+    "compress-jpg": {
+      "name": "JPG Sıkıştırma",
+      "metaTitle": "JPG Sıkıştırma: Ücretsiz Online",
+      "description": "E-posta, form ve siteler için, seçtiğin kalitede daha küçük JPG fotoğraflar. Ücretsiz, gizli, üyelik yok.",
+      "title": "JPG Sıkıştırma",
+      "intro": "E-posta, form ve siteler için, seçtiğin kalitede daha küçük JPG fotoğraflar.",
+      "q": "JPG için en iyi kalite nedir?",
+      "a": "%80-85 neredeyse orijinal gibi görünür. %60'ın altında kareler ve bulanık kenarlar başlar."
+    },
+    "compress-png": {
+      "name": "PNG Sıkıştırma",
+      "metaTitle": "PNG Sıkıştırma: Ücretsiz Online",
+      "description": "Daha küçük logolar ve ekran görüntüleri. Saydam arka plan kalır. Ücretsiz, gizli, üyelik yok.",
+      "title": "PNG Sıkıştırma",
+      "intro": "Daha küçük logolar ve ekran görüntüleri. Saydam arka plan kalır.",
+      "q": "PNG nasıl küçülür?",
+      "a": "Daha az renk kullanır. Logo ve ekran görüntüleri aynı görünür. Fotoğrafta WebP veya JPG çok daha fazla kazandırır."
+    },
+    "compress-to-kb": {
+      "name": "Fotoğrafı KB'ye küçült",
+      "metaTitle": "Fotoğrafı 100 KB'ye Küçült, 50 KB, 20 KB",
+      "description": "Formunun kabul ettiği en büyük boyutu yaz. Sığan en iyi kaliteyi alırsın. Ücretsiz, gizli, üyelik yok.",
+      "title": "Fotoğrafı 100 KB'ye Küçült",
+      "intro": "Formunun kabul ettiği en büyük boyutu yaz. Sığan en iyi kaliteyi alırsın.",
+      "q": "50 KB veya 20 KB için ne yapmalıyım?",
+      "a": "Seçenekler bölümünü aç ve sayıyı \"En büyük dosya (KB)\" alanına yaz. Kalite yetmezse resim de biraz küçülür."
+    },
+    "rotate-image": {
+      "name": "Görsel Döndürme",
+      "metaTitle": "Görsel Döndürme: Ücretsiz Online",
+      "description": "Yan duran fotoğrafları düzelt; tek tek veya topluca. Ücretsiz, gizli, üyelik yok.",
+      "title": "Görsel Döndürme",
+      "intro": "Yan duran fotoğrafları düzelt; tek tek veya topluca.",
+      "q": "Fotoğrafın kalitesi düşer mi?",
+      "a": "PNG birebir kalır. JPG, WebP ve AVIF yüksek kalitede yeniden kaydedilir, fark zor görülür."
+    },
+    "trim-video": {
+      "name": "Video Kırpma",
+      "metaTitle": "Video Kırpma: Ücretsiz Online",
+      "description": "Başlangıç ve bitişi saniye olarak yaz, yalnızca istediğin kısmı tut. Ücretsiz, gizli, üyelik yok.",
+      "title": "Video Kırpma",
+      "intro": "Başlangıç ve bitişi saniye olarak yaz, yalnızca istediğin kısmı tut.",
+      "q": "Videonun ortasını nasıl çıkarırım?",
+      "a": "İki kez kırp: biri ilk kısım, biri ikinci kısım için. Her kırpma bir parça tutar."
+    },
+    "mute-video": {
+      "name": "Videodan Ses Kaldırma",
+      "metaTitle": "Videodan Ses Kaldırma: Ücretsiz Online",
+      "description": "Paylaşmadan önce videonun sesini kaldır. Ücretsiz, gizli, üyelik yok.",
+      "title": "Videodan Ses Kaldırma",
+      "intro": "Paylaşmadan önce videonun sesini kaldır.",
+      "q": "Görüntü değişir mi?",
+      "a": "Çoğu MP4 ve MOV dosyasında görüntü birebir kopyalanır, bu yüzden birkaç saniye sürer."
+    },
+    "rotate-video": {
+      "name": "Video Döndürme",
+      "metaTitle": "Video Döndürme: Ücretsiz Online",
+      "description": "Yan veya ters çekilmiş videoları düzelt. Ücretsiz, gizli, üyelik yok.",
+      "title": "Video Döndürme",
+      "intro": "Yan veya ters çekilmiş videoları düzelt.",
+      "q": "Hangi yöne döner?",
+      "a": "Saat yönünde. Çeyrek tur için 90°, ters için 180°, sola çeyrek tur için 270° seç."
+    },
+    "trim-audio": {
+      "name": "Ses kırpma",
+      "metaTitle": "MP3 Kesme: Ücretsiz Online",
+      "description": "Bir şarkıyı veya kaydı ihtiyacın olan kısma kadar kes. Ücretsiz, gizli, üyelik yok.",
+      "title": "MP3 Kesme",
+      "intro": "Bir şarkıyı veya kaydı ihtiyacın olan kısma kadar kes.",
+      "q": "Zil sesi nasıl yaparım?",
+      "a": "iPhone için M4R biçimini seç. Android için bir MP3 kırp ve ses ayarlarından seç."
+    },
+    "compress-audio": {
+      "name": "Ses Sıkıştırma",
+      "metaTitle": "Ses Sıkıştırma: Ücretsiz Online",
+      "description": "Göndermesi daha kolay, küçük kayıtlar ve şarkılar. Ücretsiz, gizli, üyelik yok.",
+      "title": "Ses Sıkıştırma",
+      "intro": "Göndermesi daha kolay, küçük kayıtlar ve şarkılar.",
+      "q": "Bir kayıt ne kadar küçülebilir?",
+      "a": "Konuşma \"En küçük dosya\" ile hâlâ nettir, dakikada yaklaşık yarım megabayt. Müzik için \"Dengeli\" kullan."
+    }
+  },
+  "facts": {
+    "jpg": "JPG her telefon, bilgisayar ve sitede açılan fotoğraf biçimidir.",
+    "png": "PNG her ayrıntıyı ve saydam alanları korur; logo ve ekran görüntülerine uygundur.",
+    "webp": "WebP web görsellerini küçültür, ancak bazı eski uygulamalar açamaz.",
+    "avif": "AVIF çok küçük dosyalı yeni bir biçimdir; birçok uygulama henüz açamaz.",
+    "heic": "HEIC, iPhone'un fotoğraf biçimidir. Birçok Windows ve Android uygulaması açamaz.",
+    "gif": "GIF kısa, sessiz animasyonları neredeyse her yerde oynatır.",
+    "svg": "SVG şekillerden oluşan, her boyutta net bir çizimdir; birçok uygulama açamaz.",
+    "tiff": "TIFF tarama ve baskıda kullanılır, dosyaları çok büyüktür.",
+    "ico": "ICO, site ve Windows simgelerinin biçimidir.",
+    "mp4": "MP4 neredeyse her telefon, TV, bilgisayar ve sosyal uygulamada oynar.",
+    "mov": "MOV, iPhone ve Mac'in kayıt biçimidir; bazı cihazlar oynatamaz.",
+    "mkv": "MKV filmlerde yaygındır, ancak birçok TV, telefon ve düzenleyici açamaz.",
+    "webm": "WebM web siteleri için küçük bir video biçimidir.",
+    "avi": "AVI büyük dosyalı eski bir Windows video biçimidir.",
+    "mp3": "MP3 her cihazda çalar ve dosyaları küçüktür.",
+    "wav": "WAV düzenleme için sıkıştırılmamış sestir, bu yüzden dosyaları büyüktür.",
+    "m4a": "M4A, iPhone ve Apple Music'in ses biçimidir.",
+    "ogg": "OGG oyun ve sohbet uygulamalarının kullandığı açık bir ses biçimidir.",
+    "flac": "FLAC tam ses kalitesini büyük bir dosyada korur.",
+    "m4r": "M4R, en fazla 30 saniyelik iPhone zil sesi biçimidir.",
+    "pdf": "PDF her cihazda aynı görünür; yazdırması ve paylaşması kolaydır.",
+    "docx": "Word dosyaları kolay düzenlenir, ancak başka cihazda farklı görünebilir.",
+    "xlsx": "Excel dosyaları tablo, formül ve grafik içerir.",
+    "pptx": "PowerPoint dosyaları sunum slaytları içerir.",
+    "txt": "TXT biçimlendirmesi olmayan düz metindir.",
+    "odt": "ODT, LibreOffice ve OpenOffice belge biçimidir.",
+    "csv": "CSV; Excel, Google Sheets ve veritabanlarının okuduğu basit bir tablodur.",
+    "json": "JSON uygulama ve sitelerin alışveriş yaptığı veri biçimidir.",
+    "xml": "XML birçok eski sistemin kullandığı yapılandırılmış veri biçimidir.",
+    "yaml": "YAML ayarlar için okunması kolay bir biçimdir.",
+    "md": "Markdown, başlık ve listeler için basit işaretler içeren düz metindir.",
+    "html": "HTML web sayfalarının dilidir.",
+    "jfif": "JFIF başka adlı bir JPG fotoğraftır. Windows bazen web resimlerini böyle kaydeder.",
+    "bmp": "BMP sıkıştırmasız eski bir Windows resim biçimidir, dosyaları çok büyüktür.",
+    "wmv": "WMV, telefon ve Mac'lerin kendiliğinden oynatamadığı eski bir Windows video biçimidir.",
+    "flv": "FLV eski Flash video biçimidir. Bugün neredeyse hiçbir oynatıcı desteklemez.",
+    "3gp": "3GP eski cep telefonlarının küçük, düşük kaliteli video biçimidir.",
+    "mpg": "MPG, DVD ve eski kameraların video biçimidir.",
+    "ts": "TS'yi TV kaydediciler ve kameralar kullanır; birçok düzenleyici açamaz.",
+    "aac": "AAC bazı oynatıcıların tanımadığı ham sıkıştırılmış sestir.",
+    "opus": "OPUS sohbet uygulamalarındaki sesli mesajların küçük ses biçimidir.",
+    "wma": "WMA telefonların çoğu zaman çalamadığı eski bir Windows ses biçimidir.",
+    "amr": "AMR eski telefonların ses kaydı biçimidir.",
+    "aiff": "AIFF Mac'lerin büyük dosyalı, sıkıştırılmamış ses biçimidir.",
+    "doc": "DOC, 2007 öncesi Word biçimidir. Yeni programlar farklı gösterebilir.",
+    "xls": "XLS, 2007 öncesi Excel biçimidir ve en fazla 65.536 satır tutar.",
+    "ppt": "PPT, 2007 öncesi PowerPoint biçimidir.",
+    "rtf": "RTF neredeyse her kelime işlemcinin açtığı basit biçimli metindir.",
+    "ods": "ODS, LibreOffice ve OpenOffice hesap tablosu biçimidir.",
+    "odp": "ODP, LibreOffice ve OpenOffice sunum biçimidir.",
+    "tsv": "TSV sütunları sekmeyle ayrılmış basit bir tablodur."
+  },
+  "footer": {
+    "about": "Görsel, video, ses, PDF ve Office dosyalarını gizli ve ücretsiz dönüştür.",
+    "notice": "Yalnızca sana ait veya kullanma iznin olan dosyaları dönüştür.",
+    "legal": "Yasal bilgiler ve yardım",
+    "terms": "Hizmet şartları",
+    "privacy": "Gizlilik politikası",
+    "dmca": "DMCA",
+    "contact": "İletişim"
+  },
+  "nav": {
+    "home": "Ana sayfa",
+    "language": "Dil",
+    "theme": "Açık ve koyu tema arasında geç",
+    "skip": "İçeriğe geç",
+    "close": "Kapat"
+  },
+  "feedback": {
+    "button": "Geri bildirim",
+    "title": "Bize geri bildirim gönder",
+    "text": "Bir sorun mu var, yoksa bir fikrin mi? Bize yaz.",
+    "problem": "Sorun",
+    "idea": "Fikir",
+    "praise": "Beğendim",
+    "message": "Mesajın",
+    "placeholder": "Ne oldu ya da ne istersin?",
+    "contact": "E-posta veya Telegram (isteğe bağlı)",
+    "contactHint": "Yalnızca yanıt istiyorsan",
+    "send": "Gönder",
+    "sending": "Gönderiliyor",
+    "sent": "Teşekkürler!",
+    "sentText": "Mesajın ekibimize gönderildi.",
+    "empty": "Önce bir mesaj yaz.",
+    "failed": "Mesajın gönderilemedi. Birazdan tekrar dene."
+  },
+  "ad": "Reklam",
+  "glance": {
+    "title": "{from} mi, {to} mi?",
+    "size": "Dosya boyutu",
+    "small": "Küçük",
+    "medium": "Orta",
+    "large": "Büyük",
+    "opens": "Açıldığı yer",
+    "most": "Neredeyse her cihaz",
+    "some": "Yalnızca bazı uygulamalar",
+    "lossless": "Tam kaliteyi korur",
+    "clear": "Saydam alanlar",
+    "editable": "Düzenlemesi kolay",
+    "yes": "Evet",
+    "no": "Hayır"
+  }
+}

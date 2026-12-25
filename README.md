@@ -1,6 +1,6 @@
 # SnapConvert
 
-Convert images, video, audio, PDF, Office and data files. In 12 languages. Next.js frontend, FastAPI + LibreOffice
+Convert images, video, audio, PDF, Office and data files. In 25 languages. Next.js frontend, FastAPI + LibreOffice
 backend, Redis for limits and usage totals.
 
 **Where files go:** images, video, audio, PDF tools and data are converted in the visitor's own browser and never

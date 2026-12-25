@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "title": "Darmowy konwerter plików: obrazy, wideo, PDF",
+    "description": "Konwertuj obrazy, filmy, muzykę, PDF i pliki Office online za darmo. Większość plików nigdy nie opuszcza Twojego urządzenia. Bez rejestracji."
+  },
+  "kinds": {
+    "image": "Obrazy",
+    "video": "Film",
+    "audio": "Dźwięk",
+    "pdf": "PDF",
+    "document": "Dokumenty",
+    "data": "Dane"
+  },
+  "hero": {
+    "badge": "Darmowy i prywatny konwerter plików",
+    "title": "Konwertuj każdy plik.",
+    "accent": "Po prostu łatwo.",
+    "intro": "Obrazy, wideo, muzyka, PDF i pliki Office. Upuść je, wybierz format, gotowe."
+  },
+  "trust": [
+    "Prywatność od początku",
+    "Za darmo, bez rejestracji",
+    "Bez znaku wodnego"
+  ],
+  "drop": {
+    "title": "Upuść pliki tutaj",
+    "release": "Puść, aby dodać",
+    "text": "lub wybierz je z urządzenia. Możesz też wkleić.",
+    "choose": "Wybierz pliki",
+    "add": "Dodaj pliki",
+    "local": "Pliki zostają na Twoim urządzeniu. Nic nie jest wysyłane.",
+    "server": "Pliki Office konwertujemy na naszym serwerze i od razu potem usuwamy.",
+    "limit": "Do {size} na plik"
+  },
+  "queue": {
+    "title": "Twoje pliki",
+    "to": "Konwertuj na",
+    "allTo": "Konwertuj wszystko na",
+    "convert": "Konwertuj",
+    "convertAll": "Konwertuj pliki ({count})",
+    "converting": "Konwertowanie",
+    "cancel": "Anuluj",
+    "download": "Pobierz",
+    "downloadAll": "Pobierz wszystko (ZIP)",
+    "clear": "Wyczyść wszystko",
+    "remove": "Usuń",
+    "options": "Opcje",
+    "applyAll": "Użyj dla wszystkich plików",
+    "up": "Przesuń w górę",
+    "down": "Przesuń w dół",
+    "waiting": "Czeka",
+    "done": "Gotowe",
+    "engine": "Ładowanie konwertera, tylko za pierwszym razem",
+    "smaller": "Mniejszy o {percent}%",
+    "same": "Mniejszy już nie będzie",
+    "combined": "Wszystko w jednym pliku",
+    "files": "Pliki: {count}",
+    "retry": "Spróbuj ponownie",
+    "skipped": "Tych plików nie można tu użyć: {names}",
+    "ready": "Twoje pliki są gotowe",
+    "edit": "Edytuj"
+  },
+  "targets": {
+    "compress": "Zmniejsz",
+    "trim": "Przytnij",
+    "mute": "Usuń dźwięk",
+    "rotate": "Obróć",
+    "merge": "Połącz w jeden PDF",
+    "split": "Wyjmij strony"
+  },
+  "options": {
+    "quality": "Jakość",
+    "size": "Największy rozmiar",
+    "width": "Szerokość",
+    "height": "Wysokość",
+    "keep": "Zachowaj oryginał",
+    "rotate": "Obróć",
+    "none": "Brak",
+    "grayscale": "Czarno-białe",
+    "background": "Tło",
+    "combine": "Wszystkie obrazy w jednym PDF",
+    "page": "Rozmiar strony",
+    "fit": "Taki jak obraz",
+    "resolution": "Rozdzielczość",
+    "level": "Jakość",
+    "high": "Najlepsza jakość",
+    "medium": "Zrównoważona",
+    "small": "Najmniejszy plik",
+    "mute": "Usuń dźwięk",
+    "fps": "Klatki na sekundę",
+    "bitrate": "Jakość dźwięku",
+    "start": "Początek (sekundy)",
+    "end": "Koniec (sekundy)",
+    "pages": "Strony",
+    "pagesHint": "Wszystkie lub np. 1-3, 5",
+    "separate": "Każda strona osobno",
+    "dpi": "Ostrość",
+    "maxKb": "Największy plik (KB)",
+    "keepAny": "Dowolny rozmiar"
+  },
+  "errors": {
+    "damaged": "Plik jest uszkodzony albo ma inny typ, niż wskazuje nazwa.",
+    "noAudio": "Ten film nie ma dźwięku.",
+    "memory": "Plik jest za duży dla przeglądarki. Spróbuj mniejszego rozmiaru lub użyj komputera.",
+    "protected": "Plik ma hasło. Najpierw je usuń.",
+    "timeout": "Trwało to zbyt długo. Spróbuj z mniejszym plikiem.",
+    "network": "Brak połączenia. Sprawdź internet i spróbuj ponownie.",
+    "tooLarge": "Ten plik jest za duży.",
+    "busy": "Serwer jest zajęty. Spróbuj ponownie za chwilę.",
+    "limited": "Zbyt wiele zapytań. Odczekaj minutę i spróbuj ponownie.",
+    "pages": "Sprawdź numery stron, np. 1-3, 5.",
+    "needTwo": "Dodaj co najmniej dwa pliki PDF.",
+    "failed": "Nie udało się przekonwertować pliku. Sprawdź opcje i spróbuj ponownie.",
+    "times": "Sprawdź początek i koniec. Początek musi być pierwszy i mieścić się w pliku."
+  },
+  "tools": {
+    "kicker": "Wszystkie narzędzia",
+    "title": "Co chcesz przekonwertować?",
+    "text": "Wybierz narzędzie albo upuść plik powyżej.",
+    "popular": "Popularne",
+    "more": "Więcej konwerterów",
+    "name": "{from} na {to}",
+    "search": "Szukaj, np. HEIC na JPG lub przytnij",
+    "none": "Brak wyników. Upuść plik powyżej, aby zobaczyć, na co można go zamienić.",
+    "all": "Zobacz wszystkie ({count})",
+    "edit": "Edycja i zmniejszanie",
+    "convert": "Konwertuj",
+    "related": "Podobne konwertery"
+  },
+  "how": {
+    "kicker": "Trzy kroki",
+    "title": "Jak to działa",
+    "pair": "Jak zamienić {from} na {to}",
+    "steps": [
+      {
+        "title": "Dodaj pliki",
+        "text": "Upuść, wklej lub wybierz. Może być kilka naraz."
+      },
+      {
+        "title": "Wybierz wynik",
+        "text": "Wybierz format. Jakość i rozmiar ustawisz w sekcji Opcje."
+      },
+      {
+        "title": "Pobierz",
+        "text": "Kliknij Konwertuj i zapisz. Wiele plików dostaniesz w jednym ZIP."
+      }
+    ],
+    "tool": "{name} w trzech krokach"
+  },
+  "features": {
+    "kicker": "Dlaczego SnapConvert",
+    "title": "Szybko i prywatnie",
+    "items": [
+      {
+        "title": "Twoje pliki pozostają Twoje",
+        "text": "Pracę wykonuje Twoja przeglądarka. Obrazy, wideo, dźwięk, PDF i dane nigdy do nas nie trafiają."
+      },
+      {
+        "title": "Wiele plików naraz",
+        "text": "Dodaj cały folder i odbierz jeden ZIP."
+      },
+      {
+        "title": "Pełna kontrola",
+        "text": "Jakość, rozmiar, dźwięk, początek i koniec: Ty decydujesz."
+      },
+      {
+        "title": "Działa wszędzie",
+        "text": "iPhone, Android, Mac, Windows lub Linux. Nic nie instalujesz."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Warto wiedzieć",
+    "title": "Najczęstsze pytania",
+    "items": [
+      {
+        "q": "Czy SnapConvert jest darmowy?",
+        "a": "Tak. Bez konta, bez znaku wodnego i bez dziennego limitu. Stronę utrzymują reklamy."
+      },
+      {
+        "q": "Czy moje pliki są wysyłane?",
+        "a": "Obrazy, wideo, dźwięk, narzędzia PDF i dane są konwertowane w przeglądarce i nigdy nie opuszczają urządzenia. Naszego serwera używają tylko konwersje Office, np. Word na PDF lub PDF na Word. Te pliki usuwamy zaraz po konwersji."
+      },
+      {
+        "q": "Jak duży może być plik?",
+        "a": "Do 1 GB dla wideo, 500 MB dla dźwięku, 200 MB dla PDF, 100 MB dla obrazów i 25 MB dla plików Office. Bardzo duże filmy wymagają też urządzenia z odpowiednią pamięcią."
+      },
+      {
+        "q": "Dlaczego pierwszy film trwa dłużej?",
+        "a": "Przeglądarka najpierw ładuje konwerter wideo, około 10 MB. Potem jest gotowy. Długie filmy zajmują czas, bo pracuje Twoje urządzenie."
+      },
+      {
+        "q": "Czy działa na telefonie?",
+        "a": "Tak. Wybierz pliki z aplikacji zdjęć lub plików i tak samo zapisz wynik. Przy długich filmach szybszy jest komputer."
+      }
+    ]
+  },
+  "pair": {
+    "metaTitle": "Konwerter {from} na {to}: za darmo online",
+    "description": "Zamień {from} na {to} online za darmo. Kilka plików naraz, bez rejestracji i bez znaku wodnego. {about}",
+    "accent": "Darmowy konwerter online",
+    "intro": "Zamień {from} na {to} w kilka sekund. Kilka plików naraz, bez rejestracji.",
+    "about": "Czym są {from} i {to}",
+    "howQ": "Jak zamienić {from} na {to}?",
+    "howA": "Dodaj powyżej plik {from}, wybierz {to} i kliknij Konwertuj. Potem go pobierz.",
+    "whereQ": "Czy mój plik {from} jest wysyłany?",
+    "whereLocal": "Nie. Konwertuje go Twoja przeglądarka, więc plik nigdy nie opuszcza urządzenia.",
+    "whereServer": "Tak. Ta konwersja wymaga naszego serwera. Plik usuwamy zaraz potem i nikt go nie ogląda.",
+    "manyQ": "Czy mogę konwertować kilka plików {from} naraz?",
+    "manyA": "Tak, ile chcesz. Zapisz je pojedynczo lub jako ZIP."
+  },
+  "pages": {
+    "image": {
+      "name": "Konwerter obrazów",
+      "metaTitle": "Konwerter obrazów: JPG, PNG, WebP, HEIC, AVIF",
+      "description": "Zamień zdjęcia i obrazy na dowolny format albo je zmniejsz. Wszystko dzieje się na Twoim urządzeniu. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Konwerter obrazów",
+      "intro": "Zamień zdjęcia i obrazy na dowolny format albo je zmniejsz. Wszystko dzieje się na Twoim urządzeniu.",
+      "q": "Jaki format obrazu wybrać?",
+      "a": "JPG do zdjęć, które mają się otworzyć wszędzie, PNG do logo i zrzutów ekranu, WebP lub AVIF do najmniejszych plików na stronę."
+    },
+    "video": {
+      "name": "Konwerter wideo",
+      "metaTitle": "Konwerter wideo: MP4, MOV, WebM, MKV, GIF",
+      "description": "Filmy, które działają wszędzie. Przytnij je, zmień rozdzielczość lub zrób z nich GIF. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Konwerter wideo",
+      "intro": "Filmy, które działają wszędzie. Przytnij je, zmień rozdzielczość lub zrób z nich GIF.",
+      "q": "Jaki format wideo działa wszędzie?",
+      "a": "MP4. Odtwarzają go telefony, telewizory, komputery i aplikacje społecznościowe, więc wybierz go, gdy masz wątpliwości."
+    },
+    "audio": {
+      "name": "Konwerter audio",
+      "metaTitle": "Konwerter audio: MP3, WAV, M4A, FLAC, OGG",
+      "description": "Konwertuj piosenki, wiadomości głosowe i nagrania albo zapisz dźwięk z filmu. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Konwerter audio",
+      "intro": "Konwertuj piosenki, wiadomości głosowe i nagrania albo zapisz dźwięk z filmu.",
+      "q": "Czy MP3 po zamianie na WAV brzmi lepiej?",
+      "a": "Nie. To, co MP3 usunęło, już nie wróci. Wybierz WAV tylko wtedy, gdy wymaga tego program."
+    },
+    "pdf": {
+      "name": "Narzędzia PDF",
+      "metaTitle": "Narzędzia PDF: za darmo online",
+      "description": "Łącz, dziel, zmniejszaj, obracaj i konwertuj pliki PDF. Bez znaku wodnego. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Narzędzia PDF",
+      "intro": "Łącz, dziel, zmniejszaj, obracaj i konwertuj pliki PDF. Bez znaku wodnego.",
+      "q": "Czy potrzebuję konta lub programu?",
+      "a": "Nie. Wszystko działa w przeglądarce. Tylko PDF na Word używa naszego serwera, a plik od razu usuwamy."
+    },
+    "document": {
+      "name": "Konwerter dokumentów",
+      "metaTitle": "Konwerter dokumentów: Word, Excel, PowerPoint, PDF",
+      "description": "Zamień pliki Word, Excel i PowerPoint na PDF lub inny format biurowy. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Konwerter dokumentów",
+      "intro": "Zamień pliki Word, Excel i PowerPoint na PDF lub inny format biurowy.",
+      "q": "Czy dokument będzie wyglądał tak samo?",
+      "a": "Zwykle tak. Nietypowe czcionki zastępują podobne, więc sprawdź wynik przed wysłaniem."
+    },
+    "data": {
+      "name": "Konwerter danych",
+      "metaTitle": "Konwerter danych: CSV, JSON, XML, YAML",
+      "description": "Przenoś tabele i ustawienia między CSV, JSON, XML i YAML. Dane zostają na Twoim urządzeniu. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Konwerter danych",
+      "intro": "Przenoś tabele i ustawienia między CSV, JSON, XML i YAML. Dane zostają na Twoim urządzeniu.",
+      "q": "Co się dzieje z zagnieżdżonym JSON w pliku CSV?",
+      "a": "Tabela nie ma poziomów, więc zagnieżdżone wartości stają się kolumnami o złożonej nazwie albo pozostają tekstem."
+    },
+    "compress-image": {
+      "name": "Kompresja obrazów",
+      "metaTitle": "Kompresja obrazów: za darmo online",
+      "description": "Zmniejsz zdjęcia do e-maila, formularzy i stron. Ty decydujesz, jak bardzo. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Kompresja obrazów",
+      "intro": "Zmniejsz zdjęcia do e-maila, formularzy i stron. Ty decydujesz, jak bardzo.",
+      "q": "O ile zmniejszy się mój obraz?",
+      "a": "Przy jakości 80% zdjęcia często maleją o połowę lub więcej, a różnicę trudno zauważyć. Możesz wypróbować kilka ustawień."
+    },
+    "resize-image": {
+      "name": "Zmiana rozmiaru obrazu",
+      "metaTitle": "Zmiana rozmiaru obrazu: za darmo online",
+      "description": "Ustaw największą szerokość lub wysokość w pikselach. Proporcje się nie zmienią. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Zmiana rozmiaru obrazu",
+      "intro": "Ustaw największą szerokość lub wysokość w pikselach. Proporcje się nie zmienią.",
+      "q": "Czy mogę powiększyć obraz?",
+      "a": "Nie, tylko zmniejszyć. Po powiększeniu byłby rozmyty, więc małe obrazy zachowują rozmiar."
+    },
+    "compress-video": {
+      "name": "Kompresja wideo",
+      "metaTitle": "Kompresja wideo: za darmo online",
+      "description": "Zmniejsz film, aby dało się go wysłać. Niższa rozdzielczość oszczędzi jeszcze więcej. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Kompresja wideo",
+      "intro": "Zmniejsz film, aby dało się go wysłać. Niższa rozdzielczość oszczędzi jeszcze więcej.",
+      "q": "Jak zmniejszyć film, aby dało się go wysłać?",
+      "a": "Wybierz 720p lub 480p i „Najmniejszy plik”. Ustaw też początek i koniec, aby wysłać tylko ważną część."
+    },
+    "merge-pdf": {
+      "name": "Łączenie PDF",
+      "metaTitle": "Łączenie PDF: za darmo online",
+      "description": "Dodaj pliki PDF, ułóż je w kolejności i zapisz jako jeden. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Łączenie PDF",
+      "intro": "Dodaj pliki PDF, ułóż je w kolejności i zapisz jako jeden.",
+      "q": "Czy mogę zmienić kolejność plików?",
+      "a": "Tak. Przed połączeniem użyj strzałek obok plików."
+    },
+    "split-pdf": {
+      "name": "Dzielenie PDF",
+      "metaTitle": "Dzielenie PDF: za darmo online",
+      "description": "Zostaw tylko potrzebne strony albo zapisz każdą jako osobny plik. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Dzielenie PDF",
+      "intro": "Zostaw tylko potrzebne strony albo zapisz każdą jako osobny plik.",
+      "q": "Jak wybrać strony?",
+      "a": "Otwórz Opcje i wpisz je, np. 1-3, 5. Zaznacz „Każda strona osobno”, aby dostać każdą stronę oddzielnie."
+    },
+    "compress-pdf": {
+      "name": "Kompresja PDF",
+      "metaTitle": "Kompresja PDF: za darmo online",
+      "description": "Zmniejsza obrazy w pliku PDF. Tekst pozostaje ostry. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Kompresja PDF",
+      "intro": "Zmniejsza obrazy w pliku PDF. Tekst pozostaje ostry.",
+      "q": "Dlaczego mój PDF prawie się nie zmniejszył?",
+      "a": "Zmniejszyć można tylko obrazy w środku. PDF z samym tekstem jest już mały."
+    },
+    "rotate-pdf": {
+      "name": "Obracanie PDF",
+      "metaTitle": "Obracanie PDF: za darmo online",
+      "description": "Ustaw prosto obrócone strony, wszystkie lub tylko niektóre. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Obracanie PDF",
+      "intro": "Ustaw prosto obrócone strony, wszystkie lub tylko niektóre.",
+      "q": "Czy mogę obrócić tylko jedną stronę?",
+      "a": "Tak. Wpisz jej numer w polu Strony, a resztę zostaw bez zmian."
+    },
+    "compress-jpg": {
+      "name": "Kompresja JPG",
+      "metaTitle": "Kompresja JPG: za darmo online",
+      "description": "Mniejsze zdjęcia JPG do e-maila, formularzy i stron, w wybranej jakości. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Kompresja JPG",
+      "intro": "Mniejsze zdjęcia JPG do e-maila, formularzy i stron, w wybranej jakości.",
+      "q": "Jaka jakość JPG jest najlepsza?",
+      "a": "80-85% wygląda prawie jak oryginał. Poniżej 60% widać kwadraty i rozmyte krawędzie."
+    },
+    "compress-png": {
+      "name": "Kompresja PNG",
+      "metaTitle": "Kompresja PNG: za darmo online",
+      "description": "Mniejsze logo i zrzuty ekranu. Przezroczyste tło zostaje. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Kompresja PNG",
+      "intro": "Mniejsze logo i zrzuty ekranu. Przezroczyste tło zostaje.",
+      "q": "Jak zmniejsza się PNG?",
+      "a": "Używa mniej kolorów. Logo i zrzuty wyglądają tak samo. Przy zdjęciach WebP lub JPG oszczędza dużo więcej."
+    },
+    "compress-to-kb": {
+      "name": "Zmniejsz zdjęcie do KB",
+      "metaTitle": "Zmniejsz zdjęcie do 100 KB, 50 KB, 20 KB",
+      "description": "Wpisz największy rozmiar, jaki przyjmuje formularz. Dostaniesz najlepszą jakość, która się zmieści. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Zmniejsz zdjęcie do 100 KB",
+      "intro": "Wpisz największy rozmiar, jaki przyjmuje formularz. Dostaniesz najlepszą jakość, która się zmieści.",
+      "q": "A jeśli potrzebuję 50 KB lub 20 KB?",
+      "a": "Otwórz Opcje i wpisz liczbę w polu „Największy plik (KB)”. Gdy sama jakość nie wystarczy, obraz też trochę się zmniejszy."
+    },
+    "rotate-image": {
+      "name": "Obracanie obrazu",
+      "metaTitle": "Obracanie obrazu: za darmo online",
+      "description": "Ustaw prosto obrócone zdjęcia, jedno lub wiele naraz. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Obracanie obrazu",
+      "intro": "Ustaw prosto obrócone zdjęcia, jedno lub wiele naraz.",
+      "q": "Czy zdjęcie traci jakość?",
+      "a": "PNG pozostaje identyczny. JPG, WebP i AVIF zapisujemy ponownie w wysokiej jakości, a różnicę trudno zauważyć."
+    },
+    "trim-video": {
+      "name": "Przycinanie wideo",
+      "metaTitle": "Przycinanie wideo: za darmo online",
+      "description": "Wpisz początek i koniec w sekundach i zostaw tylko wybraną część. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Przycinanie wideo",
+      "intro": "Wpisz początek i koniec w sekundach i zostaw tylko wybraną część.",
+      "q": "Jak wyciąć środek filmu?",
+      "a": "Przytnij go dwa razy: raz dla pierwszej części i raz dla drugiej. Każde przycięcie zapisuje jeden fragment."
+    },
+    "mute-video": {
+      "name": "Usuwanie dźwięku z wideo",
+      "metaTitle": "Usuwanie dźwięku z wideo: za darmo online",
+      "description": "Usuń dźwięk z filmu, zanim go udostępnisz. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Usuwanie dźwięku z wideo",
+      "intro": "Usuń dźwięk z filmu, zanim go udostępnisz.",
+      "q": "Czy obraz się zmieni?",
+      "a": "W większości plików MP4 i MOV obraz jest kopiowany bez zmian, więc trwa to tylko kilka sekund."
+    },
+    "rotate-video": {
+      "name": "Obracanie wideo",
+      "metaTitle": "Obracanie wideo: za darmo online",
+      "description": "Popraw filmy nagrane bokiem lub do góry nogami. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Obracanie wideo",
+      "intro": "Popraw filmy nagrane bokiem lub do góry nogami.",
+      "q": "W którą stronę się obraca?",
+      "a": "Zgodnie z ruchem wskazówek zegara. 90° to ćwierć obrotu, 180° do góry nogami, a 270° ćwierć obrotu w lewo."
+    },
+    "trim-audio": {
+      "name": "Przycinanie audio",
+      "metaTitle": "Przycinanie MP3: za darmo online",
+      "description": "Skróć piosenkę lub nagranie do potrzebnego fragmentu. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Przycinanie MP3",
+      "intro": "Skróć piosenkę lub nagranie do potrzebnego fragmentu.",
+      "q": "Jak zrobić dzwonek?",
+      "a": "Na iPhone wybierz format M4R. Na Androida przytnij MP3 i wybierz go w ustawieniach dźwięku."
+    },
+    "compress-audio": {
+      "name": "Kompresja audio",
+      "metaTitle": "Kompresja audio: za darmo online",
+      "description": "Mniejsze nagrania i piosenki, które łatwiej wysłać. Za darmo, prywatnie, bez rejestracji.",
+      "title": "Kompresja audio",
+      "intro": "Mniejsze nagrania i piosenki, które łatwiej wysłać.",
+      "q": "Jak małe może być nagranie?",
+      "a": "Mowa jest wyraźna nawet przy opcji „Najmniejszy plik”, około pół megabajta na minutę. Do muzyki wybierz „Zrównoważona”."
+    }
+  },
+  "facts": {
+    "jpg": "JPG to format zdjęć, który otwiera się na każdym telefonie, komputerze i stronie.",
+    "png": "PNG zachowuje każdy szczegół i przezroczystość, więc pasuje do logo i zrzutów ekranu.",
+    "webp": "WebP zmniejsza obrazy na stronach, ale niektóre starsze aplikacje go nie otwierają.",
+    "avif": "AVIF to nowy format z bardzo małymi plikami, którego wiele aplikacji jeszcze nie otwiera.",
+    "heic": "HEIC to format zdjęć z iPhone'a. Wiele aplikacji na Windows i Androida go nie otwiera.",
+    "gif": "GIF odtwarza krótkie animacje bez dźwięku prawie wszędzie.",
+    "svg": "SVG to rysunek z kształtów, ostry w każdym rozmiarze, którego wiele aplikacji nie otwiera.",
+    "tiff": "TIFF służy do skanów i druku, a jego pliki są bardzo duże.",
+    "ico": "ICO to format ikon stron i systemu Windows.",
+    "mp4": "MP4 działa na prawie każdym telefonie, telewizorze, komputerze i w aplikacjach społecznościowych.",
+    "mov": "MOV nagrywają iPhone'y i Maki, a niektóre inne urządzenia go nie odtwarzają.",
+    "mkv": "MKV jest częsty przy filmach, ale wiele telewizorów, telefonów i edytorów go nie otwiera.",
+    "webm": "WebM to mały format wideo stworzony dla stron.",
+    "avi": "AVI to stary format wideo Windows z dużymi plikami.",
+    "mp3": "MP3 działa na każdym urządzeniu, a pliki są małe.",
+    "wav": "WAV to nieskompresowany dźwięk do edycji, więc pliki są duże.",
+    "m4a": "M4A to format dźwięku iPhone'a i Apple Music.",
+    "ogg": "OGG to otwarty format dźwięku używany w grach i komunikatorach.",
+    "flac": "FLAC zachowuje pełną jakość dźwięku w dużym pliku.",
+    "m4r": "M4R to format dzwonków iPhone'a, najwyżej 30 sekund.",
+    "pdf": "PDF wygląda tak samo na każdym urządzeniu i łatwo go wydrukować i udostępnić.",
+    "docx": "Pliki Word łatwo edytować, ale na innym urządzeniu mogą wyglądać inaczej.",
+    "xlsx": "Pliki Excel zawierają tabele, formuły i wykresy.",
+    "pptx": "Pliki PowerPoint zawierają slajdy prezentacji.",
+    "txt": "TXT to zwykły tekst bez formatowania.",
+    "odt": "ODT to format dokumentów LibreOffice i OpenOffice.",
+    "csv": "CSV to prosta tabela, którą czytają Excel, Google Sheets i bazy danych.",
+    "json": "JSON to format danych, które wymieniają aplikacje i strony.",
+    "xml": "XML to uporządkowany format danych wielu starszych systemów.",
+    "yaml": "YAML to czytelny format ustawień.",
+    "md": "Markdown to zwykły tekst z prostymi znakami nagłówków i list.",
+    "html": "HTML to język stron internetowych.",
+    "jfif": "JFIF to zdjęcie JPG pod inną nazwą. Windows czasem tak zapisuje obrazy z sieci.",
+    "bmp": "BMP to stary format obrazów Windows bez kompresji, więc pliki są ogromne.",
+    "wmv": "WMV to stary format wideo Windows, którego telefony i Maki same nie odtwarzają.",
+    "flv": "FLV to stary format wideo Flash. Dziś prawie żaden odtwarzacz go nie obsługuje.",
+    "3gp": "3GP to mały format wideo niskiej jakości ze starszych telefonów.",
+    "mpg": "MPG to format wideo z płyt DVD i starszych kamer.",
+    "ts": "TS używają nagrywarki TV i kamery, a wiele edytorów go nie otwiera.",
+    "aac": "AAC to surowy skompresowany dźwięk, którego część odtwarzaczy nie rozpoznaje.",
+    "opus": "OPUS to mały format dźwięku wiadomości głosowych w komunikatorach.",
+    "wma": "WMA to stary format dźwięku Windows, którego telefony często nie odtwarzają.",
+    "amr": "AMR to format nagrań głosowych ze starszych telefonów.",
+    "aiff": "AIFF to nieskompresowany dźwięk z Maców, z dużymi plikami.",
+    "doc": "DOC to format Worda sprzed 2007 roku. Nowsze programy mogą pokazać go inaczej.",
+    "xls": "XLS to format Excela sprzed 2007 roku, mieści najwyżej 65 536 wierszy.",
+    "ppt": "PPT to format PowerPointa sprzed 2007 roku.",
+    "rtf": "RTF to tekst z prostym formatowaniem, który otwiera prawie każdy edytor tekstu.",
+    "ods": "ODS to format arkuszy LibreOffice i OpenOffice.",
+    "odp": "ODP to format prezentacji LibreOffice i OpenOffice.",
+    "tsv": "TSV to prosta tabela z kolumnami rozdzielonymi tabulatorem."
+  },
+  "footer": {
+    "about": "Konwertuj obrazy, wideo, dźwięk, PDF i pliki Office, prywatnie i za darmo.",
+    "notice": "Konwertuj tylko własne pliki lub te, których wolno Ci używać.",
+    "legal": "Informacje prawne i pomoc",
+    "terms": "Regulamin",
+    "privacy": "Polityka prywatności",
+    "dmca": "DMCA",
+    "contact": "Kontakt"
+  },
+  "nav": {
+    "home": "Strona główna",
+    "language": "Język",
+    "theme": "Przełącz tryb jasny i ciemny",
+    "skip": "Przejdź do treści",
+    "close": "Zamknij"
+  },
+  "feedback": {
+    "button": "Opinia",
+    "title": "Wyślij nam opinię",
+    "text": "Masz problem albo pomysł? Napisz do nas.",
+    "problem": "Problem",
+    "idea": "Pomysł",
+    "praise": "Podoba mi się",
+    "message": "Twoja wiadomość",
+    "placeholder": "Co się stało albo czego Ci brakuje?",
+    "contact": "E-mail lub Telegram (opcjonalnie)",
+    "contactHint": "Tylko jeśli chcesz odpowiedzi",
+    "send": "Wyślij",
+    "sending": "Wysyłanie",
+    "sent": "Dziękujemy!",
+    "sentText": "Wiadomość trafiła do naszego zespołu.",
+    "empty": "Najpierw napisz wiadomość.",
+    "failed": "Nie udało się wysłać wiadomości. Spróbuj ponownie za chwilę."
+  },
+  "ad": "Reklama",
+  "glance": {
+    "title": "{from} czy {to}?",
+    "size": "Rozmiar pliku",
+    "small": "Mały",
+    "medium": "Średni",
+    "large": "Duży",
+    "opens": "Otwiera się na",
+    "most": "Prawie każdym urządzeniu",
+    "some": "Tylko w niektórych aplikacjach",
+    "lossless": "Pełna jakość",
+    "clear": "Przezroczystość",
+    "editable": "Łatwa edycja",
+    "yes": "Tak",
+    "no": "Nie"
+  }
+}
